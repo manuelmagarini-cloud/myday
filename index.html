@@ -35,7 +35,7 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 #mydayProtocols{width:min(900px,96vw);max-height:90dvh;overflow:auto;padding:20px 24px;color:#17283a;background:#fff;border:0;border-radius:18px;box-shadow:0 12px 50px #10203033;line-height:1.55}
 #mydayProtocols::backdrop{background:#15253688}#mydayProtocols .mp-top{position:sticky;top:0;z-index:3;display:flex;justify-content:flex-end;background:#fff;padding:6px 0;border-bottom:1px solid #e3e9f0}#mydayProtocols h2{margin:12px 0 8px;font-size:25px}#mydayProtocols h3{margin:25px 0 8px;font-size:17px;color:#52637b}#mydayProtocols h4{font-size:18px;margin:26px 0 10px;padding-top:12px;border-top:1px solid #e3e9f0}#mydayProtocols h5{font-size:15px;margin:18px 0 8px}#mydayProtocols p{margin:8px 0;line-height:1.55}#mydayProtocols ul{padding-left:22px;margin:8px 0}#mydayProtocols li{margin:3px 0}#mydayProtocols .mp-protocol{border:1px solid #dce4ec;border-radius:12px;padding:12px 15px;margin:8px 0}#mydayProtocols summary{font-weight:700;cursor:pointer;font-size:16px}#mydayProtocols .mp-summary{background:#f1f5f9;border-left:3px solid #467daa;padding:12px;margin:14px 0;border-radius:5px}#mydayProtocols .mp-table{overflow-x:auto;margin:12px 0}#mydayProtocols table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45;text-align:left}#mydayProtocols td,#mydayProtocols th{border-bottom:1px solid #e3e9f0;padding:9px 10px;vertical-align:top;min-width:85px}#mydayProtocols th{background:#edf2f7;font-weight:650}#mydayProtocols td:first-child{font-weight:550}#mydayProtocols a{color:#235e9d;overflow-wrap:anywhere}#mydayProtocols .mp-tool{padding:14px;background:#f8fafc;border:1px solid #dce4ec;border-radius:12px;margin:14px 0}#mydayProtocols .mp-tool h5{margin:0 0 8px}#mydayProtocols .mp-note{font-size:12px;color:#52637b}#mydayProtocols .mp-field{display:flex;flex-direction:column;gap:4px;align-items:stretch;margin:8px 0;white-space:normal;font-size:14px;font-weight:550}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{width:100%;min-width:0;padding:9px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#17283a;font:inherit;box-sizing:border-box}#mydayProtocols textarea{resize:vertical;min-height:60px}#mydayProtocols .mp-fields3,#mydayProtocols .mp-fields2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#mydayProtocols .mp-fields2{grid-template-columns:repeat(2,minmax(0,1fr))}#mydayProtocols .mp-metric{background:white;border:1px solid #e3e9f0;padding:10px;border-radius:8px;font-size:12px;color:#52637b;overflow-wrap:anywhere}#mydayProtocols .mp-metric strong{display:block;color:#17283a;font-size:17px;margin-top:3px}#mydayProtocols .mp-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}#mydayProtocols button{cursor:pointer;font:inherit;font-size:13px;border:1px solid #cbd5e1;background:white;color:#17283a;padding:8px 12px;border-radius:8px;max-width:100%}#mydayProtocols button[aria-pressed=true]{background:#356e9f;color:white;border-color:#356e9f}#mydayProtocols .mp-check{display:flex;gap:10px;align-items:flex-start;margin:8px 0;white-space:normal}#mydayProtocols .mp-check input{width:18px;height:18px;min-width:18px;margin-top:3px;accent-color:#356e9f}#mydayProtocols .mp-check input:checked+span{text-decoration:line-through;color:#68758a}#mydayProtocols .mp-count,#mydayProtocols .mp-status{font-size:12px;color:#52637b}#mydayProtocols .mp-flow{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:14px 0}#mydayProtocols .mp-flow div{background:#edf2f7;border:1px solid #dce4ec;padding:9px 11px;border-radius:8px;font-size:13px}#mydayProtocols .mp-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:12px 0}#mydayProtocols .mp-days button{padding:7px 2px;min-height:60px;white-space:normal}#mydayProtocols .mp-days small{display:block;font-size:10px;line-height:1.15;overflow-wrap:anywhere}#mydayProtocols .mp-days [data-state="1"]{background:#e2f5e8;border-color:#76b98b}#mydayProtocols .mp-days [data-state="2"]{background:#fff0d9;border-color:#d6a25c}#mydayProtocols .mp-days [data-state="3"]{background:#e5e9ef;color:#52637b}#mydayProtocols .mp-scale-labels{display:flex;justify-content:space-between;font-size:12px}#mp-mobile-links{display:none}
 @media(max-width:850px),(hover:none) and (pointer:coarse){#mp-mobile-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}#mp-mobile-links button{font-size:13px;padding:7px 10px}#mydayProtocols{width:96vw;padding:12px;max-height:92dvh}#mydayProtocols .mp-protocol{padding:10px}#mydayProtocols .mp-fields3{grid-template-columns:1fr}#mydayProtocols .mp-days{grid-template-columns:repeat(4,minmax(0,1fr))}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{font-size:16px}}
-</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi sei blocchi: 33 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Lavoro</h3><details class="mp-protocol" id="mp-protocol-01"><summary>01 · Turno Virgilio Motori</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi sette blocchi: 39 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Lavoro</h3><details class="mp-protocol" id="mp-protocol-01"><summary>01 · Turno Virgilio Motori</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
 <div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
 <p><strong>Obiettivo:</strong> migliorare il rapporto tra tempo investito, qualità editoriale, risultati e compensi.</p>
 <p><strong>Metodo:</strong> organizzare il turno attraverso procedure differenziate per news, articoli SEO, fotonotizie, Auto dei VIP e Storie di auto, dalla selezione degli argomenti alla consegna.</p>
@@ -9342,7 +9342,370 @@ sintetizzato con modelli statici; HTML invariati.</p>
 <p>Dopo un primo periodo indicativo di due settimane, valutare:</p>
 <ul><li>Quantità e qualità delle conoscenze conservate.</li><li>Capacità di applicazione autonoma.</li><li>Tempo necessario per apprendere.</li><li>Difficoltà attentive riscontrate.</li><li>Sostenibilità del metodo.</li><li>Utilità degli strumenti adottati.</li></ul>
 <p>Le eventuali modifiche saranno elaborate nell&#x27;attività 51 – Metodi operativi, mentre il 10 – Bilancio settimanale consentirà di individuare le criticità generali.</p>
-<p>Non introdurre nuove tecniche soltanto perché teoricamente promettenti. Ogni modifica dovrà rispondere a una difficoltà concreta.</p></details><details class="mp-protocol" id="mp-protocol-21"><summary>21 · Pensiero
+<p>Non introdurre nuove tecniche soltanto perché teoricamente promettenti. Ogni modifica dovrà rispondere a una difficoltà concreta.</p></details><details class="mp-protocol" id="mp-protocol-20"><summary>20 ·
+Gestione delle relazioni</summary>
+<p>Versione 1.0 · Approvato, da sperimentare</p>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l'approvazione</h4>
+<p><strong>Obiettivo:</strong> instaurare, comprendere, mantenere,
+valutare e interrompere consapevolmente rapporti interpersonali.
+<strong>Metodo:</strong> studio, simulazioni e applicazione graduale.
+<strong>Priorità:</strong> assertività, ascolto, confini, affidabilità,
+fiducia e conflitti. <strong>Risultato:</strong> autonomia decisionale,
+non ricerca indiscriminata della socialità. <strong>Principio:</strong>
+ampliare le alternative di interazione senza controllare le reazioni
+altrui.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>20</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa e sperimentale</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Due sessioni non ricorrenti</td>
+</tr>
+<tr class="even">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="odd">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Fine ciclo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Sviluppare iniziativa quando desiderata, ascolto, assertività, tutela
+dei confini, valutazione dell'affidabilità, costruzione graduale della
+fiducia, gestione del conflitto e capacità di interrompere rapporti. Non
+diventare più socievoli a tutti i costi. La libertà decisionale è il
+risultato atteso.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Selezionare situazioni professionali (dissenso con committente),
+commerciali (richieste sproporzionate), sociali (avviare conversazioni),
+personali (comunicare preferenze), familiari (rifiutare richieste) e
+conflittuali (pressioni). Non attribuire automaticamente le difficoltà a
+carenze individuali: contesto, interlocutore, esperienze e interesse
+effettivo incidono. Non sostituisce psicoterapia né prevede esposizione
+autonoma a situazioni traumatiche o pericolose.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li><a href="https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Assertiveness">CCI
+– Assert Yourself!</a>: materiali ed esercizi, prima risorsa
+proposta.</li>
+<li><a href="https://www.cnvc.org/">Centre for Nonviolent
+Communication</a>: osservazioni, esigenze, richieste, ascolto.</li>
+<li><a href="https://www.skillsyouneed.com/interpersonal-skills.html">SkillsYouNeed</a>:
+competenze interpersonali.</li>
+<li><a href="https://www.mindtools.com/">MindTools</a>: comunicazione e
+conflitti, possibili contenuti a pagamento.</li>
+<li><a href="https://www.pon.harvard.edu/">Harvard Program on
+Negotiation</a>: disaccordi e interessi divergenti.</li>
+<li><a href="https://chatgpt.com/">ChatGPT</a>: simulazioni
+dialogiche.</li>
+<li>Documento privato per procedure e osservazioni significative.</li>
+</ul>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 20 · Gestione delle relazioni: 01 Concetti e metodi; 02
+Comunicazione assertiva; 03 Simulazioni dialogiche; 04 Situazioni
+concrete; 05 Confini e gestione dei conflitti; 06 Procedure
+riutilizzabili; Repertorio delle risposte assertive.md.</p>
+<p>Selezionare tre situazioni: professionale, quotidiana e tutela dei
+confini. Utilizzare esempi ipotetici quando opportuno. Non costruire
+dossier sulle persone.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-stili-comunicativi">5.1 Stili comunicativi</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Stile</th>
+<th>Comportamento</th>
+<th>Esempio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Passivo</td>
+<td>Rinuncia abituale alle esigenze</td>
+<td>Accettare un incarico indesiderato per evitare dissenso</td>
+</tr>
+<tr class="even">
+<td>Aggressivo</td>
+<td>Imposizione intimidatoria</td>
+<td>Insultare per ottenere concessioni</td>
+</tr>
+<tr class="odd">
+<td>Passivo-aggressivo</td>
+<td>Ostilità indiretta</td>
+<td>Accettare e poi ostacolare intenzionalmente</td>
+</tr>
+<tr class="even">
+<td>Assertivo</td>
+<td>Espressione diretta rispettosa</td>
+<td>Rifiutare spiegando le condizioni per accettare</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sono modalità comportamentali, non identità. Una risposta breve può
+bastare.</p>
+<h5 id="52-ascolto">5.2 Ascolto</h5>
+<p>Domanda aperta: Qual è la difficoltà principale? Chiarimento: Che
+cosa intendi? Riformulazione: Se ho capito bene, il problema riguarda la
+scadenza. Verifica: È corretto? Comprendere non significa approvare.</p>
+<h5 id="53-assertività">5.3 Assertività</h5>
+<p>Osservazione concreta → conseguenza → esigenza → richiesta o
+decisione. Esempio: La consegna è stata anticipata di due giorni
+rispetto agli accordi. Non riesco a rispettare la nuova scadenza
+mantenendo gli altri impegni. Posso consegnare nella data originaria
+oppure concordare una riduzione del lavoro richiesto. Adattare la
+struttura alla situazione.</p>
+<h5 id="54-confini">5.4 Confini</h5>
+<p>Preferenza: condizione desiderabile, es. orario. Condizione
+negoziabile: modificabile attraverso accordo, es. scadenza. Limite
+inderogabile: condizione necessaria, es. assenza di intimidazioni. Un
+confine riguarda ciò che si accetta e le proprie azioni, non il
+controllo degli altri.</p>
+<h5 id="55-richieste-e-rifiuti">5.5 Richieste e rifiuti</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Situazione</th>
+<th>Risposta</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Richiesta indesiderata</td>
+<td>No, non sono disponibile.</td>
+</tr>
+<tr class="even">
+<td>Necessità di riflettere</td>
+<td>Ti darò una risposta domani.</td>
+</tr>
+<tr class="odd">
+<td>Pressione insistente</td>
+<td>Ho già comunicato la mia decisione.</td>
+</tr>
+<tr class="even">
+<td>Richiesta poco chiara</td>
+<td>Prima di rispondere devo sapere che cosa comporta.</td>
+</tr>
+<tr class="odd">
+<td>Condizioni inaccettabili</td>
+<td>A queste condizioni non posso accettare.</td>
+</tr>
+<tr class="even">
+<td>Rifiuto ricevuto</td>
+<td>Capisco. Grazie per avermelo comunicato.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Disco rotto: ripetere la decisione senza nuove giustificazioni. In
+presenza di minacce privilegiare sicurezza.</p>
+<h5 id="56-affidabilità">5.6 Affidabilità</h5>
+<p>Valutare comportamenti osservabili: coerenza dichiarazioni/azioni;
+rispetto dei confini; reciprocità; responsabilità e correzione degli
+errori; continuità; riservatezza; gestione del dissenso senza
+ritorsioni. Un comportamento ambiguo può avere spiegazioni diverse; uno
+gravemente lesivo può giustificare decisioni immediate.</p>
+<h5 id="57-fiducia">5.7 Fiducia</h5>
+<p>Contatto → collaborazione limitata → verifica della coerenza →
+approfondimento desiderato → fiducia consolidata. Progressione
+illustrativa, non obbligatoria. Fiducia specifica per ambito,
+modificabile nel tempo.</p>
+<h5 id="58-dinamiche-manipolatorie">5.8 Dinamiche manipolatorie</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Comportamento</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pressione a decidere</td>
+<td>Richiedere tempo</td>
+</tr>
+<tr class="even">
+<td>Colpevolizzazione</td>
+<td>Ribadire decisione</td>
+</tr>
+<tr class="odd">
+<td>Svalutazione sistematica</td>
+<td>Valutare prosecuzione</td>
+</tr>
+<tr class="even">
+<td>Modifica unilaterale condizioni</td>
+<td>Richiamare accordi</td>
+</tr>
+<tr class="odd">
+<td>Negazione di fatti documentati</td>
+<td>Conservare riferimenti oggettivi</td>
+</tr>
+<tr class="even">
+<td>Minacce</td>
+<td>Interrompere quando sicuro</td>
+</tr>
+<tr class="odd">
+<td>Violazione riservatezza</td>
+<td>Limitare condivisione</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non formulare diagnosi sugli interlocutori.</p>
+<h5 id="59-conflitti">5.9 Conflitti</h5>
+<p>Disaccordo → verificare sicurezza del confronto. Se non sicuro,
+tutelarsi e prendere distanza. Se sicuro, chiarire interessi e
+posizioni, valutare alternative: accordo, mantenimento del dissenso o
+interruzione. Non tutti i conflitti richiedono accordo.</p>
+<h5 id="510-prudenza-ed-evitamento">5.10 Prudenza ed evitamento</h5>
+<p>Verificare interesse effettivo, rischi concreti, disagio legato
+all'incertezza, modalità alternative sostenibili. Distinguere scelta
+deliberata e rinuncia automatica; non imporre interazioni
+indesiderate.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 4 min selezione situazione, 8 studio, 12 simulazione, 4
+analisi alternative, 2 conservazione. Ridotta: 1 selezione, 6 risposte,
+2 confronto, 1 conservazione.</p>
+<h5 id="61-programmazione-effettiva">6.1 Programmazione effettiva</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>09/12/2026</td>
+<td>14:50–15:20</td>
+<td>30 min</td>
+</tr>
+<tr class="even">
+<td>17/12/2026</td>
+<td>15:40–16:10</td>
+<td>30 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Backup 53: due appuntamenti individuali, 60 minuti totali e
+futuri.</p>
+<h5 id="62-distribuzione">6.2 Distribuzione</h5>
+<p>9 dicembre: assertività, richieste, confini; repertorio risposte. 17
+dicembre: affidabilità, fiducia, conflitti; procedura di valutazione
+delle alternative.</p>
+<h5 id="63-prima-sessione">6.3 Prima sessione</h5>
+<p>0–4 selezionare situazione professionale; 4–12 studiare stili; 12–18
+elaborare tre risposte; 18–24 simulare reazioni; 24–28 confrontare
+conseguenze plausibili; 28–30 conservare formulazione utile. Primo ciclo
+introduttivo.</p>
+<h4 class="mp-section" id="7-applicazione-pratica">7. Applicazione pratica</h4>
+<h5 id="71-analizzatore-delle-situazioni-relazionali">7.1 Analizzatore
+delle situazioni relazionali</h5>
+<p>Campi: situazione, comportamenti osservabili, interpretazione
+personale, informazioni mancanti, interesse personale, alternative,
+decisione. Copia Markdown e prompt AI per distinguere fatti e ipotesi,
+individuare alternative rispettose dei confini, senza diagnosi.</p>
+<div class="mp-tool" data-b7="20-0" id="mp-b7-20-0"><h5>Analisi relazionale</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="72-costruttore-di-risposte-assertive">7.2 Costruttore di
+risposte assertive</h5>
+<p>Campi: osservazione, conseguenza, esigenza, richiesta/decisione.
+Concatenare campi non vuoti; copia; prompt AI per tre versioni breve,
+collaborativa, ferma, preservando interessi e limiti.</p>
+<div class="mp-tool" data-b7="20-1" id="mp-b7-20-1"><h5>Risposta assertiva</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="73-simulatore-di-interazioni">7.3 Simulatore di interazioni</h5>
+<p>Contesto professionale/commerciale/sociale/familiare/quotidiano;
+competenza: avviare conversazione, ascoltare, opinione, rifiuto,
+richiesta, disaccordo, pressione, confine, accettare rifiuto,
+interrompere conversazione; difficoltà base/intermedia/avanzata;
+scenario facoltativo. Prompt: interpreta interlocutore, attendi risposta
+a ogni turno, dopo quattro scambi valuta chiarezza, ascolto, assertività
+e confini, proponi alternative; evita intimidazioni estreme e scenari
+traumatici. Copia e avvia.</p>
+<div class="mp-tool" data-b7="20-2" id="mp-b7-20-2"><h5>Simulatore</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="74-repertorio-dei-confini">7.4 Repertorio dei confini</h5>
+<p>Situazione, tipo (preferenza/negoziabile/inderogabile), formulazione,
+decisione in caso di mancato rispetto. Aggiungi, elimina, copia
+registro. Campi temporanei.</p>
+<div class="mp-tool" data-b7="20-3" id="mp-b7-20-3"><h5>Repertorio confini</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="75-valutazione-dellaffidabilità">7.5 Valutazione
+dell'affidabilità</h5>
+<p>Sette dimensioni: coerenza, rispetto confini, reciprocità,
+responsabilità, continuità, riservatezza, dissenso. Per ciascuna:
+informazioni insufficienti/evidenze
+favorevoli/contrastanti/problematiche e osservazioni concrete. Conteggi
+per stato, copia. Nessun punteggio complessivo della persona;
+comportamenti gravi non compensabili matematicamente.</p>
+<div class="mp-tool" data-b7="20-4" id="mp-b7-20-4"><h5>Affidabilità</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="76-matrice-decisionale">7.6 Matrice decisionale</h5>
+<p>Interesse presente/incerto/assente; rischio concreto significativo
+non identificato/informazioni insufficienti/rischi concreti; alternative
+e decisione. Priorità: rischi concreti → sicurezza; interesse assente →
+rinuncia legittima; rischio incerto → acquisire informazioni; interesse
+incerto → chiarire; altrimenti partecipazione sostenibile. Copia. Non
+certifica sicurezza.</p>
+<div class="mp-tool" data-b7="20-5" id="mp-b7-20-5"><h5>Matrice decisionale</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Concetti, risposte assertive, simulazioni significative, procedure
+conflitti, confini, osservazioni rilevanti. Archivio privato; non
+registrare ogni conversazione.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>Modulo 7: autovalutazione di ascolto, iniziativa desiderata,
+espressione esigenze, rifiuto, confini, affidabilità, dissenso,
+autonomia decisionale. Scala non valutata/0 non acquisita/1 guidata/2
+parziale/3 autonoma/4 trasferibile; copia. Scala personale non
+diagnostica. Primo ciclo utile se si formula risposta assertiva, si
+distinguono fatti e interpretazioni e si individua alternativa in un
+disaccordo. Non misurare numero di amicizie o approvazione ricevuta.</p>
+<div class="mp-tool" data-b7="20-6" id="mp-b7-20-6"><h5>Autovalutazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<p>Formulazione difficile: frase essenziale. Timore dissenso:
+simulazioni a basso rischio. Blocco: richiedere tempo. Giustificazioni
+eccessive: informazioni necessarie. Pressioni: ribadire o interrompere.
+Interpretazioni incerte: separare fatti e ipotesi. Fiducia prematura:
+impegni progressivi. Diffidenza generalizzata: comportamenti specifici.
+Ricerca approvazione: verificare interessi. Ruminazione: una revisione
+operativa. Interesse assente: non imporre interazioni.
+Minacce/aggressioni: sicurezza e supporto appropriato. Sessione saltata:
+nessun recupero automatico.</p>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>17 dicembre: verificare formulazioni utilizzabili, difficoltà e
+trasferibilità. Livelli successivi: fondamenti (ascolto, assertività,
+richieste, rifiuti); valutazione (affidabilità, reciprocità, confini,
+fiducia); interazioni complesse (disaccordi, pressioni, conflitti);
+trasferimento autonomo nei contesti desiderati.</p>
+<p>Collegamenti: 08 networking (rete lavorativa), 15 comunicazione orale
+(espressione), 21 pensiero critico (interpretazioni), 22 negoziazione
+(accordi), 27 vendita (interazione commerciale), 29 clienti (rapporti
+professionali), 40 EMDR (terapia), 45 stress (tensione), 48 emozioni
+(reazioni), 52 idee fuori guscio (possibilità ed esperienze). Non
+sostituisce terapia, non misura valore personale, non impone
+relazioni.</p>
+<p><strong>La qualità di una competenza relazionale si misura anche
+nella libertà di decidere quando, come e con chi
+utilizzarla.</strong></p>
+<p>Nota: legenda originale consultata nell'HTML blocco 6, calendario
+verificato sul backup 53. Risorse esterne non verificate online. Durate,
+esempi, scale e sette moduli proposti. Moduli descritti staticamente nel
+Markdown; integrazione HTML rinviata a fine blocco.</p>
+</details><details class="mp-protocol" id="mp-protocol-21"><summary>21 · Pensiero
 critico</summary>
 <p>Versione 1.0 · Approvato, da sperimentare</p>
 <h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
@@ -9734,6 +10097,1669 @@ consultata; link non verificati online. Esempi, scale, strumenti e
 distribuzione sono proposte operative. Modelli statici, nessuna modifica
 agli HTML. Versione Markdown sintetizzata rispetto alla presentazione in
 chat.</p>
+</details><details class="mp-protocol" id="mp-protocol-22"><summary>22 · Negoziazione</summary>
+<p>Versione 1.0 · Approvato, da sperimentare</p>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l'approvazione</h4>
+<p><strong>Obiettivo:</strong> preparare, condurre e concludere
+negoziazioni tutelando i propri interessi. <strong>Metodo:</strong>
+studio, analisi delle alternative, simulazioni e applicazione.
+<strong>Priorità:</strong> compensi, condizioni contrattuali,
+compravendita, clienti e committenti. <strong>Strumenti:</strong> BATNA,
+ZOPA, calcolatori, schede e simulazioni. <strong>Risultato:</strong>
+autonomia nella definizione delle condizioni.
+<strong>Principio:</strong> un accordo deve essere preferibile alle
+alternative disponibili.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>22</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa e sperimentale</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Circa settimanale</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Al termine del ciclo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Sviluppare un metodo applicabile a contesti professionali,
+commerciali e quotidiani: definire interessi, alternative e condizioni;
+esplorare gli interessi reciproci; scambiare proposte e concessioni;
+concludere o rinunciare motivatamente; verificare gli impegni. Acquisire
+competenze di preparazione, valutazione economica, esplorazione,
+argomentazione, gestione delle pressioni, chiusura e rinuncia.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Applicazioni: giornalismo freelance (compensi, volumi, scadenze,
+revisioni), ricerca lavoro (retribuzione e condizioni), mercatino
+(prezzi e spedizioni), nuove entrate (tariffe e commissioni), clienti
+(perimetro e pagamenti), quotidianità (acquisti e servizi). La
+competenza non elimina gli squilibri contrattuali. Partire da
+simulazioni a basso rischio, senza imporre rinegoziazioni immediate.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li><a href="https://www.pon.harvard.edu/">Program on Negotiation</a>:
+strategie e casi.</li>
+<li><a href="https://www.coursera.org/learn/negotiation-skills">Successful
+Negotiation, University of Michigan</a>: corso, condizioni di accesso da
+verificare.</li>
+<li><a href="https://www.open.edu/openlearn/">OpenLearn</a>:
+comunicazione e conflitti.</li>
+<li><a href="https://www.cci.health.wa.gov.au/Resources/Looking-After-Yourself/Assertiveness">CCI
+Assert Yourself</a>: assertività.</li>
+<li><a href="https://sheets.google.com/">Google Fogli</a>: confronto
+economico.</li>
+<li><a href="https://chatgpt.com/">ChatGPT</a>: simulazioni e
+analisi.</li>
+</ul>
+<p>Testi facoltativi: Getting to Yes (Fisher, Ury, Patton); Never Split
+the Difference (Voss, Raz); Bargaining for Advantage (Shell). Nessun
+acquisto necessario per iniziare.</p>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 22 · Negoziazione: 01 Concetti e tecniche; 02 Preparazione
+delle trattative; 03 Simulazioni; 04 Negoziazioni professionali; 05
+Negoziazioni commerciali; 06 Modelli riutilizzabili; Repertorio delle
+strategie negoziali.md. Selezionare tre scenari ipotetici: vendita,
+compenso freelance, modifica di una collaborazione.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-posizioni-e-interessi">5.1 Posizioni e interessi</h5>
+<p>Distinguere richieste dichiarate e ragioni sottostanti. Esempio:
+professionista chiede 30 euro, committente offre 20; interessi
+rispettivi sono redditività e contenimento costi, continuità e
+affidabilità, qualità e tempi. Esplorare volumi garantiti, tariffe
+differenziate, perimetro ridotto.</p>
+<h5 id="52-distributiva-e-integrativa">5.2 Distributiva e
+integrativa</h5>
+<p>La prima distribuisce una risorsa limitata; la seconda cerca di
+aumentare il valore complessivo attraverso più variabili (prezzo,
+quantità, tempi, servizi). Possono coesistere.</p>
+<h5 id="53-batna">5.3 BATNA</h5>
+<p>Best Alternative to a Negotiated Agreement: migliore alternativa
+concretamente disponibile senza accordo. Valutare altri incarichi,
+condizioni attuali, ricerca clienti, conservazione di un oggetto,
+rinuncia. Una possibilità ipotetica non è una BATNA solida.</p>
+<h5 id="54-soglie">5.4 Soglie</h5>
+<p>Soglia di riserva: minimo accettabile considerando la BATNA.
+Obiettivo: risultato desiderato. Apertura: proposta iniziale motivabile.
+Esempio venditore: minimo 20 euro, obiettivo 30, apertura 37. Non
+comunicare automaticamente il minimo.</p>
+<h5 id="55-zopa">5.5 ZOPA</h5>
+<p>Zone of Possible Agreement: intervallo tra minimo venditore e massimo
+acquirente, se compatibili. Esempio 25–40 euro, ampiezza 15. Se massimo
+inferiore al minimo, divario pari a minimo meno massimo. Le soglie
+altrui sono normalmente sconosciute.</p>
+<p><strong>Modulo 1 — Simulatore ZOPA:</strong> due soglie numeriche non
+negative, grafico degli intervalli, sovrapposizione o divario; esempio
+25/40; gestire uguaglianza e valori invalidi.</p>
+<h5 id="56-ancoraggio-e-criteri-oggettivi">5.6 Ancoraggio e criteri
+oggettivi</h5>
+<p>La prima proposta può influenzare il riferimento. Motivarla con
+prezzi comparabili, complessità, tempi, competenze e risultati
+documentabili. Evitare aperture arbitrarie.</p>
+<h5 id="57-domande">5.7 Domande</h5>
+<p>Qual è il vincolo principale? Quale condizione è più importante? Che
+cosa comprende il servizio? Su quali condizioni possiamo intervenire?
+Come cambierebbe con un volume garantito? Chi approva? Che cosa rimane
+da definire? Acquisire informazioni, non intrappolare.</p>
+<h5 id="58-concessioni">5.8 Concessioni</h5>
+<p>Se A, posso concedere B. Riduzione prezzo in cambio di volume
+garantito; anticipo consegna in cambio di compenso; revisione
+supplementare in cambio di scadenza estesa; sconto cumulativo per più
+prodotti; disponibilità per programmazione anticipata. Quantificare il
+costo reale.</p>
+<h5 id="59-compenso-effettivo">5.9 Compenso effettivo</h5>
+<p><strong>Modulo 2 — Laboratorio economico:</strong> compenso F, costi
+diretti C, minuti lavorazione M e gestione R, obiettivo orario T. Ore
+H=(M+R)/60; rendimento=(F-C)/H; compenso necessario=T*H+C;
+differenza=F-compenso necessario. Valori non negativi, H&gt;0. Esempio
+22,0,60,15,20: 17,60 euro/ora, compenso necessario 25 euro. Copia
+risultati. Esclusi imposte, contributi e costi non inseriti; obiettivo
+non necessariamente soglia di riserva.</p>
+<h5 id="510-pressioni">5.10 Pressioni</h5>
+<p>Ultimatum: verificare vincolo. Offerta bassa: chiedere criteri.
+Sconto immediato: esplorare alternative. Modifiche tardive: riesaminare
+valore. Silenzio: non cedere per disagio. Promesse future: distinguere
+impegni e ipotesi. Richieste gratuite: quantificare ampliamento.</p>
+<h5 id="511-chiusura">5.11 Chiusura</h5>
+<p>Verificare oggetto, compenso, quantità, scadenze, revisioni,
+pagamento, responsabilità e recesso. Conferma scritta per accordi
+significativi; valutazione giuridica nel protocollo 26.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 4 min scenario, 8 studio, 12 simulazione/preparazione, 4
+analisi, 2 conservazione. Ridotta: 1 scenario, 6 preparazione, 2
+analisi, 1 conservazione.</p>
+<h5 id="61-programmazione-effettiva">6.1 Programmazione effettiva</h5>
+<p>Backup 53: 5 sessioni, 150 minuti, tutti futuri al 3 dicembre. Una
+ricorrenza con quattro esclusioni e quattro appuntamenti
+individuali.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+<th>Tema proposto</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>05/12/2026</td>
+<td>14:30–15:00</td>
+<td>30 min</td>
+<td>Interessi, BATNA, soglie</td>
+</tr>
+<tr class="even">
+<td>11/12/2026</td>
+<td>14:10–14:40</td>
+<td>30 min</td>
+<td>ZOPA e criteri economici</td>
+</tr>
+<tr class="odd">
+<td>19/12/2026</td>
+<td>15:55–16:25</td>
+<td>30 min</td>
+<td>Domande e concessioni</td>
+</tr>
+<tr class="even">
+<td>26/12/2026</td>
+<td>15:55–16:25</td>
+<td>30 min</td>
+<td>Pressioni e controproposte</td>
+</tr>
+<tr class="odd">
+<td>02/01/2027</td>
+<td>15:55–16:25</td>
+<td>30 min</td>
+<td>Negoziazione integrata</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="62-distribuzione-indicativa">6.2 Distribuzione indicativa</h5>
+<p>Produrre rispettivamente scheda negoziale, valutazione economica,
+simulazione commerciale, repertorio risposte e procedura completa.</p>
+<h5 id="63-prima-sessione-utile">6.3 Prima sessione utile</h5>
+<p>0–4 scenario freelance ipotetico; 4–10 posizioni/interessi; 10–16
+BATNA/soglia; 16–22 proposta; 22–28 controproposta; 28–30
+conservazione.</p>
+<h4 class="mp-section" id="7-applicazione-pratica">7. Applicazione pratica</h4>
+<p>Oltre ai due moduli della sezione 5:</p>
+<h5 id="71-scheda-di-preparazione-modulo-3">7.1 Scheda di preparazione
+(modulo 3)</h5>
+<p>Campi: oggetto, interessi propri, interessi ipotizzati altrui,
+ideale, minimo, apertura, BATNA, criteri oggettivi, informazioni
+mancanti, limiti inderogabili. Copia Markdown; prompt IA per debolezze,
+ipotesi non verificate, alternative e controproposte senza presumere
+intenzioni.</p>
+<div class="mp-tool" data-b7="22-2" id="mp-b7-22-2"><h5>Preparazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="72-comparatore-modulo-4">7.2 Comparatore (modulo 4)</h5>
+<p>Tre righe modificabili: proposta A, B, alternativa. Nome, compenso,
+costi, ore. Margine=compenso-costi; rendimento=margine/ore. Ore
+positive, valori non negativi. Esempi 100/10/5; 80/5/3; 60/0/2. Copia
+tabella. Considerare separatamente rischio, continuità, pagamento,
+disponibilità. Prima di imposte e contributi.</p>
+<div class="mp-tool" data-b7="22-3" id="mp-b7-22-3"><h5>Comparatore</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="73-registro-concessioni-modulo-5">7.3 Registro concessioni
+(modulo 5)</h5>
+<p>Campi concessione, contropartita, costo, beneficio. Aggiungi/elimina
+righe; formula Se [contropartita], posso concedere [concessione]. Copia
+registro.</p>
+<div class="mp-tool" data-b7="22-4" id="mp-b7-22-4"><h5>Concessioni</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="74-simulatore-modulo-6">7.4 Simulatore (modulo 6)</h5>
+<p>Contesto (freelance, colloquio, compravendita, cliente, rinnovo,
+scadenze, acquisto servizio), ruolo (venditore, acquirente, candidato,
+collaboratore), difficoltà base/intermedia/avanzata, scenario
+facoltativo. Prompt: conduci trattativa realistica a turni, assegna
+interessi e soglia nascosta all'interlocutore, attendi risposta senza
+suggerire soluzioni. Al termine valuta preparazione, domande,
+argomentazioni, concessioni, soglia e BATNA. Legittima la rinuncia, non
+premiare inganno. Copia/avvia IA.</p>
+<div class="mp-tool" data-b7="22-5" id="mp-b7-22-5"><h5>Simulatore</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="75-controllo-accordo-modulo-7">7.5 Controllo accordo (modulo
+7)</h5>
+<p>Oggetto, quantità, compenso, costi aggiuntivi, scadenze, revisioni,
+pagamento, responsabilità, diritti, modifiche/recesso, conferma scritta.
+Stati da definire/definito/non pertinente. Conteggio definiti su
+pertinenti, copia. Non certifica validità giuridica.</p>
+<div class="mp-tool" data-b7="22-6" id="mp-b7-22-6"><h5>Controllo accordo</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="76-revisione-modulo-8">7.6 Revisione (modulo 8)</h5>
+<p>Obiettivo, alternativa, proposta ricevuta, esito o rinuncia,
+concessioni, contropartite, errori, tecniche efficaci, modifica
+successiva. Esporta Markdown.</p>
+<div class="mp-tool" data-b7="22-7" id="mp-b7-22-7"><h5>Revisione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Schede di preparazione, BATNA, criteri economici, controproposte,
+concessioni, simulazioni significative, revisioni. Contratti negli
+archivi pertinenti; materiali privati, campi temporanei da esportare
+manualmente.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>Non misurare soltanto la percentuale di accordi: una rinuncia
+motivata può essere preferibile. <strong>Modulo 9 —
+Autovalutazione:</strong> interessi, BATNA, soglia, argomentazione,
+esplorazione, concessioni, pressioni, formalizzazione, rinuncia. Scala
+non standardizzata: non valutata, 0 non acquisita, 1 guidata, 2
+parziale, 3 autonoma, 4 trasferibile. Copia risultati. Primo ciclo:
+preparare una trattativa, confrontare due alternative, formulare
+controproposta e riconoscere condizioni non convenienti.</p>
+<div class="mp-tool" data-b7="22-0" id="mp-b7-22-0"><h5>ZOPA</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><div class="mp-tool" data-b7="22-1" id="mp-b7-22-1"><h5>Laboratorio economico</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><div class="mp-tool" data-b7="22-8" id="mp-b7-22-8"><h5>Autovalutazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Difficoltà</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Alternative assenti</td>
+<td>Costruire opportunità reali</td>
+</tr>
+<tr class="even">
+<td>Soglia indefinita</td>
+<td>Calcolare costi, tempi, costo opportunità</td>
+</tr>
+<tr class="odd">
+<td>Timore di perdere accordo</td>
+<td>Valutare conseguenze della rinuncia</td>
+</tr>
+<tr class="even">
+<td>Apertura arbitraria</td>
+<td>Raccogliere criteri oggettivi</td>
+</tr>
+<tr class="odd">
+<td>Informazioni insufficienti</td>
+<td>Fare domande</td>
+</tr>
+<tr class="even">
+<td>Pressione temporale</td>
+<td>Richiedere tempo</td>
+</tr>
+<tr class="odd">
+<td>Concessioni unilaterali</td>
+<td>Definire contropartite</td>
+</tr>
+<tr class="even">
+<td>Compenso ingannevole</td>
+<td>Calcolare rendimento orario</td>
+</tr>
+<tr class="odd">
+<td>Promesse future</td>
+<td>Separare impegni e ipotesi</td>
+</tr>
+<tr class="even">
+<td>Blocco</td>
+<td>Rinviare risposta e consultare scheda</td>
+</tr>
+<tr class="odd">
+<td>Accordo ambiguo</td>
+<td>Conferma scritta</td>
+</tr>
+<tr class="even">
+<td>Squilibrio</td>
+<td>Evitare bluff, costruire alternative</td>
+</tr>
+<tr class="odd">
+<td>Mancato accordo</td>
+<td>Valutare convenienza della rinuncia</td>
+</tr>
+<tr class="even">
+<td>Sessione saltata</td>
+<td>Nessun recupero automatico</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Il 2 gennaio verificare simulazioni, competenze e modelli. Livelli:
+fondamenti; tecniche operative; trattative complesse; applicazione
+autonoma. Collegamenti: 04 ricerca lavoro; 05 nuove entrate; 06
+mercatino; 07 finanze; 09 marketing; 15 comunicazione orale; 20
+relazioni; 21 pensiero critico; 26 educazione giuridica; 27 vendita; 28
+mercato; 29 clienti; 30 rischi; 33 dati; 34 scrittura persuasiva.
+Negoziazione definisce condizioni; vendita converte interesse in
+acquisto o collaborazione.</p>
+<p><strong>Il potere contrattuale più solido deriva dalla possibilità
+concreta di non accettare una proposta.</strong></p>
+<p>Nota: legenda originale consultata nell'HTML del blocco 6; calendario
+verificato nel backup 53. Risorse non verificate online. Durate interne,
+esempi e moduli proposti. Specifiche statiche dei nove moduli; HTML
+invariati.</p>
+</details><details class="mp-protocol" id="mp-protocol-27"><summary>27 · Tecniche di
+vendita</summary>
+<p>Versione 1.0 · Approvato, da sperimentare</p>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l'approvazione</h4>
+<p><strong>Obiettivo:</strong> individuare acquirenti, comprendere
+esigenze, presentare offerte, gestire obiezioni e concludere
+vendite.</p>
+<p><strong>Metodo:</strong> studio, simulazioni, sperimentazione e
+analisi delle conversioni.</p>
+<p><strong>Priorità:</strong> servizi professionali, mercatino online e
+nuove entrate autonome.</p>
+<p><strong>Strumenti:</strong> vendita consulenziale, SPIN, FAB,
+qualificazione, offerte, obiezioni, funnel e simulazioni.</p>
+<p><strong>Risultato:</strong> generare opportunità commerciali
+autonome.</p>
+<p><strong>Principio fondamentale:</strong> individuare un'esigenza e
+offrire una soluzione per cui qualcuno sia disposto a pagare. La
+persuasione non sostituisce il valore.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>27</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa e sperimentale</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Tre appuntamenti individuali</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Fine ciclo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Costruire un metodo replicabile per beni, servizi professionali e
+nuove fonti di reddito. Percorso: individuazione, qualificazione,
+comprensione delle esigenze, presentazione del valore, obiezioni,
+proposta, chiusura, analisi. Competenze: individuare acquirenti
+pertinenti, ascoltare, argomentare benefici, identificare ostacoli,
+facilitare decisioni e correggere il processo.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Applicazioni: mercatino online, giornalismo freelance, ricerca
+genealogica, ricerca documentale per creator, memorabilia calcistiche,
+recupero eccedenze aziendali e verifica della disponibilità a pagare per
+nuove iniziative. Non è stata effettuata una valutazione sistematica
+delle competenze commerciali. Partire dalla corrispondenza tra esigenze
+reali e risorse disponibili.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Risorsa</th>
+<th>Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://academy.hubspot.com/courses/inbound-sales">HubSpot
+Academy</a></td>
+<td>Vendita orientata alle esigenze</td>
+</tr>
+<tr class="even">
+<td><a href="https://trailhead.salesforce.com/">Salesforce
+Trailhead</a></td>
+<td>Processi commerciali</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.open.edu/openlearn/">OpenLearn</a></td>
+<td>Marketing e consumatori</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.huthwaiteinternational.com/">Huthwaite
+International</a></td>
+<td>SPIN</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.pon.harvard.edu/">Program on
+Negotiation</a></td>
+<td>Obiezioni e condizioni</td>
+</tr>
+<tr class="even">
+<td><a href="https://skillshop.withgoogle.com/">Google
+Skillshop</a></td>
+<td>Marketing digitale</td>
+</tr>
+<tr class="odd">
+<td><a href="https://sheets.google.com/">Google Fogli</a></td>
+<td>Opportunità e conversioni</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.hubspot.com/products/crm">HubSpot CRM</a></td>
+<td>Gestione opportunità se necessaria</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.ebay.it/">eBay</a></td>
+<td>Prezzi e transazioni concluse ove disponibili</td>
+</tr>
+<tr class="even">
+<td><a href="https://trends.google.com/">Google Trends</a></td>
+<td>Interesse relativo</td>
+</tr>
+<tr class="odd">
+<td><a href="https://chatgpt.com/">ChatGPT</a></td>
+<td>Simulazioni e offerte</td>
+</tr>
+<tr class="even">
+<td>My Day</td>
+<td>Programmazione</td>
+</tr>
+</tbody>
+</table></div>
+<p>Testi facoltativi: <em>SPIN Selling</em> (Neil Rackham), <em>To Sell
+Is Human</em> (Daniel H. Pink), <em>The Challenger Sale</em> (Matthew
+Dixon e Brent Adamson). Non richiedere acquisti; un foglio di calcolo
+può sostituire inizialmente un CRM.</p>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 27 · Tecniche di vendita: 01 Concetti e tecniche
+commerciali; 02 Profili degli acquirenti; 03 Costruzione delle offerte;
+04 Obiezioni e risposte; 05 Simulazioni commerciali; 06 Esperimenti e
+risultati; 07 Modelli riutilizzabili; Repertorio delle tecniche di
+vendita.md.</p>
+<p>Selezionare un bene materiale, un servizio già erogabile e un
+servizio da sperimentare. Definire destinatario, problema, prezzo
+ipotizzato, risorse e prove.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-marketing-vendita-negoziazione-e-gestione-clienti">5.1.
+Marketing, vendita, negoziazione e gestione clienti</h5>
+<p>09 genera interesse; 27 converte interesse in acquisto; 22 definisce
+condizioni; 29 mantiene e sviluppa rapporti. Le fasi possono
+sovrapporsi.</p>
+<h5 id="52-qualificazione">5.2. Qualificazione</h5>
+<p>BANT adattato: budget, authority (potere decisionale), need
+(esigenza), timing (tempistica), compatibilità operativa. Distinguere
+informazioni sconosciute e incompatibilità effettive.</p>
+<h5 id="53-vendita-transazionale-e-consulenziale">5.3. Vendita
+transazionale e consulenziale</h5>
+<p>Transazionale: prodotto definito, prezzo, disponibilità e conclusione
+(es. CD). Consulenziale: analisi del problema, proposta personalizzata,
+dimostrazione del valore e accordo (es. ricerca per creator). Adattare
+il processo alla complessità.</p>
+<h5 id="54-spin">5.4. SPIN</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Fase</th>
+<th>Funzione</th>
+<th>Esempio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Situation</td>
+<td>Contesto</td>
+<td>Come organizzate le ricerche per i video?</td>
+</tr>
+<tr class="even">
+<td>Problem</td>
+<td>Difficoltà</td>
+<td>Quale fase richiede più tempo?</td>
+</tr>
+<tr class="odd">
+<td>Implication</td>
+<td>Conseguenze</td>
+<td>Questo limita il numero di contenuti pubblicati?</td>
+</tr>
+<tr class="even">
+<td>Need-payoff</td>
+<td>Beneficio</td>
+<td>Quale vantaggio avrebbe un dossier di fonti selezionate?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non amplificare artificialmente problemi inesistenti.</p>
+<h5 id="55-fab">5.5. FAB</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Caratteristica</th>
+<th>Vantaggio</th>
+<th>Beneficio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fonti documentate</td>
+<td>Verificabilità</td>
+<td>Riduzione del lavoro di ricerca</td>
+</tr>
+<tr class="even">
+<td>Formato strutturato</td>
+<td>Consultazione immediata</td>
+<td>Rapidità produttiva</td>
+</tr>
+<tr class="odd">
+<td>Esperienza editoriale</td>
+<td>Selezione delle informazioni</td>
+<td>Minore dispersione</td>
+</tr>
+<tr class="even">
+<td>Foto dettagliate</td>
+<td>Condizioni valutabili</td>
+<td>Minore incertezza</td>
+</tr>
+</tbody>
+</table></div>
+<p>Collegare benefici pertinenti a caratteristiche effettive e prove
+disponibili.</p>
+<h5 id="56-costruzione-dellofferta">5.6. Costruzione dell'offerta</h5>
+<p>Definire destinatario, problema, risultato consegnato, metodo, prove,
+condizioni e passaggio successivo. Esempio da validare: dossier per
+creator storici, automobilistici o sportivi, con cronologia, fonti, dati
+e spunti narrativi. Prova: dossier dimostrativo. Prezzo e tempi da
+verificare rispetto a carico di lavoro e disponibilità a pagare.</p>
+<h5 id="57-riduzione-dellincertezza">5.7. Riduzione dell'incertezza</h5>
+<p>Qualità: portfolio; condizioni: fotografie accurate; affidabilità:
+referenze autentiche; tempi: scadenze realistiche; risultato: perimetro
+preciso; prezzo: spiegazione dell'offerta. Vietare testimonianze
+inventate, promesse irrealistiche e scarsità artificiale.</p>
+<h5 id="58-obiezioni">5.8. Obiezioni</h5>
+<p>Ascoltare, chiarire, identificare l'ostacolo, rispondere, verificare.
+Prezzo: distinguere budget e valore; disinteresse: accettarlo;
+esitazione: verificare informazioni mancanti; fiducia: esempio
+pertinente; fornitore esistente: esigenze complementari; tempistica:
+eventuale ricontatto concordato; qualità: precisare risultato e limiti.
+Non tutte le obiezioni sono superabili.</p>
+<h5 id="59-chiusura">5.9. Chiusura</h5>
+<p>Proporre un passaggio concreto: acquisto diretto, riepilogo delle
+condizioni, primo incarico retribuito, scelta tra alternative o data di
+riesame. Non presumere consenso.</p>
+<h5 id="510-follow-up">5.10. Follow-up</h5>
+<p>Giorno 0 proposta; dopo 3–5 giorni lavorativi primo ricontatto se
+appropriato; dopo ulteriori 7–10 giorni eventuale ultimo ricontatto; poi
+archiviazione o nuovo contatto motivato. Intervalli indicativi.
+Rispettare rifiuti, richieste di non essere ricontattati e norme
+applicabili.</p>
+<h5 id="511-conversione">5.11. Conversione</h5>
+<p>Esempio inventato: 100 contatti, 30 risposte, 15 conversazioni, 8
+proposte, 3 vendite. Conversione totale 3%, proposte 37,5%. Analizzare
+le singole fasi usando la stessa coorte; distinguere opportunità aperte
+e perse. Non sono benchmark.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 4 min scenario, 8 studio, 12 simulazione/applicazione, 4
+analisi, 2 conservazione. Ridotta: 1+6+2+1 minuti.</p>
+<h5 id="61-programmazione-effettiva">6.1. Programmazione effettiva</h5>
+<p>Backup 53: tre appuntamenti individuali, 90 minuti complessivi, tutti
+futuri alla data di elaborazione.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>19/12/2026</td>
+<td>10:35–11:05</td>
+<td>30 min</td>
+</tr>
+<tr class="even">
+<td>26/12/2026</td>
+<td>10:35–11:05</td>
+<td>30 min</td>
+</tr>
+<tr class="odd">
+<td>02/01/2027</td>
+<td>15:20–15:50</td>
+<td>30 min</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="62-distribuzione-indicativa">6.2. Distribuzione indicativa</h5>
+<p>19 dicembre: qualificazione e SPIN, prima scheda. 26 dicembre:
+offerta, FAB, obiezioni, proposta riutilizzabile. 2 gennaio: chiusura,
+follow-up, conversione, simulazione completa.</p>
+<h5 id="63-prima-sessione-utile">6.3. Prima sessione utile</h5>
+<p>0–4 servizio ipotetico; 4–10 profilo cliente; 10–16 quattro domande
+SPIN; 16–22 simulazione; 22–27 esigenze e benefici; 27–30
+conservazione.</p>
+<h4 class="mp-section" id="7-applicazione-pratica">7. Applicazione pratica</h4>
+<p>Specifiche statiche dei moduli da implementare negli HTML. Campi
+temporanei, esportazione manuale, nessuna sincronizzazione
+automatica.</p>
+<h5 id="71-qualificatore-delle-opportunità">7.1. Qualificatore delle
+opportunità</h5>
+<p>Campi: contatto/tipologia; budget, potere decisionale, esigenza,
+tempistica, compatibilità. Per ciascuno selezione da
+verificare/compatibile/parziale/non compatibile e nota di evidenza.
+Conteggi per stato, copia. Nessuna probabilità automatica;
+incompatibilità essenziali non compensabili.</p>
+<div class="mp-tool" data-b7="27-0" id="mp-b7-27-0"><h5>Qualificazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="72-generatore-spin">7.2. Generatore SPIN</h5>
+<p>Campi: offerta, destinatario, esigenza ipotizzata. Prompt: elaborare
+tre domande per ogni categoria Situation, Problem, Implication,
+Need-payoff, spiegare funzione, non presumere problemi, adattare alle
+risposte. Copia e avvio IA.</p>
+<div class="mp-tool" data-b7="27-1" id="mp-b7-27-1"><h5>SPIN</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="73-matrice-fab">7.3. Matrice FAB</h5>
+<p>Campi caratteristica, vantaggio, beneficio, prova disponibile/da
+acquisire. Aggiunta, eliminazione, copia delle righe; primi tre campi
+obbligatori.</p>
+<div class="mp-tool" data-b7="27-2" id="mp-b7-27-2"><h5>FAB</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="74-costruttore-offerta">7.4. Costruttore offerta</h5>
+<p>Nove campi: prodotto/servizio, destinatario, esigenza, risultato,
+metodo, prove, prezzo/condizioni, limiti, passaggio successivo.
+Esportazione Markdown e prompt per analizzare lacune, benefici non
+dimostrati, elementi distintivi e obiezioni senza inventare prove o
+condizioni.</p>
+<div class="mp-tool" data-b7="27-3" id="mp-b7-27-3"><h5>Offerta</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="75-repertorio-obiezioni">7.5. Repertorio obiezioni</h5>
+<p>Campi: obiezione, categoria (prezzo, fiducia, pertinenza, tempistica,
+qualità, concorrenza, informazioni insufficienti, disinteresse),
+chiarimento, risposta. Aggiungi/elimina/copia. Obiezione e risposta
+obbligatorie.</p>
+<div class="mp-tool" data-b7="27-4" id="mp-b7-27-4"><h5>Obiezioni</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="76-simulatore-vendita">7.6. Simulatore vendita</h5>
+<p>Contesto (servizio professionale, mercatino, genealogia, creator,
+memorabilia, digitale, nuova iniziativa), fase (intero processo,
+qualificazione, esigenze, offerta, obiezioni, chiusura, follow-up),
+difficoltà base/intermedia/avanzata, scenario facoltativo. Prompt:
+interlocutore realistico con esigenze, budget, criteri non tutti
+comunicati; un turno alla volta; obiezioni realistiche; ammettere
+incompatibilità; valutare qualificazione, ascolto, valore, obiezioni,
+correttezza e chiusura. Non premiare pressioni o inganni. Copia/avvio
+IA.</p>
+<div class="mp-tool" data-b7="27-5" id="mp-b7-27-5"><h5>Simulatore vendita</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="77-analizzatore-conversioni">7.7. Analizzatore conversioni</h5>
+<p>Cinque conteggi interi non negativi e non crescenti: contatti,
+risposte, conversazioni, proposte, vendite. Default dimostrativo
+100/30/15/8/3. Barre rispetto ai contatti; conversioni tra fasi = fase
+corrente / precedente ×100; totale = vendite/contatti; conversione
+proposte = vendite/proposte. Denominatore zero: N/D. Differenze tra fasi
+non equivalgono necessariamente a perdite definitive. Copia risultati.
+Stessa coorte e periodo.</p>
+<div class="mp-tool" data-b7="27-6" id="mp-b7-27-6"><h5>Conversioni</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="78-calcolatore-obiettivi">7.8. Calcolatore obiettivi</h5>
+<p>Margine mensile obiettivo G, margine medio per vendita M, conversione
+ipotizzata C (1–100%), giorni operativi D interi positivi. Default
+500/50/10/20. Vendite = ceil(G/M); contatti = ceil(vendite/(C/100));
+media giornaliera = contatti/D; margine risultante = vendite×M.
+Sensibilità per C=2,5,10,20,30%. Copia. Modello deterministico, non
+garanzia; costi pertinenti da includere, imposte e contributi non
+automatici.</p>
+<div class="mp-tool" data-b7="27-7" id="mp-b7-27-7"><h5>Obiettivi</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Profili acquirenti, domande, matrici FAB, modelli di offerta,
+repertorio obiezioni, simulazioni significative, conversioni,
+esperimenti. Evitare duplicazione con archivi economici e protocollo
+29.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>Distinguere competenze e risultati: vendita occasionale non prova
+replicabilità; mancata vendita non prova incompetenza. Primo ciclo utile
+se produce un'offerta completa, una simulazione e indicatori per un
+esperimento.</p>
+<h5 id="modulo-9--autovalutazione">Modulo 9 · Autovalutazione</h5>
+<p>Otto dimensioni: qualificazione, esigenze, domande, benefici,
+offerta, obiezioni, chiusura/follow-up, conversioni. Scala non valutata
+oppure 0 non acquisita, 1 guidata, 2 parziale, 3 autonoma, 4
+trasferibile. Barre e copia. Scala personale non standardizzata.</p>
+<div class="mp-tool" data-b7="27-8" id="mp-b7-27-8"><h5>Autovalutazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Difficoltà</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Assenza di clienti</td>
+<td>Riesaminare destinatari e canali</td>
+</tr>
+<tr class="even">
+<td>Contatti poco pertinenti</td>
+<td>Migliorare qualificazione</td>
+</tr>
+<tr class="odd">
+<td>Offerta generica</td>
+<td>Definire risultato</td>
+</tr>
+<tr class="even">
+<td>Valore poco chiaro</td>
+<td>Matrice FAB</td>
+</tr>
+<tr class="odd">
+<td>Mancanza di referenze</td>
+<td>Esempio autentico</td>
+</tr>
+<tr class="even">
+<td>Prezzo contestato</td>
+<td>Chiarire prima di scontare</td>
+</tr>
+<tr class="odd">
+<td>Timore del rifiuto</td>
+<td>Simulazioni a basso rischio</td>
+</tr>
+<tr class="even">
+<td>Insistenza</td>
+<td>Limitare follow-up</td>
+</tr>
+<tr class="odd">
+<td>Poche proposte</td>
+<td>Riesaminare esigenze</td>
+</tr>
+<tr class="even">
+<td>Poche vendite</td>
+<td>Verificare valore, prezzo, fiducia, pertinenza</td>
+</tr>
+<tr class="odd">
+<td>Margini bassi</td>
+<td>Calcolare costi e tempi</td>
+</tr>
+<tr class="even">
+<td>Campione insufficiente</td>
+<td>Evitare conclusioni premature</td>
+</tr>
+<tr class="odd">
+<td>Dipendenza da formule</td>
+<td>Tornare alle esigenze</td>
+</tr>
+<tr class="even">
+<td>Sessione saltata</td>
+<td>Nessun recupero automatico</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Revisione 2 gennaio. Livelli: fondamenti; tecniche operative;
+sperimentazione commerciale; metodo replicabile. Collegamenti: 05 nuove
+entrate, 06 mercatino, 08 networking, 09 marketing, 15 comunicazione
+orale, 20 relazioni, 22 negoziazione, 28 mercato, 29 clienti, 31
+creatività, 33 dati, 34 scrittura persuasiva, 51 metodi operativi. Il
+protocollo sviluppa competenze commerciali; le attività economiche le
+applicano.</p>
+<p><strong>Non cercare soltanto qualcosa da vendere. Cercare qualcuno
+per cui ciò che si può offrire abbia un valore concreto.</strong></p>
+<p>Nota: legenda originale consultata nell'HTML del blocco 6;
+appuntamenti verificati nel backup 53. Risorse esterne non verificate
+online. Durate interne, esempi, scale e nove moduli proposti. Testo
+sintetizzato e specifiche statiche. HTML invariati fino al completamento
+del blocco.</p>
+</details><details class="mp-protocol" id="mp-protocol-28"><summary>28 · Analisi di
+mercato</summary>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l'approvazione</h4>
+<p><strong>Obiettivo:</strong> valutare domanda, concorrenza e
+sostenibilità commerciale prima di investire risorse.
+<strong>Metodo:</strong> ricerca documentale, benchmarking, stime dal
+basso e validazione a costo contenuto. <strong>Priorità:</strong> nuove
+entrate autonome, servizi remoti e compravendita.
+<strong>Strumenti:</strong> segmentazione, TAM-SAM-SOM, matrici
+competitive, analisi economica ed esperimenti.
+<strong>Risultato:</strong> distinguere intuizioni interessanti da
+opportunità sostenute da evidenze. <strong>Principio:</strong>
+verificare la domanda pagante prima di costruire l'offerta.</p>
+<h4 class="mp-section" id="protocollo-integrale">Protocollo integrale</h4>
+<p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>28</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa e sperimentale</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Variabile</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Fine ciclo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Costruire una procedura standardizzata: idea → mercato → domanda →
+concorrenza → sostenibilità → barriere → validazione → decisione.
+Acquisire competenze di segmentazione, ricerca competitiva, analisi dei
+prezzi, differenziazione, stima di costi e ricavi, progettazione di
+esperimenti e selezione delle opportunità.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Ipotesi</th>
+<th>Questione da verificare</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ricerca genealogica</td>
+<td>Chi paga per ricostruire la storia familiare?</td>
+</tr>
+<tr class="even">
+<td>Ricerca per creator</td>
+<td>Quanto vale il tempo risparmiato?</td>
+</tr>
+<tr class="odd">
+<td>Memorabilia calcistiche</td>
+<td>Quali oggetti hanno domanda e provenienza documentabile?</td>
+</tr>
+<tr class="even">
+<td>Eccedenze aziendali</td>
+<td>Quali beni inutilizzati conservano valore?</td>
+</tr>
+<tr class="odd">
+<td>Tutoraggio italiano</td>
+<td>Quali segmenti sono meno serviti?</td>
+</tr>
+<tr class="even">
+<td>Ricambi introvabili</td>
+<td>Quanto vale il reperimento?</td>
+</tr>
+<tr class="odd">
+<td>Ricerca appalti</td>
+<td>Quali imprese delegano il monitoraggio?</td>
+</tr>
+<tr class="even">
+<td>Servizi editoriali</td>
+<td>Quali esigenze restano insoddisfatte?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Privilegiare iniziative senza capitale iniziale, da casa con PC, con
+competenze possedute o acquisibili gratuitamente. Domanda e
+accessibilità sono distinte.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<p>Formazione: <a href="https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis">SBA</a>,
+<a href="https://www.open.edu/openlearn/">OpenLearn</a>, <a href="https://www.ycombinator.com/library">Y Combinator</a>, <a href="https://www.strategyzer.com/library">Strategyzer</a>, <a href="https://academy.hubspot.com/">HubSpot Academy</a>.</p>
+<p>Fonti: <a href="https://trends.google.com/">Google Trends</a> per
+interesse relativo e stagionalità; <a href="https://ads.google.com/home/tools/keyword-planner/">Keyword
+Planner</a> per stime delle ricerche secondo accesso; <a href="https://www.istat.it/">ISTAT</a>, <a href="https://ec.europa.eu/eurostat/">Eurostat</a>, <a href="https://ourworldindata.org/">Our World in Data</a> per
+statistiche; <a href="https://www.registroimprese.it/">Registro
+Imprese</a> per informazioni societarie anche a pagamento; <a href="https://maps.google.com/">Google Maps</a> per distribuzione e
+recensioni; <a href="https://www.reddit.com/">Reddit</a> per
+discussioni; <a href="https://www.ebay.it/">eBay</a> per prezzi e
+transazioni consultabili; <a href="https://www.fiverr.com/">Fiverr</a>,
+<a href="https://www.upwork.com/">Upwork</a>, <a href="https://preply.com/">Preply</a> per offerte e segmenti; <a href="https://sheets.google.com/">Google Fogli</a> per elaborazione.</p>
+<p>Testi facoltativi: The Mom Test (Rob Fitzpatrick), Testing Business
+Ideas (David Bland e Alexander Osterwalder), Value Proposition Design
+(Alexander Osterwalder e altri). Nessun acquisto obbligatorio.
+Accessibilità attuale delle risorse non verificata online.</p>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 28 · Analisi di mercato: 01 Concetti e metodi; 02 Fonti e
+banche dati; 03 Analisi della domanda; 04 Analisi dei concorrenti; 05
+Modelli economici; 06 Esperimenti di validazione; 07 Dossier di mercato;
+Modello standard di analisi di mercato.md. Selezionare un caso di
+studio. Non duplicare il repertorio delle idee del protocollo 05.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-definizione-del-mercato">5.1 Definizione del mercato</h5>
+<p>Definire esigenza, cliente e soluzioni. Esempi: genealogia →
+discendenti di emigrati italiani; giornalismo → creator di video
+storici; compravendita → collezionisti di memorabilia documentate;
+formazione → italiano conversazionale; ricambi → proprietari di veicoli
+fuori produzione.</p>
+<h5 id="52-segmentazione">5.2 Segmentazione</h5>
+<p>Distinguere privati, emigrati e professionisti nel caso genealogico.
+Valutare esigenze, capacità di spesa, accessibilità, frequenza e
+alternative. Segmenti illustrativi, non verificati.</p>
+<h5 id="53-bisogni-insoddisfatti">5.3 Bisogni insoddisfatti</h5>
+<p>Ricercare recensioni negative ricorrenti, richieste di aiuto, attese,
+prezzi contestati, procedure complicate, prodotti irreperibili, attività
+ripetitive e informazioni frammentate. Una lamentela non dimostra
+domanda pagante.</p>
+<h5 id="54-gerarchia-delle-evidenze">5.4 Gerarchia delle evidenze</h5>
+<p>Intuizione → segnali pubblici → comportamenti osservabili → impegni
+concreti → transazioni. Gerarchia qualitativa, non probabilità. Una
+vendita isolata non dimostra sostenibilità.</p>
+<h5 id="55-concorrenza">5.5 Concorrenza</h5>
+<p>Diretta: servizi simili; indiretta: soluzioni differenti per la
+stessa esigenza; sostitutiva: alternative all'acquisto. Rilevare
+destinatario, offerta, prezzo, tempi, affidabilità, canali, punti di
+forza e criticità documentate. Assenza di concorrenti non equivale a
+opportunità.</p>
+<h5 id="56-benchmarking">5.6 Benchmarking</h5>
+<p>Confrontare perimetro, quantità, profondità, tempi, revisioni, costi,
+prove e personalizzazione. Esempi puramente illustrativi: ricerca
+preliminare 30 €, circoscritta 80 €, dossier 150 €, ricostruzione
+articolata 250 €. Separare prezzi richiesti e transazioni.</p>
+<h5 id="57-tam-sam-som">5.7 TAM-SAM-SOM</h5>
+<p>TAM: mercato totale teorico; SAM: mercato servibile; SOM: parte
+realisticamente acquisibile nel periodo. Privilegiare stime bottom-up:
+clienti raggiungibili × conversione, limitati dalla capacità produttiva,
+× ricavo medio. Non applicare quote arbitrarie a mercati globali.</p>
+<h5 id="58-barriere">5.8 Barriere</h5>
+<p>Verificare capitale, competenze, accesso alle risorse, distribuzione,
+reputazione, normativa, concorrenza e tempo. Vincoli inderogabili non
+compensabili.</p>
+<h5 id="59-differenziazione">5.9 Differenziazione</h5>
+<p>Esaminare specializzazione, rapidità, qualità documentale,
+personalizzazione, lingua, formato, assistenza e semplicità. Mappa
+illustrativa prezzo-specializzazione: uno spazio vuoto è un'ipotesi, non
+prova di domanda.</p>
+<h5 id="510-sostenibilità">5.10 Sostenibilità</h5>
+<p>Margine unitario = prezzo − costo variabile. Pareggio =
+arrotondamento per eccesso dei costi fissi / margine positivo. Risultato
+= margine × vendite − costi fissi. Rendimento orario = risultato / ore
+totali incluse acquisizione e gestione. Considerare anche il costo
+opportunità del tempo.</p>
+<h5 id="511-validazione">5.11 Validazione</h5>
+<p>Transazioni comparabili, interviste, dossier dimostrativi, annunci
+autentici, proposte mirate, pilota retribuito, vendite ripetute.
+Scegliere l'esperimento meno costoso che riduca un'incertezza rilevante.
+Non costruire anticipatamente un servizio completo.</p>
+<h5 id="512-interviste">5.12 Interviste</h5>
+<p>Chiedere quando si è presentata l'esigenza, come è stata risolta,
+quanto è costata, quanto tempo ha richiesto e quali ostacoli hanno
+impedito l'acquisto. Privilegiare comportamenti rispetto a dichiarazioni
+ipotetiche. Non mascherare una vendita da intervista.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 3 min domanda, 8 studio, 12 applicazione, 5 valutazione, 2
+conservazione. Ridotta: 1 + 6 + 2 + 1 min.</p>
+<h5 id="61-programmazione-effettiva-backup-53">6.1 Programmazione
+effettiva (backup 53)</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>03/12/2026</td>
+<td>09:00–09:30</td>
+<td>30 min</td>
+</tr>
+<tr class="even">
+<td>17/12/2026</td>
+<td>09:25–09:55</td>
+<td>30 min</td>
+</tr>
+<tr class="odd">
+<td>29/12/2026</td>
+<td>09:25–09:55</td>
+<td>30 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tre appuntamenti individuali, 90 minuti totali; due futuri, 60
+minuti. Il 3 dicembre non risulta completato, ma l'orario è trascorso.
+Nessun recupero automatico.</p>
+<h5 id="62-distribuzione-indicativa">6.2 Distribuzione indicativa</h5>
+<p>17 dicembre: segmentazione, domanda, concorrenza; prima analisi
+esplorativa. 29 dicembre: sostenibilità, barriere e validazione; modello
+ed esperimento. Non pretendere un'analisi esaustiva in 60 minuti.</p>
+<h5 id="63-prima-sessione-utile">6.3 Prima sessione utile</h5>
+<p>Caso suggerito: genealogia. 0–4 segmento; 4–8 tre ipotesi; 8–17
+concorrenti; 17–23 prezzi e segnali di acquisto; 23–27 evidenze e
+lacune; 27–30 conservazione e prossimo passo.</p>
+<h4 class="mp-section" id="7-applicazione-pratica--specifiche-dei-moduli">7. Applicazione
+pratica — specifiche dei moduli</h4>
+<h5 id="71-generatore-piano-di-ricerca">7.1 Generatore piano di
+ricerca</h5>
+<p>Campi: iniziativa, segmento, area geografica, budget, tipo
+(esplorativa/domanda/concorrenza/prezzi/nicchie/validazione). Prompt:
+costruisci un piano con ipotesi, fonti gratuite, concorrenti, domanda,
+prezzi, barriere ed esperimenti; separa fatti, stime e lacune; non
+inventare dati; collega le fonti e organizza sessioni da 30 minuti.
+Copia e avvio ChatGPT.</p>
+<div class="mp-tool" data-b7="28-0" id="mp-b7-28-0"><h5>Piano ricerca</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="72-registro-evidenze">7.2 Registro evidenze</h5>
+<p>Campi: ipotesi, fonte e data, osservazione, livello
+(intuizione/segnale/comportamento/impegno/transazione), direzione
+favorevole/contraria/ambigua. Aggiunta, eliminazione, copia. Non sommare
+evidenze eterogenee; verificare indipendenza, pertinenza e
+rappresentatività.</p>
+<div class="mp-tool" data-b7="28-1" id="mp-b7-28-1"><h5>Evidenze</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="73-matrice-competitiva">7.3 Matrice competitiva</h5>
+<p>Campi: concorrente, fonte e data, segmento, offerta, prezzo, tempi,
+punti di forza, criticità documentate, differenziazione. Aggiunta,
+eliminazione, esportazione.</p>
+<div class="mp-tool" data-b7="28-2" id="mp-b7-28-2"><h5>Concorrenza</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="74-analizzatore-prezzi">7.4 Analizzatore prezzi</h5>
+<p>Input multilinea prezzi comparabili non negativi; accettare virgola
+decimale. Calcolare numerosità, media, mediana, minimo, massimo. Grafico
+ordinato delle prime 30 osservazioni; statistiche su tutte. Copia.
+Default dimostrativo 30,45,50,65,80,100,150. Separare prezzi richiesti e
+transazioni; campione non necessariamente rappresentativo.</p>
+<div class="mp-tool" data-b7="28-3" id="mp-b7-28-3"><h5>Prezzi</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="75-mercato-accessibile">7.5 Mercato accessibile</h5>
+<p>Input TAM, SAM, raggiungibili, conversione 0–100%, ricavo medio
+annuo, capacità annua. Validare conteggi interi non negativi,
+raggiungibili ≤ SAM ≤ TAM. Attesi = raggiungibili × conversione/100; SOM
+= min(attesi, capacità); ricavi = SOM × ricavo medio. Grafico rispetto
+al TAM, avviso capacità, copia. Default dimostrativi
+10000,1000,200,5%,100 €,30. Stima non garantita.</p>
+<div class="mp-tool" data-b7="28-4" id="mp-b7-28-4"><h5>Mercato accessibile</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="76-sostenibilità-economica">7.6 Sostenibilità economica</h5>
+<p>Input prezzo, costo variabile, costi fissi mensili, vendite intere,
+ore per vendita, ore mensili acquisizione/gestione, obiettivo economico.
+Ricavi = prezzo × vendite; margine = prezzo − costo variabile; risultato
+= margine × vendite − fissi; ore = vendite × ore unitarie + ore
+gestione; rendimento = risultato/ore se positive; pareggio =
+ceil(fissi/margine); vendite obiettivo =
+ceil((fissi+obiettivo)/margine); ore obiettivo = vendite obiettivo × ore
+unitarie + ore gestione. Pareggio e obiettivo N/D se margine non
+positivo. Validare input non negativi. Copia. Default 60 €,5 €,0
+€,10,3h,10h,500 €. Prima di imposte e contributi; ipotesi di tempi e
+costi costanti.</p>
+<div class="mp-tool" data-b7="28-5" id="mp-b7-28-5"><h5>Sostenibilità</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="77-comparatore-opportunità">7.7 Comparatore opportunità</h5>
+<p>Tre iniziative modificabili. Vincoli inderogabili: da
+verificare/compatibile/incompatibile. Sette criteri 1–5 o non valutato:
+evidenze domanda, accessibilità clienti, competenze, margine,
+differenziazione, rapidità validazione, replicabilità. Somma /35 solo se
+tutti valutati e nessuna incompatibilità; pesi uguali. Copia. Non è una
+probabilità di successo.</p>
+<div class="mp-tool" data-b7="28-6" id="mp-b7-28-6"><h5>Comparatore opportunità</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="78-esperimento">7.8 Esperimento</h5>
+<p>Campi: iniziativa, ipotesi critica, evidenze, esperimento minimo,
+destinatari, tempo e costo massimo, indicatore, soglia predefinita,
+risultato, decisione. Copia e prompt per verificare pertinenza,
+distorsioni, campione e alternative meno costose senza inventare
+risultati.</p>
+<div class="mp-tool" data-b7="28-7" id="mp-b7-28-7"><h5>Esperimento</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="79-dossier-conclusivo">7.9 Dossier conclusivo</h5>
+<p>Campi: iniziativa, segmento, problema, domanda, concorrenti, prezzi,
+differenziazione, barriere, sostenibilità, lacune, prossimo esperimento.
+Decisione: sviluppare/modificare/approfondire/sospendere/scartare.
+Esportazione. Moduli temporanei, senza autosalvataggio; conservare
+materiali significativi nell'archivio privato.</p>
+<div class="mp-tool" data-b7="28-8" id="mp-b7-28-8"><h5>Dossier</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Modelli, fonti, evidenze, matrici competitive, prezzi, simulazioni,
+esperimenti e dossier. Registrare fonte, data e condizioni di
+rilevazione.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>Modulo 10: autovalutazione di definizione mercato, segmentazione,
+evidenze, concorrenza, prezzi, dimensionamento, barriere, sostenibilità,
+esperimenti e decisioni. Scala 0 non acquisita, 1 guidata, 2 parziale, 3
+autonoma, 4 trasferibile, oppure non valutata. Copia. Scala personale
+non standardizzata. Primo ciclo utile se produce un dossier esplorativo,
+distingue evidenze e ipotesi e progetta un esperimento.</p>
+<div class="mp-tool" data-b7="28-9" id="mp-b7-28-9"><h5>Autovalutazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Difficoltà</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mercato ampio</td>
+<td>Restringere segmento</td>
+</tr>
+<tr class="even">
+<td>Dati ufficiali assenti</td>
+<td>Fonti alternative con limiti dichiarati</td>
+</tr>
+<tr class="odd">
+<td>Ricerche senza acquisti</td>
+<td>Evidenze transazionali</td>
+</tr>
+<tr class="even">
+<td>Concorrenti difficili da trovare</td>
+<td>Alternative indirette e sostitutive</td>
+</tr>
+<tr class="odd">
+<td>Prezzi non comparabili</td>
+<td>Uniformare perimetro</td>
+</tr>
+<tr class="even">
+<td>Stime sproporzionate</td>
+<td>Bottom-up</td>
+</tr>
+<tr class="odd">
+<td>Margini apparenti</td>
+<td>Includere tempi e acquisizione</td>
+</tr>
+<tr class="even">
+<td>Vincoli incompatibili</td>
+<td>Modificare o sospendere</td>
+</tr>
+<tr class="odd">
+<td>Attaccamento all'idea</td>
+<td>Cercare evidenze contrarie</td>
+</tr>
+<tr class="even">
+<td>Nessuna risposta</td>
+<td>Riesaminare canale, segmento, proposta</td>
+</tr>
+<tr class="odd">
+<td>Analisi interminabile</td>
+<td>Limite temporale ed esperimento minimo</td>
+</tr>
+<tr class="even">
+<td>Dati IA non verificabili</td>
+<td>Fonti originali</td>
+</tr>
+<tr class="odd">
+<td>Esperimento negativo</td>
+<td>Distinguere fallimento ipotesi e metodo</td>
+</tr>
+<tr class="even">
+<td>Sessione saltata</td>
+<td>Nessun recupero automatico</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>29 dicembre: verificare strumenti, informazioni determinanti e
+lacune. Livelli successivi: esplorazione → valutazione economica →
+validazione → metodo standardizzato.</p>
+<p>Collegamenti: 05 applicazione economica; 06 compravendita; 09
+marketing; 21 evidenze; 22 condizioni; 27 vendita; 29 clienti; 30
+rischi; 31 generazione idee; 32 ricerca e archiviazione; 33 analisi
+quantitativa; 51 procedure. Il protocollo 28 è il filtro tra generazione
+e sperimentazione delle idee.</p>
+<p><strong>Non innamorarsi dell'idea. Verificare se il problema esiste,
+se qualcuno paga per risolverlo e se si dispone dei mezzi per farlo
+meglio o diversamente.</strong></p>
+<p>Nota: legenda originale consultata nell'HTML blocco 6, calendario
+verificato nel backup 53. Esempi, durate interne, scale e dieci moduli
+sono proposte operative. Risorse esterne non verificate online. Versione
+Markdown sintetizzata con specifiche statiche. HTML invariati.</p>
+</details><details class="mp-protocol" id="mp-protocol-29"><summary>29 · Gestione
+dei clienti</summary>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l'approvazione</h4>
+<p><strong>Obiettivo:</strong> gestire autonomamente i rapporti
+commerciali, favorendo continuità, affidabilità e sostenibilità.</p>
+<p><strong>Metodo:</strong> ciclo di vita del cliente, aspettative,
+richieste, redditività, fidelizzazione e simulazioni.</p>
+<p><strong>Priorità:</strong> collaborazioni freelance, committenti
+diretti, servizi autonomi e diversificazione.</p>
+<p><strong>Strumenti:</strong> onboarding, registro richieste,
+calcolatori economici, analisi della concentrazione, report, simulazioni
+e sviluppo commerciale.</p>
+<p><strong>Risultato:</strong> mantenere e sviluppare le collaborazioni
+vantaggiose, riconoscendo quelle insostenibili.</p>
+<p><strong>Principio fondamentale:</strong> mantenere un cliente non
+significa assecondarne ogni richiesta. Una collaborazione deve produrre
+valore per entrambe le parti.</p>
+<h4 class="mp-section" id="protocollo-integrale">Protocollo integrale</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>29</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa e sperimentale</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Tre appuntamenti individuali</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Al termine del ciclo</td>
+</tr>
+<tr class="odd">
+<td>Versione</td>
+<td>1.0, Approvato, da sperimentare</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Costruire un metodo replicabile per avvio, definizione delle
+aspettative, organizzazione, erogazione, comunicazione dei risultati,
+verifica, sviluppo, rinnovo o conclusione. Competenze: onboarding,
+organizzazione, comunicazione, prevenzione, fidelizzazione, sviluppo,
+riattivazione, redditività, offboarding.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Applicazioni: giornalismo freelance, nuovi committenti, genealogia,
+ricerca per creator, tutoraggio linguistico, servizi digitali, mercatino
+online. Aumentare il valore delle collaborazioni esistenti e ridurre la
+dipendenza dal singolo committente. Una collaborazione stabile è una
+risorsa; una collaborazione dalla quale dipende quasi tutto il reddito
+rappresenta anche un rischio. La fidelizzazione non deve ostacolare la
+diversificazione.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Risorsa</th>
+<th>Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://academy.hubspot.com/">HubSpot Academy</a></td>
+<td>Customer service e CRM</td>
+</tr>
+<tr class="even">
+<td><a href="https://trailhead.salesforce.com/">Salesforce
+Trailhead</a></td>
+<td>Account e assistenza</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.open.edu/openlearn/">OpenLearn</a></td>
+<td>Comunicazione professionale</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.gainsight.com/resources/">Gainsight</a></td>
+<td>Customer success</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.pon.harvard.edu/">Program on
+Negotiation</a></td>
+<td>Conflitti e rinegoziazione</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.atlassian.com/team-playbook">Atlassian Team
+Playbook</a></td>
+<td>Responsabilità e organizzazione</td>
+</tr>
+<tr class="odd">
+<td><a href="https://sheets.google.com/">Google Fogli</a></td>
+<td>Registro e indicatori</td>
+</tr>
+<tr class="even">
+<td><a href="https://drive.google.com/">Google Drive</a></td>
+<td>Materiali condivisi</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.hubspot.com/products/crm">HubSpot CRM</a></td>
+<td>Gestione strutturata</td>
+</tr>
+<tr class="even">
+<td><a href="https://trello.com/">Trello</a></td>
+<td>Richieste e consegne</td>
+</tr>
+<tr class="odd">
+<td><a href="https://forms.google.com/">Google Moduli</a></td>
+<td>Feedback</td>
+</tr>
+<tr class="even">
+<td><a href="https://chatgpt.com/">ChatGPT</a></td>
+<td>Simulazioni e comunicazioni</td>
+</tr>
+<tr class="odd">
+<td>My Day</td>
+<td>Programmazione</td>
+</tr>
+</tbody>
+</table></div>
+<p>Testi facoltativi: Customer Success (Mehta, Steinman, Murphy); The
+Trusted Advisor (Maister, Green, Galford); The Effortless Experience
+(Dixon, Toman, DeLisi). Nessun acquisto obbligatorio. Introdurre CRM
+complessi solo se necessari.</p>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 29: 01 Concetti e metodi; 02 Procedure di onboarding; 03
+Modelli di comunicazione; 04 Gestione delle criticità; 05 Fidelizzazione
+e sviluppo; 06 Indicatori economici; 07 Simulazioni e casi di studio;
+Manuale di gestione delle collaborazioni.md.</p>
+<p>Predisporre un caso continuativo e uno occasionale. Conservare dati
+effettivi negli archivi privati; non pubblicare nominativi o condizioni
+riservate negli HTML.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-ciclo-di-vita">5.1. Ciclo di vita</h5>
+<p>Acquisizione → onboarding → erogazione → verifica → sviluppo →
+rinnovo o conclusione. L'acquisizione appartiene prevalentemente al
+protocollo 27.</p>
+<h5 id="52-onboarding">5.2. Onboarding</h5>
+<p>Definire obiettivo, perimetro, materiali, referenti, canali e tempi
+di risposta, consegne, qualità, revisioni, pagamenti, verifica e
+conclusione.</p>
+<h5 id="53-aspettative">5.3. Aspettative</h5>
+<p>Distinguere impegni concordati, aspettative implicite e richieste
+aggiuntive. Chiarire le aspettative prima che generino
+contestazioni.</p>
+<h5 id="54-richieste-e-priorità">5.4. Richieste e priorità</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Tipo</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ordinaria</td>
+<td>Programmare</td>
+</tr>
+<tr class="even">
+<td>Urgente</td>
+<td>Verificare fattibilità e impatto</td>
+</tr>
+<tr class="odd">
+<td>Incompleta</td>
+<td>Acquisire informazioni</td>
+</tr>
+<tr class="even">
+<td>Revisione concordata</td>
+<td>Eseguire</td>
+</tr>
+<tr class="odd">
+<td>Revisione aggiuntiva</td>
+<td>Valutare perimetro</td>
+</tr>
+<tr class="even">
+<td>Nuovo incarico</td>
+<td>Definire condizioni</td>
+</tr>
+<tr class="odd">
+<td>Reclamo</td>
+<td>Attivare procedura</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="55-scope-creep">5.5. Scope creep</h5>
+<p>Ampliamento progressivo del lavoro senza adeguamento delle
+condizioni. Esempio sintetico: 60 minuti concordati, 20 di revisioni, 25
+di ricerca e 15 di comunicazioni aggiuntive. Compenso 30 euro invariato,
+rendimento da 30 a 15 euro/ora. Distinguere flessibilità occasionale e
+ampliamento sistematico.</p>
+<h5 id="56-comunicazione-del-valore">5.6. Comunicazione del valore</h5>
+<p>Documentare attività e risultati: articoli e visualizzazioni, fonti
+verificate, documenti genealogici, progressi linguistici, procedure
+semplificate, opportunità commerciali. Distinguere risultati
+attribuibili al lavoro e fattori esterni. Report proporzionati.</p>
+<h5 id="57-reclami">5.7. Reclami</h5>
+<p>Acquisire contestazione → verificare fatti e accordi → identificare
+responsabilità → definire soluzioni → comunicare decisione → verificare
+risoluzione. Correggere errori effettivi; chiarire aspettative non
+concordate; ricostruire comunicazioni; segnalare ritardi; chiedere
+elementi specifici; rifiutare richieste incompatibili; stabilire limiti
+ai comportamenti offensivi.</p>
+<h5 id="58-fidelizzazione-e-sviluppo">5.8. Fidelizzazione e
+sviluppo</h5>
+<p>Affidabilità, continuità, conoscenza del cliente, qualità,
+iniziativa, trasparenza, efficienza. Upselling: ampliamento del servizio
+esistente. Cross-selling: servizio complementare. Proporre solo
+prestazioni pertinenti ed erogabili.</p>
+<h5 id="59-riattivazione">5.9. Riattivazione</h5>
+<p>Distinguere esigenza esaurita, budget ridotto, cambio referente,
+insoddisfazione, mancanza di iniziativa e interruzione definitiva.
+Ricontattare per ragioni concrete, rispettando rifiuti e richieste di
+non contatto.</p>
+<h5 id="510-redditività">5.10. Redditività</h5>
+<p>Rendimento orario = (ricavi - costi pertinenti) / ore complessive.
+Includere lavorazione, revisioni, comunicazioni e amministrazione.
+Distinguere fatturato, incassato e crediti.</p>
+<h5 id="511-concentrazione">5.11. Concentrazione</h5>
+<p>Esempio ipotetico A: quote 80%, 15%, 5%; B: 35%, 30%, 20%, 15%.
+Perdita del cliente principale: riduzione dei ricavi dell'80% e del 35%
+rispettivamente, a parità delle altre condizioni. Diversificare senza
+abbandonare automaticamente il cliente principale.</p>
+<h5 id="512-conclusione">5.12. Conclusione</h5>
+<p>Valutare ritardi ripetuti, ampliamenti non remunerati, rendimento
+insufficiente, condizioni incompatibili e comportamenti inappropriati.
+Verificare obblighi contrattuali, incarichi in corso, crediti e
+alternative prima di interrompere. Comunicare professionalmente.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 4 min caso, 8 studio, 12 applicazione, 4 analisi, 2
+conservazione. Ridotta: 1 caso, 6 applicazione, 2 valutazione, 1
+conservazione.</p>
+<h5 id="61-programmazione-effettiva">6.1. Programmazione effettiva</h5>
+<p>Backup 53: tre appuntamenti individuali, 90 minuti totali e
+futuri.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>19/12/2026</td>
+<td>13:55–14:25</td>
+<td>30 min</td>
+</tr>
+<tr class="even">
+<td>26/12/2026</td>
+<td>15:20–15:50</td>
+<td>30 min</td>
+</tr>
+<tr class="odd">
+<td>02/01/2027</td>
+<td>14:45–15:15</td>
+<td>30 min</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="62-distribuzione">6.2. Distribuzione</h5>
+<p>19 dicembre: onboarding, aspettative e perimetro. 26 dicembre:
+redditività, richieste e criticità. 2 gennaio: fidelizzazione, sviluppo
+e diversificazione.</p>
+<h5 id="63-prima-sessione-utile">6.3. Prima sessione utile</h5>
+<p>0–4 selezione servizio; 4–10 informazioni e condizioni; 10–18 scheda
+onboarding; 18–24 simulazione richiesta fuori perimetro; 24–28 procedura
+di risposta; 28–30 conservazione.</p>
+<h4 class="mp-section" id="7-applicazione-pratica--specifiche-dei-moduli">7. Applicazione
+pratica — specifiche dei moduli</h4>
+<h5 id="71-scheda-onboarding">7.1. Scheda onboarding</h5>
+<p>Dodici campi: cliente/codice, obiettivo, servizi compresi, esclusi,
+materiali, referenti e canali, consegne e scadenze, qualità, revisioni,
+compensi e pagamenti, verifica, conclusione. Copia Markdown e analisi AI
+delle ambiguità; anonimizzare prima dell'invio esterno.</p>
+<div class="mp-tool" data-b7="29-0" id="mp-b7-29-0"><h5>Onboarding</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="72-registro-richieste">7.2. Registro richieste</h5>
+<p>Campi richiesta, tipo (ordinaria, urgente, revisione concordata,
+fuori perimetro, nuovo incarico, reclamo, da chiarire), scadenza, minuti
+stimati non negativi. Aggiunta/eliminazione, stato (da valutare, da
+chiarire, accettata, in lavorazione, completata, rifiutata). Totale
+minuti aperti esclusi completati e rifiutati; conteggio fuori perimetro;
+esportazione.</p>
+<div class="mp-tool" data-b7="29-1" id="mp-b7-29-1"><h5>Richieste</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="73-calcolatore-ampliamento-perimetro">7.3. Calcolatore
+ampliamento perimetro</h5>
+<p>Input compenso, minuti previsti positivi, minuti extra di revisione,
+ricerca e gestione non negativi. Default sintetici 100 euro,
+180,30,45,15 minuti. Extra E = somma; totale T = base+E. Rendimento
+previsto = compenso<em>60/base; effettivo = compenso</em>60/T; aumento
+tempo E/base<em>100; riduzione rendimento E/T</em>100 solo se compenso
+positivo; compenso equivalente = compenso*T/base; incremento =
+equivalente-compenso. Barra tempo base/extra, copia. Lordo prima di
+costi e imposte.</p>
+<div class="mp-tool" data-b7="29-2" id="mp-b7-29-2"><h5>Perimetro</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="74-redditività-per-cliente">7.4. Redditività per cliente</h5>
+<p>Righe aggiungibili/eliminabili con nome, ricavi, costi, ore
+lavorazione, ore accessorie. Default sintetici A 800,20,40,10; B
+350,10,10,3. Valori finiti non negativi. Margine ricavi-costi, ore
+somma, rendimento margine/ore se ore positive. Totali solo con righe
+valide; rendimento complessivo ponderato = somma margini/somma ore.
+Copia. Stesso periodo, non reddito netto.</p>
+<div class="mp-tool" data-b7="29-3" id="mp-b7-29-3"><h5>Redditività</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="75-concentrazione-fatturato">7.5. Concentrazione fatturato</h5>
+<p>Righe nome e ricavi non negativi, aggiunta/eliminazione. Default A
+800, B 350, C 150. Totale S positivo, maggiore L, quote percentuali,
+grafico composizione, residuo S-L, HHI = somma quote percentuali al
+quadrato. Slider quota obiettivo 10–90%, default 40%. Ricavi aggiuntivi
+max(0,L/(quota/100)-S). Ipotesi ricavi principali invariati e nuove
+entrate distribuite senza nuovo dominante. Copia. HHI descrittivo, non
+soglia normativa.</p>
+<div class="mp-tool" data-b7="29-4" id="mp-b7-29-4"><h5>Concentrazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="76-valutazione-collaborazione">7.6. Valutazione
+collaborazione</h5>
+<p>Nome/codice; otto criteri 1–5 o non valutato: redditività, pagamenti,
+chiarezza, rispetto accordi, prevedibilità, comunicazione,
+sostenibilità, sviluppo. Somma /40 solo se tutti valutati; pesi uguali.
+Campo criticità non compensabili; decisione da
+valutare/mantenere/sviluppare/rinegoziare/ridurre/concludere. Copia.
+Nessuna decisione automatica.</p>
+<div class="mp-tool" data-b7="29-5" id="mp-b7-29-5"><h5>Valutazione collaborazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="77-report-cliente">7.7. Report cliente</h5>
+<p>Sette campi: periodo, obiettivi, attività completate, risultati
+documentabili, criticità/limiti, attività successive, miglioramenti.
+Esporta Markdown e prompt AI per report sintetico senza inventare
+metriche o causalità.</p>
+<div class="mp-tool" data-b7="29-6" id="mp-b7-29-6"><h5>Report</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="78-simulatore-criticità">7.8. Simulatore criticità</h5>
+<p>Scenario (fuori perimetro, reclamo qualità, ritardo consegna,
+pagamento tardivo, insoddisfazione, ampliamento, riattivazione,
+rinegoziazione, conclusione), difficoltà base/intermedia/avanzata,
+condizioni personalizzate. Genera prompt: interpreta cliente, attendi
+risposta a ogni turno, informazioni progressive, valuta chiarimento
+fatti, responsabilità, perimetro, soluzioni e comunicazione. Non
+premiare mantenimento a ogni costo. Revisione tecnica finale. Copia e
+apertura ChatGPT.</p>
+<div class="mp-tool" data-b7="29-7" id="mp-b7-29-7"><h5>Simulatore criticità</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="79-piano-sviluppo-e-riattivazione">7.9. Piano sviluppo e
+riattivazione</h5>
+<p>Modalità cliente attivo/riattivazione; nove campi cliente/segmento,
+servizi acquistati, esigenze, opportunità complementare, valore,
+risorse, condizioni economiche, prossimo contatto, criterio di verifica.
+Esporta Markdown. Rispettare rifiuti.</p>
+<p>Tutti i moduli temporanei: nessuna sincronizzazione o
+autosalvataggio. Esportare in archivio privato.</p>
+<div class="mp-tool" data-b7="29-8" id="mp-b7-29-8"><h5>Sviluppo</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Modelli onboarding, procedure richieste, comunicazioni, analisi
+redditività e concentrazione, reclami, report, sviluppo e conclusione.
+Non duplicare archivi contabili, contrattuali o editoriali.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>Indicatori: rendimento orario, quota principale, lavoro extra,
+pagamenti, consegne, rinnovi, criticità ricorrenti.</p>
+<h5 id="modulo-10--autovalutazione">Modulo 10 — Autovalutazione</h5>
+<p>Dieci competenze: avvio, aspettative, richieste, perimetro,
+redditività, risultati, reclami, fidelizzazione, dipendenza economica,
+conclusione. Scala non valutata/0 non acquisita/1 guidata/2 parziale/3
+autonoma/4 trasferibile; barre e copia. Scala personale non
+standardizzata.</p>
+<p>Primo ciclo utile se produce modello onboarding, valutazione
+redditività e procedura richieste aggiuntive.</p>
+<div class="mp-tool" data-b7="29-9" id="mp-b7-29-9"><h5>Autovalutazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Difficoltà</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Dipendenza</td>
+<td>Costruire alternative</td>
+</tr>
+<tr class="even">
+<td>Ambiguità</td>
+<td>Onboarding</td>
+</tr>
+<tr class="odd">
+<td>Extra ricorrenti</td>
+<td>Quantificare perimetro</td>
+</tr>
+<tr class="even">
+<td>Compensi ingannevoli</td>
+<td>Rendimento effettivo</td>
+</tr>
+<tr class="odd">
+<td>Pagamenti tardivi</td>
+<td>Monitoraggio e solleciti appropriati</td>
+</tr>
+<tr class="even">
+<td>Comunicazioni frammentate</td>
+<td>Concordare canali</td>
+</tr>
+<tr class="odd">
+<td>Difficoltà nel rifiutare</td>
+<td>Verificare accordi e alternative</td>
+</tr>
+<tr class="even">
+<td>Reclami generici</td>
+<td>Chiedere elementi verificabili</td>
+</tr>
+<tr class="odd">
+<td>Risultati invisibili</td>
+<td>Report sintetici</td>
+</tr>
+<tr class="even">
+<td>Inattività</td>
+<td>Ricontatto motivato</td>
+</tr>
+<tr class="odd">
+<td>Ampliamento prematuro</td>
+<td>Verificare esigenze</td>
+</tr>
+<tr class="even">
+<td>Scarsa redditività</td>
+<td>Rinegoziare, ridurre o concludere</td>
+</tr>
+<tr class="odd">
+<td>Amministrazione eccessiva</td>
+<td>Semplificare</td>
+</tr>
+<tr class="even">
+<td>Sessione saltata</td>
+<td>Nessun recupero automatico</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Revisione 2 gennaio. Livelli: fondamenti; controllo operativo;
+sviluppo commerciale; gestione portafoglio.</p>
+<p>Collegamenti: 01 lavoro editoriale; 05 diversificazione; 06
+post-vendita; 07 finanze; 08 networking; 09 marketing; 15 comunicazione
+orale; 20 relazioni; 22 negoziazione; 23 progetti; 26 diritto; 27
+vendita; 28 mercato; 30 rischi; 33 dati; 34 scrittura persuasiva; 51
+metodi operativi.</p>
+<p><strong>Costruire collaborazioni che si desidera mantenere, senza
+trovarsi nella condizione di doverle mantenere a qualunque
+costo.</strong></p>
+<p>Nota: legenda originale consultata nell'HTML blocco 6; appuntamenti
+verificati nel backup 53. Risorse esterne non verificate online. Esempi,
+durate, scale e moduli proposti. Specifiche statiche; integrazione HTML
+rinviata alla conclusione del blocco.</p>
 </details><details class="mp-protocol" id="mp-protocol-31"><summary>31 · Creatività
 applicata</summary>
 <p>Versione 1.0 · Approvato, da sperimentare</p>
@@ -10793,6 +12819,363 @@ sostenibile.</strong></p>
 risorse esterne non verificate. Esempi, durate e moduli proposti.
 Versione Markdown sintetizzata con specifiche statiche; HTML non ancora
 aggiornati.</p>
+</details><details class="mp-protocol" id="mp-protocol-34"><summary>34 · Scrittura
+persuasiva</summary>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l'approvazione</h4>
+<p><strong>Obiettivo:</strong> scrivere testi orientati a una decisione
+attraverso benefici concreti e prove verificabili.
+<strong>Metodo:</strong> analisi del destinatario, strutture persuasive,
+esercitazioni, revisione e verifica. <strong>Priorità:</strong>
+candidature, proposte commerciali, annunci, servizi e comunicazione
+editoriale. <strong>Strumenti:</strong> AIDA, PAS, FAB, BAB, brief,
+titolazione, revisione e conversioni. <strong>Risultato:</strong>
+repertorio di tecniche trasferibili a contesti professionali differenti.
+<strong>Principio fondamentale:</strong> rendere comprensibile il valore
+effettivo dell'offerta al destinatario pertinente.</p>
+<h4 class="mp-section" id="protocollo-integrale">Protocollo integrale</h4>
+<p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>34</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa e sperimentale</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Tre appuntamenti individuali</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Al termine del ciclo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Ampliare le possibilità di monetizzazione della scrittura oltre il
+giornalismo. Percorso: destinatario → esigenze → proposta di valore →
+argomentazioni → testo → revisione → misurazione. Competenze: analisi
+del destinatario, proposta di valore, titolazione, argomentazione,
+obiezioni, call to action, revisione, sperimentazione.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Valorizzare ricerca, titolazione, aperture e adattamento editoriale
+già acquisiti. Concentrarsi sulla differenza tra informazione e
+conversione. Applicazioni: candidature, portfolio, servizi autonomi,
+annunci, networking, ampliamento delle collaborazioni e promozione
+editoriale. Le visualizzazioni non dimostrano automaticamente capacità
+di vendita.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li><a href="https://copyblogger.com/">Copyblogger</a>:
+copywriting.</li>
+<li><a href="https://copyhackers.com/">Copyhackers</a>: conversion
+copywriting.</li>
+<li><a href="https://academy.hubspot.com/">HubSpot Academy</a>: content
+ed email marketing.</li>
+<li><a href="https://www.nngroup.com/articles/">Nielsen Norman
+Group</a>: leggibilità e comportamento degli utenti.</li>
+<li><a href="https://www.gov.uk/guidance/content-design/writing-for-gov-uk">GOV.UK</a>:
+chiarezza.</li>
+<li><a href="https://marketingexamples.com/">MarketingExamples</a>:
+esempi commerciali.</li>
+<li><a href="https://docs.google.com/">Google Documenti</a>, <a href="https://sheets.google.com/">Google Fogli</a>, <a href="https://languagetool.org/it">LanguageTool</a>.</li>
+<li><a href="https://www.facebook.com/ads/library/">Meta Ad Library</a>,
+<a href="https://adstransparency.google.com/">Google Ads Transparency
+Center</a>, <a href="https://reallygoodemails.com/">Really Good
+Emails</a>, <a href="https://chatgpt.com/">ChatGPT</a>.</li>
+</ul>
+<p>Testi facoltativi: Scientific Advertising (Hopkins), Ogilvy on
+Advertising (Ogilvy), The Copywriter's Handbook (Bly), Everybody Writes
+(Handley), Influence (Cialdini). Privilegiare risorse gratuite. La
+presenza di annunci pubblici non dimostra conversioni elevate.</p>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 34: 01 Concetti e tecniche; 02 Esempi commentati; 03 Titoli
+e aperture; 04 Proposte commerciali; 05 Email e candidature; 06
+Esercitazioni e revisioni; 07 Esperimenti e risultati; 08 Portfolio
+copywriting; Repertorio delle strutture persuasive.md. Predisporre
+candidatura, proposta di servizio e annuncio di vendita. Conservare
+originale e revisione.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-destinatario">5.1 Destinatario</h5>
+<p>Identificare destinatario, esigenza, consapevolezza, motivazione,
+obiezioni, alternative, contesto e azione. Verificare le ipotesi tramite
+protocollo 28.</p>
+<h5 id="52-consapevolezza">5.2 Consapevolezza</h5>
+<p>Modello associato a Eugene Schwartz: inconsapevole, consapevole del
+problema, delle soluzioni, dell'offerta, altamente consapevole. Adattare
+quantità e ordine delle informazioni.</p>
+<h5 id="53-fab">5.3 FAB</h5>
+<p>Caratteristica → vantaggio → beneficio → prova. Esempio: dossier con
+fonti collegate → verificabilità → minore tempo di controllo. Ricerca
+multilingue → accesso a fonti differenti → maggiore ampiezza
+documentale. Formato strutturato → consultabilità → preparazione più
+rapida.</p>
+<h5 id="54-aida">5.4 AIDA</h5>
+<p>Attention, Interest, Desire, Action. Esempio: quanto tempo richiede
+la ricerca per un video? Presentare il servizio documentale, il
+beneficio per la sceneggiatura e la possibilità di richiedere un
+esempio.</p>
+<h5 id="55-pas">5.5 PAS</h5>
+<p>Problem, Agitate, Solution: problema reale, conseguenze
+documentabili, soluzione pertinente. Non amplificare artificialmente
+paure o urgenze.</p>
+<h5 id="56-proposta-di-valore">5.6 Proposta di valore</h5>
+<p>Destinatario, esigenza, risultato, metodo, elementi distintivi.
+Sostituire aggettivi autoreferenziali con fatti osservabili. Esempio:
+realizzo articoli automotive documentati e pronti per la
+pubblicazione.</p>
+<h5 id="57-titoli-e-aperture">5.7 Titoli e aperture</h5>
+<p>Beneficio, problema, domanda, specificità, prova, curiosità,
+confronto. Mantenere corrispondenza tra promessa e contenuto. Pertinenza
+commerciale distinta dal volume dei clic.</p>
+<h5 id="58-prove">5.8 Prove</h5>
+<p>Progressione indicativa: affermazione generica, metodo, esempio
+concreto, risultato documentato. Utilizzare testimonianze autentiche e
+referenze divulgabili.</p>
+<h5 id="59-obiezioni">5.9 Obiezioni</h5>
+<p>Prezzo: contenuto e condizioni; fiducia: esempi e referenze; qualità:
+criteri; tempistica: consegne; compatibilità: destinatari; rischio:
+limiti e revisioni; complessità: processo di acquisto. Selezionare le
+obiezioni determinanti.</p>
+<h5 id="510-call-to-action">5.10 Call to action</h5>
+<p>Consultare un esempio, richiedere informazioni, preventivo,
+confermare incarico. Azione proporzionata all'interesse. Evitare urgenze
+inventate.</p>
+<h5 id="511-formati">5.11 Formati</h5>
+<p>Email: pertinenza, proposta, prova, azione. Candidatura: esigenza
+aziendale, competenze, evidenze, disponibilità. Annuncio:
+identificazione, caratteristiche, condizioni, prezzo. Landing page:
+valore, benefici, prove, obiezioni, azione. Profilo: specializzazione,
+competenze, risultati, contatto. Post: apertura, contenuto, offerta.
+Preventivo: esigenza, prestazioni, condizioni, passaggio successivo.</p>
+<h5 id="512-revisione">5.12 Revisione</h5>
+<p>Quattro passaggi: strategia, argomentazione, composizione,
+correttezza. Preservare la voce dell'autore; non introdurre prove
+inventate.</p>
+<h5 id="513-conversioni">5.13 Conversioni</h5>
+<p>CR = azioni ottenute / destinatari esposti × 100. Definire l'azione
+prima del confronto. Mantenere comparabili destinatari, canale, periodo
+e condizioni.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 3 min obiettivo, 7 studio, 12 scrittura, 6 revisione, 2
+conservazione. Ridotta: 1 obiettivo, 6 scrittura, 2 confronto, 1
+conservazione.</p>
+<h5 id="61-programmazione-effettiva">6.1 Programmazione effettiva</h5>
+<p>Backup 53: tre appuntamenti individuali, 90 minuti totali e
+futuri.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>17/12/2026</td>
+<td>13:55–14:25</td>
+<td>30 min</td>
+</tr>
+<tr class="even">
+<td>25/12/2026</td>
+<td>15:55–16:25</td>
+<td>30 min</td>
+</tr>
+<tr class="odd">
+<td>01/01/2027</td>
+<td>15:20–15:50</td>
+<td>30 min</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="62-distribuzione-indicativa">6.2 Distribuzione indicativa</h5>
+<p>17 dicembre: destinatario, benefici, AIDA/PAS, prima proposta. 25
+dicembre: titoli, prove, obiezioni, CTA. 1 gennaio: revisione,
+confronto, misurazione.</p>
+<h5 id="63-prima-sessione">6.3 Prima sessione</h5>
+<p>Ricerca documentale per creator: 0–4 destinatario e obiettivo; 4–9
+caratteristiche, benefici, prove; 9–16 AIDA; 16–22 PAS; 22–28 confronto;
+28–30 conservazione.</p>
+<h4 class="mp-section" id="7-applicazione-pratica">7. Applicazione pratica</h4>
+<p>Specifiche dei moduli interattivi da integrare negli HTML. Dati
+temporanei, senza autosalvataggio o sincronizzazione; esportazione
+privata. Anonimizzare informazioni riservate prima dell'invio a servizi
+esterni.</p>
+<h5 id="71-costruttore-del-brief">7.1 Costruttore del brief</h5>
+<p>Dieci campi: prodotto/servizio, destinatario, esigenza, risultato,
+elementi distintivi, prove, obiezioni, canale, azione, vincoli. Copia
+Markdown e prompt di analisi (lacune, ipotesi, pertinenza; non inventare
+prove).</p>
+<div class="mp-tool" data-b7="34-0" id="mp-b7-34-0"><h5>Brief</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="72-laboratorio-delle-strutture">7.2 Laboratorio delle
+strutture</h5>
+<p>Selettore AIDA (attenzione/interesse/desiderio/azione), PAS
+(problema/conseguenze/soluzione), FAB
+(caratteristica/vantaggio/beneficio/prova), BAB (situazione
+iniziale/desiderata/percorso). Campi distinti conservati temporaneamente
+per ogni struttura. Copia e prompt di revisione circoscritta.</p>
+<div class="mp-tool" data-b7="34-1" id="mp-b7-34-1"><h5>Strutture persuasive</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="73-generatore-titoli">7.3 Generatore titoli</h5>
+<p>Argomento, destinatario, formato (proposta, email, annuncio, landing,
+articolo, post), limite positivo intero caratteri, 5/10/15/20 varianti.
+Prompt con sette tecniche, conteggio caratteri e controllo delle
+promesse. Copia e apertura ChatGPT.</p>
+<div class="mp-tool" data-b7="34-2" id="mp-b7-34-2"><h5>Titoli</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="74-comparatore-testi">7.4 Comparatore testi</h5>
+<p>Due testi A/B, obiettivo, limite caratteri. Conteggio Unicode code
+point e parole separate da spazi, differenza B−A, barre rispetto al
+limite, segnalazione superamento. Copia e prompt comparativo:
+pertinenza, specificità, chiarezza, credibilità, argomentazione, azione,
+preservare voce.</p>
+<div class="mp-tool" data-b7="34-3" id="mp-b7-34-3"><h5>Comparatore testi</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="75-matrice-affermazioniprove">7.5 Matrice
+affermazioni/prove</h5>
+<p>Affermazione, prova/fonte/limite, stato (da verificare, documentata,
+parzialmente documentata, non sostenibile). Aggiungi/elimina, conteggio
+documentate e da rivedere, copia.</p>
+<div class="mp-tool" data-b7="34-4" id="mp-b7-34-4"><h5>Affermazioni e prove</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="76-simulatore-copywriting">7.6 Simulatore copywriting</h5>
+<p>Formato (email, candidatura, annuncio, landing, presentazione,
+titoli, ampliamento), difficoltà base/intermedia/avanzata, contesto.
+Prompt: brief realistico, attendere testo dell'utente, valutare
+strategia/argomentazione/composizione/correttezza, distinguere errori e
+preferenze, esercizio mirato. Copia e apertura ChatGPT.</p>
+<div class="mp-tool" data-b7="34-5" id="mp-b7-34-5"><h5>Simulatore copywriting</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="77-checklist">7.7 Checklist</h5>
+<p>Dodici controlli: destinatario, esigenza, valore, benefici, prove,
+titolo, obiezioni, ripetizioni, tono, azione, condizioni, assenza
+inganni. Stati da verificare/verificato/da correggere/non pertinente.
+Rapporto verificati/pertinenti, barra, copia. Criticità di correttezza
+non compensabili.</p>
+<div class="mp-tool" data-b7="34-6" id="mp-b7-34-6"><h5>Checklist</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="78-test-ab">7.8 Test A/B</h5>
+<p>Nome azione, esposti e convertiti per A/B. Default sintetici 1000/40
+e 1000/55. Validare interi, esposti positivi, convertiti 0–esposti. CR
+per variante, differenza in punti percentuali, variazione relativa se
+A&gt;0, barre 0–100%, copia. Confronto descrittivo, nessuna
+significatività calcolata.</p>
+<div class="mp-tool" data-b7="34-7" id="mp-b7-34-7"><h5>Test A/B</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h5 id="79-analisi-testi-commerciali">7.9 Analisi testi commerciali</h5>
+<p>Nove campi: testo/fonte, destinatario, obiettivo, tecnica, valore,
+prove, obiezioni, miglioramenti, tecnica trasferibile. Esporta Markdown.
+Non presumere efficacia dagli esempi pubblici.</p>
+<div class="mp-tool" data-b7="34-8" id="mp-b7-34-8"><h5>Analisi testi</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Brief, strutture, titoli, versioni originali e revisionate, matrici
+delle prove, esercitazioni significative, analisi di esempi, risultati
+sperimentali, portfolio. Identificare le simulazioni come tali.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>Distinguere livello tecnico (chiarezza e correttezza), operativo
+(autonomia), commerciale (conversioni).</p>
+<h5 id="91-autovalutazione-interattiva">9.1 Autovalutazione
+interattiva</h5>
+<p>Dieci competenze: destinatario, valore, strutture, titoli, benefici,
+prove, obiezioni, CTA, formati, revisione/sperimentazione. Selettori non
+valutata/0 non acquisita/1 guidata/2 parziale/3 autonoma/4 trasferibile,
+barre e copia. Scala personale non standardizzata. Primo ciclo utile:
+due varianti di una proposta, due strutture applicate e procedura di
+revisione replicabile.</p>
+<div class="mp-tool" data-b7="34-9" id="mp-b7-34-9"><h5>Autovalutazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b7-fields=""></div><div class="mp-actions" data-b7-actions=""></div><pre aria-live="polite" data-b7-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b7-rows=""></div><span data-b7-status="" role="status"></span></div><h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Difficoltà</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Testo generico</td>
+<td>Restringere destinatario e obiettivo</td>
+</tr>
+<tr class="even">
+<td>Apertura debole</td>
+<td>Beneficio o problema principale</td>
+</tr>
+<tr class="odd">
+<td>Aggettivi eccessivi</td>
+<td>Informazioni specifiche</td>
+</tr>
+<tr class="even">
+<td>Prove mancanti</td>
+<td>Acquisire o ridimensionare</td>
+</tr>
+<tr class="odd">
+<td>Tono artificiale</td>
+<td>Preservare voce</td>
+</tr>
+<tr class="even">
+<td>Lunghezza eccessiva</td>
+<td>Eliminare passaggi senza funzione</td>
+</tr>
+<tr class="odd">
+<td>Formule rigide</td>
+<td>Adattare al contesto</td>
+</tr>
+<tr class="even">
+<td>Benefici non pertinenti</td>
+<td>Riesaminare esigenze</td>
+</tr>
+<tr class="odd">
+<td>Mancate conversioni</td>
+<td>Verificare offerta, prezzo, distribuzione</td>
+</tr>
+<tr class="even">
+<td>Dipendenza IA</td>
+<td>Prima versione autonoma</td>
+</tr>
+<tr class="odd">
+<td>Titoli fuorvianti</td>
+<td>Ripristinare coerenza</td>
+</tr>
+<tr class="even">
+<td>Campione insufficiente</td>
+<td>Evitare conclusioni premature</td>
+</tr>
+<tr class="odd">
+<td>Revisione interminabile</td>
+<td>Criteri di completamento</td>
+</tr>
+<tr class="even">
+<td>Sessione saltata</td>
+<td>Nessun recupero automatico</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Revisione 1 gennaio. Livelli: fondamenti; applicazione ai formati;
+sperimentazione; specializzazione professionale e portfolio.</p>
+<p>Collegamenti: 01 applicazione editoriale; 04 candidature; 05
+monetizzazione; 06 annunci; 08 contatti; 09 marketing; 11 giornalismo;
+15 argomentazione orale; 21 controllo affermazioni; 22 condizioni; 27
+vendita; 28 destinatario; 29 clienti; 31 alternative; 33 misurazione; 35
+narrativa; 51 procedure. Non sostituisce marketing, vendita o formazione
+giornalistica.</p>
+<p><strong>La persuasione più solida non consiste nel far sembrare
+prezioso ciò che non lo è, ma nel rendere evidente un valore che il
+destinatario potrebbe non aver ancora riconosciuto.</strong></p>
+<p>Nota: legenda originale e backup 53 consultati direttamente. Risorse
+esterne non verificate online. Durate interne, esempi, scale e dieci
+moduli sono proposte operative. Testo sintetizzato e specifiche
+statiche; HTML invariati.</p>
 </details><h3>Salute e sport</h3><details class="mp-protocol" id="mp-protocol-37"><summary>37 · Allenamento</summary><p class="mp-note">Approvato · Versione 1.0, da sperimentare.</p><p><strong>Versione 1.0</strong></p>
 <div class="mp-table"><table>
 <thead>
@@ -14110,6 +16493,35 @@ if(op==='stats')inputs[0].value='8000\n10000\n12000\n14000\n156000';if(op==='cor
 const values=()=>inputs.map(e=>e.value), record=v=>labels.map((l,i)=>l+': '+v[i]).join('\n');const btn=(name,fn)=>{const e=el('button',name);e.type='button';e.addEventListener('click',fn);actions.append(e);return e};const isreg=['register','quizreg','brier'].includes(op);const lines=x=>x.split(/\n/).map(s=>s.trim()).filter(Boolean);let plot=null;function chart(points,scatter=false){if(plot)plot.remove();if(!points.length)return;const ns='http://www.w3.org/2000/svg';plot=document.createElementNS(ns,'svg');plot.setAttribute('viewBox','0 0 360 160');plot.style.width='100%';const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),lo=Math.min(...ys,scatter?Infinity:0),hi=Math.max(...ys,scatter?-Infinity:0),xmin=Math.min(...xs),xmax=Math.max(...xs);const X=x=>30+310*(x-xmin)/(xmax-xmin||1),Y=y=>135-115*(y-lo)/(hi-lo||1);function shape(t,a){const e=document.createElementNS(ns,t);Object.entries(a).forEach(([k,v])=>e.setAttribute(k,v));plot.append(e);return e}shape('path',{d:`M30 15 V135 H345 M30 ${Y(Math.max(lo,Math.min(hi,0)))} H345`,stroke:'currentColor',fill:'none'});points.forEach(([x,y],i)=>{if(scatter)shape('circle',{cx:X(x),cy:Y(y),r:4,fill:'#547ca5'});else{const w=310/points.length;shape('rect',{x:30+i*w,y:Math.min(Y(y),Y(0)),width:Math.max(1,w-2),height:Math.abs(Y(y)-Y(0)),fill:'#547ca5'})}});for(const [x,y,t] of [[2,20,fmt(hi)],[2,135,fmt(lo)],[30,155,scatter?fmt(xmin):'Valori ordinati'],[310,155,scatter?fmt(xmax):'']])shape('text',{x,y,'font-size':9,fill:'currentColor'}).textContent=t;out.after(plot)}
 function refresh(){const v=values(),a=v.map(num),div=(x,y)=>y>0?x/y:NaN;let s=record(v);if(plot){plot.remove();plot=null}switch(op){case 'prompt':case 'association':s+='\n\n'+c.instruction;break;case 'scale':s+='\nValutate: '+v.filter(x=>x!==scale[0]).length+'/'+v.length;break;case 'check':case 'checktopic':{const z=v.filter(x=>checks.includes(x));s+='\nVerificati: '+z.filter(x=>x===checks[1]).length+'/'+z.filter(x=>x!==checks[2]).length;if(c.instruction)s+='\n'+c.instruction;break}case 'dates':{const d=new Date(v[1]+'T12:00:00Z');s=Number.isFinite(+d)?v[0]+'\n'+[0,1,3,7,14,30].map(k=>{const t=new Date(+d+k*86400000);return '+'+k+' giorni: '+t.toISOString().slice(0,10)}).join('\n'):'Inserire una data valida.';break}case 'quiz':{const [x,t,p]=a;s=t>0&&[x,p].every(z=>Number.isInteger(z)&&z>=0&&z<=t)&&Number.isInteger(t)?`Accuratezza: ${fmt(100*x/t)}%\nMancanti: ${t-x}\nVariazione: ${x-p}\nPunti percentuali: ${fmt(100*(x-p)/t)}`:'Inserire conteggi validi.';break}case 'compare4':case 'compare5':{const k=op==='compare4'?4:5;const z=[a.slice(1,k+1),a.slice(k+2)];s=z.map((p,i)=>`${v[i*(k+1)]||'Idea '+(i+1)}: ${p.every(x=>x>=1&&x<=5)?p.reduce((x,y)=>x+y,0):'N/D'}/${k*5}`).join('\n')+'\nPesi equivalenti; vincoli inderogabili non compensabili.';break}case 'query':s=[v[0],v[1]&&'"'+v[1].replaceAll('"','')+'"',v[2]&&'site:'+v[2],v[3]&&'filetype:'+v[3],...v[4].split(',').map(x=>x.trim()).filter(Boolean).map(x=>'-"'+x.replaceAll('"','')+'"'),v[5]&&'after:'+v[5],v[6]&&'before:'+v[6]].filter(Boolean).join(' ');break;case 'filename':{const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');s=v.slice(0,5).map(norm).filter(Boolean).join('_')+(norm(v[5])?'.'+norm(v[5]):'');break}case 'saving':{const [x,y,f,k]=a,g=(x-y)*f;s=a.every(z=>Number.isFinite(z)&&z>=0)?`Risparmio settimanale: ${fmt(g)} min\nOre annualizzate: ${fmt(g*52/60)}\nRiduzione: ${fmt(div(x-y,x)*100)}%\nRecupero configurazione: ${fmt(div(k,g))} settimane`:'Inserire valori non negativi.';break}case 'retrieval':{const z=[];let count=0;for(let i=0;i<5;i++)if(v[3*i+1]==='Recuperato'){count++;if(a[3*i+2]>=0)z.push(a[3*i+2])}s+=`\nRecuperati: ${count}/5\nTempo medio: ${fmt(div(z.reduce((x,y)=>x+y,0),z.length))} s`;break}case 'stats':{const z=lines(v[0]).map(num).sort((x,y)=>x-y),n=z.length;if(!n||!z.every(Number.isFinite)){s='Inserire numeri validi, uno per riga.';break}const sum=z.reduce((x,y)=>x+y,0),m=sum/n,med=(z[Math.floor((n-1)/2)]+z[Math.floor(n/2)])/2;s=`n: ${n}\nSomma: ${fmt(sum)}\nMedia: ${fmt(m)}\nMediana: ${fmt(med)}\nMinimo: ${fmt(z[0])}\nMassimo: ${fmt(z[n-1])}\nIntervallo: ${fmt(z[n-1]-z[0])}\nDeviazione standard campionaria: ${fmt(n>1?Math.sqrt(z.reduce((t,x)=>t+(x-m)**2,0)/(n-1)):NaN)}`;chart(z.map((y,i)=>[i,y]));break}case 'variation':{const x=a[1],y=a[2];s=Number.isFinite(x)&&Number.isFinite(y)&&(v[0]!=='Percentuali'||[x,y].every(z=>z>=0&&z<=100))?`Differenza: ${fmt(y-x)}${v[0]==='Percentuali'?' pp':''}\nVariazione relativa: ${fmt(div(y-x,x)*100)}%`:'Valori non validi.';if(s!=='Valori non validi.')chart([[0,x],[1,y]]);break}case 'kpi':{const [n,w,e,h]=a;s=a.every(x=>Number.isFinite(x)&&x>=0)?`Views/articolo: ${fmt(div(w,n))}\nCompenso/articolo: ${fmt(div(e,n))} €\nCompenso/ora: ${fmt(div(e,h))} €\nViews/ora: ${fmt(div(w,h))}\nArticoli/ora: ${fmt(div(n,h))}\nCompenso/1000 views: ${fmt(div(e*1000,w))} €`:'Inserire valori non negativi.';break}case 'correlation':{const z=lines(v[0]).map(x=>x.split(';').map(num)),n=z.length;if(n<2||!z.every(p=>p.length===2&&p.every(Number.isFinite))){s='Inserire almeno due coppie X;Y valide.';break}const mx=z.reduce((t,p)=>t+p[0],0)/n,my=z.reduce((t,p)=>t+p[1],0)/n,dx=z.reduce((t,p)=>t+(p[0]-mx)**2,0),dy=z.reduce((t,p)=>t+(p[1]-my)**2,0);s=`n: ${n}\nPearson r: ${fmt(div(z.reduce((t,p)=>t+(p[0]-mx)*(p[1]-my),0),Math.sqrt(dx*dy)))}\nCorrelazione non equivale a causalità.`;chart(z,true);break}case 'combine':{const z=v.map(lines),n=z.reduce((t,p)=>t*p.length,1);idx=n?idx%n:0;s=n?`Combinazione ${idx+1}/${n}: ${z[0][Math.floor(idx/(z[1].length*z[2].length))]} · ${z[1][Math.floor(idx/z[2].length)%z[1].length]} · ${z[2][idx%z[2].length]}`:'Compilare tutte le liste.';break}}
 if(isreg){s=rows.map((r,i)=>`${i+1}. ${record(r)}`).join('\n\n');if(op==='brier'){const z=rows.filter(r=>r[3]!=='In attesa');s+=`\nRisolte: ${z.length}\nBrier: ${fmt(div(z.reduce((t,r)=>t+(num(r[1])/100-num(r[3]))**2,0),z.length))}`}else{const counts={};for(const r of rows)for(let i=0;i<r.length;i++)if(c.fields[i].startsWith('Direzione:')||c.fields[i].startsWith('Esito:'))counts[r[i]]=(counts[r[i]]||0)+1;s+='\n'+Object.entries(counts).map(([k,n])=>k+': '+n).join(' · ')}}
+if(op==='combine'&&rows.length)s+='\nConservate:\n'+rows.join('\n');out.textContent=s;}
+function renderRows(){rowsbox.replaceChildren();rows.forEach((r,i)=>{const d=el('div');d.style.margin='8px 0';d.append(el('span',typeof r==='string'?r:r[0]||'Voce '+(i+1)));if(op==='brier'){const e=el('select');['In attesa','1','0'].forEach(x=>{const o=el('option',x);o.value=x;e.append(o)});e.value=r[3];e.onchange=()=>{r[3]=e.value;refresh()};d.append(e)}else if(isreg){const e=el('button','Modifica');e.type='button';e.onclick=()=>{r.forEach((x,j)=>inputs[j].value=x);rows.splice(i,1);renderRows();refresh()};d.append(e)}if(Array.isArray(r)){const u=r[labels.indexOf('URL')];if(u&&/^https?:\/\//i.test(u)){const a=el('a',' Apri fonte ');a.href=u;a.target='_blank';a.rel='noopener noreferrer';d.append(a)}}const del=el('button','Elimina');del.type='button';del.onclick=()=>{rows.splice(i,1);renderRows();refresh()};d.append(del);rowsbox.append(d)})}
+if(isreg)btn('Aggiungi',()=>{const v=values();if(!v[0].trim())return;if(op==='brier'&&(!(num(v[1])>=0&&num(v[1])<=100)||!v[2])){status.textContent='Probabilità o scadenza non valida.';return}if(op==='quizreg'){const [a,b,t]=v.slice(3,6).map(num);if(!(Number.isInteger(t)&&t>0&&[a,b].every(x=>Number.isInteger(x)&&x>=0&&x<=t))){status.textContent='Risultati non validi.';return}}rows.push(v);renderRows();refresh()});if(op==='combine'){btn('Successiva / salta',()=>{idx++;refresh()});btn('Conserva',()=>{const s=out.textContent.split('\n')[0];if(s.startsWith('Combinazione')&&!rows.includes(s)){rows.push(s);renderRows();refresh()}})}if(op==='association')btn('Elemento successivo',()=>{inputs[1].value=topics[++ti%topics.length];refresh()});if(op==='query')btn('Cerca su Google',()=>window.open('https://www.google.com/search?q='+encodeURIComponent(out.textContent),'_blank','noopener'));if(c.instruction)btn('Apri ChatGPT',()=>window.open('https://chatgpt.com/?q='+encodeURIComponent(out.textContent),'_blank','noopener'));btn('Copia',async()=>{try{await navigator.clipboard.writeText(out.textContent);status.textContent='Copiato.'}catch{const t=el('textarea');t.value=out.textContent;b.append(t);t.select();status.textContent='Copia manualmente il testo selezionato.'}});btn('Azzera',()=>{inputs.forEach(e=>{if(e.tagName==='SELECT')e.selectedIndex=0;else e.value=''});rows=[];idx=0;renderRows();refresh()});fields.addEventListener('input',refresh);fields.addEventListener('change',refresh);refresh();}
+})();
+</script><script>(()=>{const root=document.getElementById('mydayProtocols');if(!root)return;const configs={"20-0": {"title": "Analisi relazionale", "fields": ["Situazione", "Comportamenti osservabili", "Interpretazione", "Informazioni mancanti", "Interesse", "Alternative", "Decisione"], "op": "prompt", "instruction": "Distingui fatti e ipotesi, individua alternative rispettose dei confini, senza diagnosi.", "defaults": null}, "20-1": {"title": "Risposta assertiva", "fields": ["Osservazione", "Conseguenza", "Esigenza", "Richiesta o decisione"], "op": "prompt", "instruction": "Proponi tre versioni breve, collaborativa e ferma, preservando interessi e limiti.", "defaults": null}, "20-2": {"title": "Simulatore", "fields": ["Contesto:Professionale,Commerciale,Sociale,Familiare,Quotidiano", "Competenza:Conversazione,Ascolto,Opinione,Rifiuto,Richiesta,Disaccordo,Pressione,Confini,Accettare rifiuto,Interrompere", "Difficoltà:Base,Intermedia,Avanzata", "Scenario"], "op": "prompt", "instruction": "Interpreta interlocutore, attendi ogni risposta, dopo quattro scambi valuta chiarezza, ascolto, assertività e confini. Evita scenari traumatici.", "defaults": null}, "20-3": {"title": "Repertorio confini", "fields": ["Situazione", "Tipo:Preferenza,Negoziabile,Inderogabile", "Formulazione", "Decisione"], "op": "register", "instruction": "", "defaults": null}, "20-4": {"title": "Affidabilità", "fields": ["Coerenza:Informazioni insufficienti,Favorevoli,Contrastanti,Problematiche", "Osservazioni Coerenza", "Confini:Informazioni insufficienti,Favorevoli,Contrastanti,Problematiche", "Osservazioni Confini", "Reciprocità:Informazioni insufficienti,Favorevoli,Contrastanti,Problematiche", "Osservazioni Reciprocità", "Responsabilità:Informazioni insufficienti,Favorevoli,Contrastanti,Problematiche", "Osservazioni Responsabilità", "Continuità:Informazioni insufficienti,Favorevoli,Contrastanti,Problematiche", "Osservazioni Continuità", "Riservatezza:Informazioni insufficienti,Favorevoli,Contrastanti,Problematiche", "Osservazioni Riservatezza", "Dissenso:Informazioni insufficienti,Favorevoli,Contrastanti,Problematiche", "Osservazioni Dissenso"], "op": "copy", "instruction": "", "defaults": null}, "20-5": {"title": "Matrice decisionale", "fields": ["Interesse:Presente,Incerto,Assente", "Rischio:Non identificato,Informazioni insufficienti,Rischi concreti", "Alternative", "Decisione"], "op": "decision", "instruction": "", "defaults": null}, "20-6": {"title": "Autovalutazione", "fields": ["Ascolto", "Iniziativa desiderata", "Esigenze", "Rifiuto", "Confini", "Affidabilità", "Dissenso", "Autonomia"], "op": "scale", "instruction": "", "defaults": null}, "22-0": {"title": "ZOPA", "fields": ["Minimo venditore@number", "Massimo acquirente@number"], "op": "zopa", "instruction": "", "defaults": [25, 40]}, "22-1": {"title": "Laboratorio economico", "fields": ["Compenso@number", "Costi@number", "Minuti lavoro@number", "Minuti gestione@number", "Obiettivo orario@number"], "op": "econ", "instruction": "", "defaults": [22, 0, 60, 15, 20]}, "22-2": {"title": "Preparazione", "fields": ["Oggetto", "Interessi propri", "Interessi ipotizzati altrui", "Ideale", "Minimo", "Apertura", "BATNA", "Criteri oggettivi", "Informazioni mancanti", "Limiti"], "op": "prompt", "instruction": "Individua debolezze, ipotesi non verificate, alternative e controproposte.", "defaults": null}, "22-3": {"title": "Comparatore", "fields": ["Nome 1", "Compenso 1@number", "Costi 1@number", "Ore 1@number", "Nome 2", "Compenso 2@number", "Costi 2@number", "Ore 2@number", "Nome 3", "Compenso 3@number", "Costi 3@number", "Ore 3@number"], "op": "compareecon", "instruction": "", "defaults": ["A", 100, 10, 5, "B", 80, 5, 3, "Alternativa", 60, 0, 2]}, "22-4": {"title": "Concessioni", "fields": ["Concessione", "Contropartita", "Costo", "Beneficio"], "op": "register", "instruction": "", "defaults": null}, "22-5": {"title": "Simulatore", "fields": ["Contesto:Freelance,Colloquio,Compravendita,Cliente,Rinnovo,Scadenze,Acquisto", "Ruolo:Venditore,Acquirente,Candidato,Collaboratore", "Difficoltà:Base,Intermedia,Avanzata", "Scenario"], "op": "prompt", "instruction": "Conduci trattativa realistica a turni con soglia nascosta, attendi risposta. Valuta interessi, concessioni, soglia e BATNA. Legittima rinuncia, non premiare inganno.", "defaults": null}, "22-6": {"title": "Controllo accordo", "fields": ["Oggetto", "Quantità", "Compenso", "Costi aggiuntivi", "Scadenze", "Revisioni", "Pagamento", "Responsabilità", "Diritti", "Modifiche e recesso", "Conferma scritta"], "op": "check", "instruction": "", "defaults": null}, "22-7": {"title": "Revisione", "fields": ["Obiettivo", "Alternativa", "Proposta", "Esito", "Concessioni", "Contropartite", "Errori", "Tecniche efficaci", "Modifica successiva"], "op": "copy", "instruction": "", "defaults": null}, "22-8": {"title": "Autovalutazione", "fields": ["Interessi", "BATNA", "Soglia", "Argomentazione", "Esplorazione", "Concessioni", "Pressioni", "Formalizzazione", "Rinuncia"], "op": "scale", "instruction": "", "defaults": null}, "27-0": {"title": "Qualificazione", "fields": ["Contatto", "Budget:Da verificare,Compatibile,Parziale,Non compatibile", "Evidenza Budget", "Potere decisionale:Da verificare,Compatibile,Parziale,Non compatibile", "Evidenza Potere decisionale", "Esigenza:Da verificare,Compatibile,Parziale,Non compatibile", "Evidenza Esigenza", "Tempistica:Da verificare,Compatibile,Parziale,Non compatibile", "Evidenza Tempistica", "Compatibilità:Da verificare,Compatibile,Parziale,Non compatibile", "Evidenza Compatibilità"], "op": "copy", "instruction": "", "defaults": null}, "27-1": {"title": "SPIN", "fields": ["Offerta", "Destinatario", "Esigenza ipotizzata"], "op": "prompt", "instruction": "Elabora tre domande per categoria Situation, Problem, Implication, Need-payoff; spiega funzione e non presumere problemi.", "defaults": null}, "27-2": {"title": "FAB", "fields": ["Caratteristica", "Vantaggio", "Beneficio", "Prova"], "op": "register", "instruction": "", "defaults": null}, "27-3": {"title": "Offerta", "fields": ["Servizio", "Destinatario", "Esigenza", "Risultato", "Metodo", "Prove", "Prezzo e condizioni", "Limiti", "Passaggio successivo"], "op": "prompt", "instruction": "Analizza lacune, benefici non dimostrati, elementi distintivi e obiezioni senza inventare prove.", "defaults": null}, "27-4": {"title": "Obiezioni", "fields": ["Obiezione", "Categoria:Prezzo,Fiducia,Pertinenza,Tempistica,Qualità,Concorrenza,Informazioni insufficienti,Disinteresse", "Chiarimento", "Risposta"], "op": "register", "instruction": "", "defaults": null}, "27-5": {"title": "Simulatore vendita", "fields": ["Contesto:Servizio professionale,Mercatino,Genealogia,Creator,Memorabilia,Digitale,Nuova iniziativa", "Fase:Intero processo,Qualificazione,Esigenze,Offerta,Obiezioni,Chiusura,Follow-up", "Difficoltà:Base,Intermedia,Avanzata", "Scenario"], "op": "prompt", "instruction": "Interpreta cliente realistico, un turno alla volta. Valuta qualificazione, ascolto, valore, obiezioni e correttezza. Non premiare pressioni o inganni.", "defaults": null}, "27-6": {"title": "Conversioni", "fields": ["Contatti@number", "Risposte@number", "Conversazioni@number", "Proposte@number", "Vendite@number"], "op": "funnel", "instruction": "", "defaults": [100, 30, 15, 8, 3]}, "27-7": {"title": "Obiettivi", "fields": ["Margine obiettivo@number", "Margine per vendita@number", "Conversione percentuale@number", "Giorni@number"], "op": "goal", "instruction": "", "defaults": [500, 50, 10, 20]}, "27-8": {"title": "Autovalutazione", "fields": ["Qualificazione", "Ascolto", "SPIN", "FAB", "Offerta", "Obiezioni", "Chiusura", "Follow-up", "Misurazione"], "op": "scale", "instruction": "", "defaults": null}, "28-0": {"title": "Piano ricerca", "fields": ["Iniziativa", "Segmento", "Area geografica", "Budget", "Tipo:Esplorativa,Domanda,Concorrenza,Prezzi,Nicchie,Validazione"], "op": "prompt", "instruction": "Costruisci piano con fonti gratuite, ipotesi, domanda, concorrenti, prezzi, barriere ed esperimenti. Non inventare dati; sessioni da 30 minuti.", "defaults": null}, "28-1": {"title": "Evidenze", "fields": ["Ipotesi", "Fonte e data", "Osservazione", "Livello:Intuizione,Segnale,Comportamento,Impegno,Transazione", "Direzione:Favorevole,Contraria,Ambigua"], "op": "register", "instruction": "", "defaults": null}, "28-2": {"title": "Concorrenza", "fields": ["Concorrente", "Fonte e data", "Segmento", "Offerta", "Prezzo", "Tempi", "Punti di forza", "Criticità documentate", "Differenziazione"], "op": "register", "instruction": "", "defaults": null}, "28-3": {"title": "Prezzi", "fields": ["Prezzi uno per riga"], "op": "prices", "instruction": "", "defaults": ["30\n45\n50\n65\n80\n100\n150"]}, "28-4": {"title": "Mercato accessibile", "fields": ["TAM@number", "SAM@number", "Raggiungibili@number", "Conversione percentuale@number", "Ricavo medio@number", "Capacità annua@number"], "op": "market", "instruction": "", "defaults": [10000, 1000, 200, 5, 100, 30]}, "28-5": {"title": "Sostenibilità", "fields": ["Prezzo@number", "Costo variabile@number", "Costi fissi@number", "Vendite@number", "Ore per vendita@number", "Ore gestione@number", "Obiettivo@number"], "op": "sustain", "instruction": "", "defaults": [60, 5, 0, 10, 3, 10, 500]}, "28-6": {"title": "Comparatore opportunità", "fields": ["Iniziativa 1", "Vincoli 1:Da verificare,Compatibile,Incompatibile", "Domanda 1:Non valutato,1,2,3,4,5", "Accessibilità 1:Non valutato,1,2,3,4,5", "Competenze 1:Non valutato,1,2,3,4,5", "Margine 1:Non valutato,1,2,3,4,5", "Differenziazione 1:Non valutato,1,2,3,4,5", "Validazione 1:Non valutato,1,2,3,4,5", "Replicabilità 1:Non valutato,1,2,3,4,5", "Iniziativa 2", "Vincoli 2:Da verificare,Compatibile,Incompatibile", "Domanda 2:Non valutato,1,2,3,4,5", "Accessibilità 2:Non valutato,1,2,3,4,5", "Competenze 2:Non valutato,1,2,3,4,5", "Margine 2:Non valutato,1,2,3,4,5", "Differenziazione 2:Non valutato,1,2,3,4,5", "Validazione 2:Non valutato,1,2,3,4,5", "Replicabilità 2:Non valutato,1,2,3,4,5", "Iniziativa 3", "Vincoli 3:Da verificare,Compatibile,Incompatibile", "Domanda 3:Non valutato,1,2,3,4,5", "Accessibilità 3:Non valutato,1,2,3,4,5", "Competenze 3:Non valutato,1,2,3,4,5", "Margine 3:Non valutato,1,2,3,4,5", "Differenziazione 3:Non valutato,1,2,3,4,5", "Validazione 3:Non valutato,1,2,3,4,5", "Replicabilità 3:Non valutato,1,2,3,4,5"], "op": "opp", "instruction": "", "defaults": null}, "28-7": {"title": "Esperimento", "fields": ["Iniziativa", "Ipotesi", "Evidenze", "Esperimento minimo", "Destinatari", "Tempo e costo massimo", "Indicatore", "Soglia", "Risultato", "Decisione"], "op": "prompt", "instruction": "Verifica pertinenza, distorsioni, campione e alternative meno costose senza inventare risultati.", "defaults": null}, "28-8": {"title": "Dossier", "fields": ["Iniziativa", "Segmento", "Problema", "Domanda", "Concorrenti", "Prezzi", "Differenziazione", "Barriere", "Sostenibilità", "Lacune", "Prossimo esperimento", "Decisione:Sviluppare,Modificare,Approfondire,Sospendere,Scartare"], "op": "copy", "instruction": "", "defaults": null}, "28-9": {"title": "Autovalutazione", "fields": ["Mercato", "Segmentazione", "Evidenze", "Concorrenza", "Prezzi", "Dimensionamento", "Barriere", "Sostenibilità", "Esperimenti", "Decisioni"], "op": "scale", "instruction": "", "defaults": null}, "29-0": {"title": "Onboarding", "fields": ["Cliente o codice", "Obiettivo", "Servizi compresi", "Esclusi", "Materiali", "Referenti e canali", "Consegne e scadenze", "Qualità", "Revisioni", "Compensi e pagamenti", "Verifica", "Conclusione"], "op": "prompt", "instruction": "Analizza ambiguità e informazioni mancanti senza inventare condizioni.", "defaults": null}, "29-1": {"title": "Richieste", "fields": ["Richiesta", "Tipo:Ordinaria,Urgente,Revisione concordata,Fuori perimetro,Nuovo incarico,Reclamo,Da chiarire", "Scadenza@date", "Minuti@number", "Stato:Da valutare,Da chiarire,Accettata,In lavorazione,Completata,Rifiutata"], "op": "register", "instruction": "", "defaults": null}, "29-2": {"title": "Perimetro", "fields": ["Compenso@number", "Minuti previsti@number", "Revisioni extra@number", "Ricerca extra@number", "Gestione extra@number"], "op": "scope", "instruction": "", "defaults": [100, 180, 30, 45, 15]}, "29-3": {"title": "Redditività", "fields": ["Cliente", "Ricavi@number", "Costi@number", "Ore lavoro@number", "Ore accessorie@number"], "op": "register", "instruction": "", "defaults": null}, "29-4": {"title": "Concentrazione", "fields": ["Cliente", "Ricavi@number"], "op": "register", "instruction": "", "defaults": null}, "29-5": {"title": "Valutazione collaborazione", "fields": ["Cliente", "Redditività:Non valutato,1,2,3,4,5", "Pagamenti:Non valutato,1,2,3,4,5", "Chiarezza:Non valutato,1,2,3,4,5", "Accordi:Non valutato,1,2,3,4,5", "Prevedibilità:Non valutato,1,2,3,4,5", "Comunicazione:Non valutato,1,2,3,4,5", "Sostenibilità:Non valutato,1,2,3,4,5", "Sviluppo:Non valutato,1,2,3,4,5", "Criticità", "Decisione:Da valutare,Mantenere,Sviluppare,Rinegoziare,Ridurre,Concludere"], "op": "account", "instruction": "", "defaults": null}, "29-6": {"title": "Report", "fields": ["Periodo", "Obiettivi", "Attività completate", "Risultati", "Criticità", "Attività successive", "Miglioramenti"], "op": "prompt", "instruction": "Elabora report sintetico senza inventare metriche o causalità.", "defaults": null}, "29-7": {"title": "Simulatore criticità", "fields": ["Scenario:Fuori perimetro,Reclamo qualità,Ritardo consegna,Pagamento tardivo,Insoddisfazione,Ampliamento,Riattivazione,Rinegoziazione,Conclusione", "Difficoltà:Base,Intermedia,Avanzata", "Condizioni"], "op": "prompt", "instruction": "Interpreta cliente a turni, informazioni progressive. Valuta fatti, responsabilità, perimetro, soluzioni e comunicazione. Non premiare mantenimento a ogni costo.", "defaults": null}, "29-8": {"title": "Sviluppo", "fields": ["Modalità:Cliente attivo,Riattivazione", "Cliente o segmento", "Servizi acquistati", "Esigenze", "Opportunità complementare", "Valore", "Risorse", "Condizioni", "Prossimo contatto", "Criterio verifica"], "op": "copy", "instruction": "", "defaults": null}, "29-9": {"title": "Autovalutazione", "fields": ["Onboarding", "Aspettative", "Richieste", "Perimetro", "Redditività", "Risultati", "Reclami", "Fidelizzazione", "Dipendenza", "Conclusione"], "op": "scale", "instruction": "", "defaults": null}, "34-0": {"title": "Brief", "fields": ["Prodotto o servizio", "Destinatario", "Esigenza", "Risultato", "Elementi distintivi", "Prove", "Obiezioni", "Canale", "Azione", "Vincoli"], "op": "prompt", "instruction": "Analizza lacune, ipotesi e pertinenza senza inventare prove.", "defaults": null}, "34-1": {"title": "Strutture persuasive", "fields": ["Struttura:AIDA,PAS,FAB,BAB", "Attenzione o problema o caratteristica o situazione iniziale", "Interesse o conseguenze o vantaggio o situazione desiderata", "Desiderio o soluzione o beneficio o percorso", "Azione o prova"], "op": "prompt", "instruction": "Valuta la struttura selezionata e proponi correzioni circoscritte.", "defaults": null}, "34-2": {"title": "Titoli", "fields": ["Argomento", "Destinatario", "Formato:Proposta,Email,Annuncio,Landing,Articolo,Post", "Limite caratteri@number", "Varianti:5,10,15,20"], "op": "prompt", "instruction": "Genera titoli per beneficio, problema, domanda, specificità, prova, curiosità e confronto. Conta caratteri, verifica promesse.", "defaults": null}, "34-3": {"title": "Comparatore testi", "fields": ["Obiettivo", "Limite caratteri@number", "Testo A", "Testo B"], "op": "textcompare", "instruction": "Confronta pertinenza, specificità, chiarezza, credibilità e azione; preserva voce.", "defaults": null}, "34-4": {"title": "Affermazioni e prove", "fields": ["Affermazione", "Prova o fonte o limite", "Stato:Da verificare,Documentata,Parzialmente documentata,Non sostenibile"], "op": "register", "instruction": "", "defaults": null}, "34-5": {"title": "Simulatore copywriting", "fields": ["Formato:Email,Candidatura,Annuncio,Landing,Presentazione,Titoli,Ampliamento", "Difficoltà:Base,Intermedia,Avanzata", "Contesto"], "op": "prompt", "instruction": "Fornisci brief realistico e attendi testo utente. Valuta strategia, argomentazione, composizione e correttezza; distingui errori e preferenze.", "defaults": null}, "34-6": {"title": "Checklist", "fields": ["Destinatario", "Esigenza", "Valore", "Benefici", "Prove", "Titolo", "Obiezioni", "Ripetizioni", "Tono", "Azione", "Condizioni", "Assenza inganni"], "op": "check", "instruction": "", "defaults": null}, "34-7": {"title": "Test A/B", "fields": ["Azione", "Esposti A@number", "Convertiti A@number", "Esposti B@number", "Convertiti B@number"], "op": "ab", "instruction": "", "defaults": ["Risposte", 1000, 40, 1000, 55]}, "34-8": {"title": "Analisi testi", "fields": ["Testo o fonte", "Destinatario", "Obiettivo", "Tecnica", "Valore", "Prove", "Obiezioni", "Miglioramenti", "Tecnica trasferibile"], "op": "copy", "instruction": "", "defaults": null}, "34-9": {"title": "Autovalutazione", "fields": ["Destinatario", "Valore", "Strutture", "Titoli", "Benefici", "Prove", "Obiezioni", "CTA", "Formati", "Revisione"], "op": "scale", "instruction": "", "defaults": null}};const fmt=x=>Number.isFinite(x)?x.toLocaleString('it-IT',{maximumFractionDigits:3}):'N/D';const num=x=>String(x).trim()===''?NaN:Number(String(x).replace(',','.'));const el=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e};const topics='biblioteca,mercatino,museo,archivio,cinema,logistica,calcio,genealogia,turismo,assicurazioni,riparazioni,giornalismo,agricoltura,videogiochi,collezionismo,istruzione,trasporti,restauro,artigianato,fotografia'.split(',');
+for(const b of root.querySelectorAll('[data-b7]')){const c=configs[b.dataset.b7],op=c.op,fields=b.querySelector('[data-b7-fields]'),actions=b.querySelector('[data-b7-actions]'),out=b.querySelector('[data-b7-output]'),rowsbox=b.querySelector('[data-b7-rows]'),status=b.querySelector('[data-b7-status]');let rows=[],idx=0,ti=0;const labels=[],inputs=[];const scale=['Non valutata','0 · Assente','1 · Guidata','2 · Parziale','3 · Autonoma','4 · Trasferibile'];const checks=['Da verificare','Verificato','Da correggere','Non applicabile'];
+c.fields.forEach((spec,i)=>{let [label,opts]=spec.split(':'),[name,type]=label.split('@');let options=opts?.split(',');if(op==='scale')options=scale;if(op==='check'||op==='checktopic'&&i>0&&name!=='Lacune')options=checks;if(op.startsWith('compare')&&type==='number')options=['','1','2','3','4','5'];const l=el('label',name);l.style.display='block';let e=el(options?'select':type?'input':'textarea');if(options)options.forEach(v=>{const o=el('option',v);o.value=v;e.append(o)});else if(type){e.type=type;if(type==='number')e.step='any'}else e.rows=2;e.style.width='100%';e.setAttribute('aria-label',name);l.append(e);fields.append(l);labels.push(name);inputs.push(e);});
+if(op==='stats')inputs[0].value='8000\n10000\n12000\n14000\n156000';if(op==='correlation')inputs[0].value='1;12\n2;19\n3;17\n4;29\n5;25\n6;38\n7;35\n8;42';if(op==='combine'){inputs[0].value='Ricerca\nScrittura\nArchiviazione';inputs[1].value='Creator\nAziende\nPrivati';inputs[2].value='Report\nServizio\nGuida'}if(op==='association')inputs[1].value=topics[0];
+if(c.defaults)c.defaults.forEach((v,i)=>inputs[i].value=v);const values=()=>inputs.map(e=>e.value), record=v=>labels.map((l,i)=>l+': '+v[i]).join('\n');const btn=(name,fn)=>{const e=el('button',name);e.type='button';e.addEventListener('click',fn);actions.append(e);return e};const isreg=['register','quizreg','brier'].includes(op);const lines=x=>x.split(/\n/).map(s=>s.trim()).filter(Boolean);let plot=null;function chart(points,scatter=false){if(plot)plot.remove();if(!points.length)return;const ns='http://www.w3.org/2000/svg';plot=document.createElementNS(ns,'svg');plot.setAttribute('viewBox','0 0 360 160');plot.style.width='100%';const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),lo=Math.min(...ys,scatter?Infinity:0),hi=Math.max(...ys,scatter?-Infinity:0),xmin=Math.min(...xs),xmax=Math.max(...xs);const X=x=>30+310*(x-xmin)/(xmax-xmin||1),Y=y=>135-115*(y-lo)/(hi-lo||1);function shape(t,a){const e=document.createElementNS(ns,t);Object.entries(a).forEach(([k,v])=>e.setAttribute(k,v));plot.append(e);return e}shape('path',{d:`M30 15 V135 H345 M30 ${Y(Math.max(lo,Math.min(hi,0)))} H345`,stroke:'currentColor',fill:'none'});points.forEach(([x,y],i)=>{if(scatter)shape('circle',{cx:X(x),cy:Y(y),r:4,fill:'#547ca5'});else{const w=310/points.length;shape('rect',{x:30+i*w,y:Math.min(Y(y),Y(0)),width:Math.max(1,w-2),height:Math.abs(Y(y)-Y(0)),fill:'#547ca5'})}});for(const [x,y,t] of [[2,20,fmt(hi)],[2,135,fmt(lo)],[30,155,scatter?fmt(xmin):'Valori ordinati'],[310,155,scatter?fmt(xmax):'']])shape('text',{x,y,'font-size':9,fill:'currentColor'}).textContent=t;out.after(plot)}
+function refresh(){const v=values(),a=v.map(num),div=(x,y)=>y>0?x/y:NaN;let s=record(v);if(plot){plot.remove();plot=null}switch(op){case 'decision':s+='\nIndicazione: '+(v[1]==='Rischi concreti'?'Priorità alla sicurezza':v[0]==='Assente'?'Rinuncia legittima':v[1]==='Informazioni insufficienti'?'Acquisire informazioni':v[0]==='Incerto'?'Chiarire interesse':'Partecipazione sostenibile');break;
+case 'zopa':if(a.every(x=>Number.isFinite(x)&&x>=0)){s=a[1]>=a[0]?`Intervallo ${fmt(a[0])}–${fmt(a[1])}; ampiezza ${fmt(a[1]-a[0])}`:`Divario: ${fmt(a[0]-a[1])}`;chart([[0,a[0]],[1,a[1]]])}else s='Valori non validi';break;
+case 'econ':{let [f,c,m,r,t]=a,h=(m+r)/60;s=a.every(x=>Number.isFinite(x)&&x>=0)&&h>0?`Rendimento: ${fmt((f-c)/h)} €/h\nCompenso necessario: ${fmt(t*h+c)} €\nDifferenza: ${fmt(f-t*h-c)} €`:'Valori non validi';break}
+case 'compareecon':s=[0,4,8].map(i=>`${v[i]}: ${a.slice(i+1,i+4).every(x=>Number.isFinite(x)&&x>=0)&&a[i+3]>0?fmt(a[i+1]-a[i+2])+' €; '+fmt((a[i+1]-a[i+2])/a[i+3])+' €/h':'N/D'}`).join('\n');break;
+case 'funnel':s=a.every((x,i)=>Number.isInteger(x)&&x>=0&&(!i||x<=a[i-1]))?a.map((x,i)=>labels[i]+': '+x+'; '+fmt(100*div(x,a[i?i-1:0]))+'%').join('\n')+'\nConversione totale: '+fmt(100*div(a[4],a[0]))+'%':'Conteggi non validi';if(s!=='Conteggi non validi')chart(a.map((x,i)=>[i,x]));break;
+case 'goal':{let [g,m,c,d]=a;if(g>=0&&m>0&&c>0&&c<=100&&Number.isInteger(d)&&d>0){let n=Math.ceil(g/m),k=Math.ceil(n*100/c);s=`Vendite: ${n}\nContatti: ${k}\nContatti/giorno: ${fmt(k/d)}\nMargine: ${fmt(n*m)} €\n`+[2,5,10,20,30].map(p=>p+'%: '+Math.ceil(n*100/p)+' contatti').join('\n')}else s='Valori non validi';break}
+case 'prices':{let z=lines(v[0]).map(num).sort((a,b)=>a-b),n=z.length;s=n&&z.every(x=>Number.isFinite(x)&&x>=0)?`n: ${n}\nMedia: ${fmt(z.reduce((a,b)=>a+b,0)/n)}\nMediana: ${fmt((z[Math.floor((n-1)/2)]+z[Math.floor(n/2)])/2)}\nMin: ${fmt(z[0])}\nMax: ${fmt(z[n-1])}`:'Valori non validi';if(s!=='Valori non validi')chart(z.slice(0,30).map((x,i)=>[i,x]));break}
+case 'market':{let [t,m,r,c,p,k]=a;if([t,m,r,k].every(x=>Number.isInteger(x)&&x>=0)&&r<=m&&m<=t&&c>=0&&c<=100&&p>=0){let e=r*c/100,z=Math.min(e,k);s=`Attesi: ${fmt(e)}\nSOM: ${fmt(z)}\nRicavi: ${fmt(z*p)} €`+(e>k?'\nCapacità limitante':'');chart([t,m,r,z].map((x,i)=>[i,x]))}else s='Valori non validi';break}
+case 'sustain':{let [p,c,f,n,h,g,o]=a,m=p-c,z=m*n-f,t=n*h+g;s=a.every(x=>Number.isFinite(x)&&x>=0)&&Number.isInteger(n)?`Ricavi: ${fmt(p*n)}\nMargine unitario: ${fmt(m)}\nRisultato: ${fmt(z)}\nOre: ${fmt(t)}\nRendimento: ${fmt(div(z,t))}\nPareggio: ${fmt(m>0?Math.ceil(f/m):NaN)}\nVendite obiettivo: ${fmt(m>0?Math.ceil((f+o)/m):NaN)}\nOre obiettivo: ${fmt(m>0?Math.ceil((f+o)/m)*h+g:NaN)}`:'Valori non validi';break}
+case 'opp':s=[0,9,18].map(i=>`${v[i]}: ${v[i+1]==='Compatibile'&&a.slice(i+2,i+9).every(x=>x>=1&&x<=5)?a.slice(i+2,i+9).reduce((a,b)=>a+b,0)+'/35':'N/D'}`).join('\n');break;
+case 'scope':{let [f,b,...e]=a,x=e.reduce((a,b)=>a+b,0),t=b+x;s=a.every(x=>Number.isFinite(x)&&x>=0)&&b>0?`Previsto: ${fmt(f*60/b)} €/h\nEffettivo: ${fmt(f*60/t)} €/h\nTempo extra: ${fmt(x/b*100)}%\nRiduzione rendimento: ${fmt(f>0?x/t*100:NaN)}%\nCompenso equivalente: ${fmt(f*t/b)} €\nIncremento: ${fmt(f*x/b)} €`:'Valori non validi';break}
+case 'account':s+='\nPunteggio: '+(a.slice(1,9).every(x=>x>=1&&x<=5)?a.slice(1,9).reduce((a,b)=>a+b,0)+'/40':'N/D');break;
+case 'textcompare':s+= '\n'+[2,3].map(i=>`Testo ${i===2?'A':'B'}: ${Array.from(v[i]).length} caratteri, ${v[i].trim()?v[i].trim().split(/\s+/).length:0} parole`+(a[1]>0&&Array.from(v[i]).length>a[1]?' — limite superato':'')).join('\n')+'\nDifferenza: '+(Array.from(v[3]).length-Array.from(v[2]).length)+'\n'+c.instruction;break;
+case 'ab':{let [_,x,y,z,w]=a;if([x,y,z,w].every(n=>Number.isInteger(n)&&n>=0)&&x>0&&z>0&&y<=x&&w<=z){let p=y/x*100,q=w/z*100;s=`A: ${fmt(p)}%\nB: ${fmt(q)}%\nDifferenza: ${fmt(q-p)} pp\nVariazione relativa: ${fmt(p>0?(q/p-1)*100:NaN)}%\nConfronto descrittivo, non test di significatività.`;chart([[0,p],[1,q]])}else s='Conteggi non validi';break}
+case 'prompt':case 'association':s+='\n\n'+c.instruction;break;case 'scale':s+='\nValutate: '+v.filter(x=>x!==scale[0]).length+'/'+v.length;break;case 'check':case 'checktopic':{const z=v.filter(x=>checks.includes(x));s+='\nVerificati: '+z.filter(x=>x===checks[1]).length+'/'+z.filter(x=>x!==checks[3]).length;if(c.instruction)s+='\n'+c.instruction;break}case 'dates':{const d=new Date(v[1]+'T12:00:00Z');s=Number.isFinite(+d)?v[0]+'\n'+[0,1,3,7,14,30].map(k=>{const t=new Date(+d+k*86400000);return '+'+k+' giorni: '+t.toISOString().slice(0,10)}).join('\n'):'Inserire una data valida.';break}case 'quiz':{const [x,t,p]=a;s=t>0&&[x,p].every(z=>Number.isInteger(z)&&z>=0&&z<=t)&&Number.isInteger(t)?`Accuratezza: ${fmt(100*x/t)}%\nMancanti: ${t-x}\nVariazione: ${x-p}\nPunti percentuali: ${fmt(100*(x-p)/t)}`:'Inserire conteggi validi.';break}case 'compare4':case 'compare5':{const k=op==='compare4'?4:5;const z=[a.slice(1,k+1),a.slice(k+2)];s=z.map((p,i)=>`${v[i*(k+1)]||'Idea '+(i+1)}: ${p.every(x=>x>=1&&x<=5)?p.reduce((x,y)=>x+y,0):'N/D'}/${k*5}`).join('\n')+'\nPesi equivalenti; vincoli inderogabili non compensabili.';break}case 'query':s=[v[0],v[1]&&'"'+v[1].replaceAll('"','')+'"',v[2]&&'site:'+v[2],v[3]&&'filetype:'+v[3],...v[4].split(',').map(x=>x.trim()).filter(Boolean).map(x=>'-"'+x.replaceAll('"','')+'"'),v[5]&&'after:'+v[5],v[6]&&'before:'+v[6]].filter(Boolean).join(' ');break;case 'filename':{const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');s=v.slice(0,5).map(norm).filter(Boolean).join('_')+(norm(v[5])?'.'+norm(v[5]):'');break}case 'saving':{const [x,y,f,k]=a,g=(x-y)*f;s=a.every(z=>Number.isFinite(z)&&z>=0)?`Risparmio settimanale: ${fmt(g)} min\nOre annualizzate: ${fmt(g*52/60)}\nRiduzione: ${fmt(div(x-y,x)*100)}%\nRecupero configurazione: ${fmt(div(k,g))} settimane`:'Inserire valori non negativi.';break}case 'retrieval':{const z=[];let count=0;for(let i=0;i<5;i++)if(v[3*i+1]==='Recuperato'){count++;if(a[3*i+2]>=0)z.push(a[3*i+2])}s+=`\nRecuperati: ${count}/5\nTempo medio: ${fmt(div(z.reduce((x,y)=>x+y,0),z.length))} s`;break}case 'stats':{const z=lines(v[0]).map(num).sort((x,y)=>x-y),n=z.length;if(!n||!z.every(Number.isFinite)){s='Inserire numeri validi, uno per riga.';break}const sum=z.reduce((x,y)=>x+y,0),m=sum/n,med=(z[Math.floor((n-1)/2)]+z[Math.floor(n/2)])/2;s=`n: ${n}\nSomma: ${fmt(sum)}\nMedia: ${fmt(m)}\nMediana: ${fmt(med)}\nMinimo: ${fmt(z[0])}\nMassimo: ${fmt(z[n-1])}\nIntervallo: ${fmt(z[n-1]-z[0])}\nDeviazione standard campionaria: ${fmt(n>1?Math.sqrt(z.reduce((t,x)=>t+(x-m)**2,0)/(n-1)):NaN)}`;chart(z.map((y,i)=>[i,y]));break}case 'variation':{const x=a[1],y=a[2];s=Number.isFinite(x)&&Number.isFinite(y)&&(v[0]!=='Percentuali'||[x,y].every(z=>z>=0&&z<=100))?`Differenza: ${fmt(y-x)}${v[0]==='Percentuali'?' pp':''}\nVariazione relativa: ${fmt(div(y-x,x)*100)}%`:'Valori non validi.';if(s!=='Valori non validi.')chart([[0,x],[1,y]]);break}case 'kpi':{const [n,w,e,h]=a;s=a.every(x=>Number.isFinite(x)&&x>=0)?`Views/articolo: ${fmt(div(w,n))}\nCompenso/articolo: ${fmt(div(e,n))} €\nCompenso/ora: ${fmt(div(e,h))} €\nViews/ora: ${fmt(div(w,h))}\nArticoli/ora: ${fmt(div(n,h))}\nCompenso/1000 views: ${fmt(div(e*1000,w))} €`:'Inserire valori non negativi.';break}case 'correlation':{const z=lines(v[0]).map(x=>x.split(';').map(num)),n=z.length;if(n<2||!z.every(p=>p.length===2&&p.every(Number.isFinite))){s='Inserire almeno due coppie X;Y valide.';break}const mx=z.reduce((t,p)=>t+p[0],0)/n,my=z.reduce((t,p)=>t+p[1],0)/n,dx=z.reduce((t,p)=>t+(p[0]-mx)**2,0),dy=z.reduce((t,p)=>t+(p[1]-my)**2,0);s=`n: ${n}\nPearson r: ${fmt(div(z.reduce((t,p)=>t+(p[0]-mx)*(p[1]-my),0),Math.sqrt(dx*dy)))}\nCorrelazione non equivale a causalità.`;chart(z,true);break}case 'combine':{const z=v.map(lines),n=z.reduce((t,p)=>t*p.length,1);idx=n?idx%n:0;s=n?`Combinazione ${idx+1}/${n}: ${z[0][Math.floor(idx/(z[1].length*z[2].length))]} · ${z[1][Math.floor(idx/z[2].length)%z[1].length]} · ${z[2][idx%z[2].length]}`:'Compilare tutte le liste.';break}}
+if(isreg){s=rows.map((r,i)=>`${i+1}. ${record(r)}`).join('\n\n');if(op==='brier'){const z=rows.filter(r=>r[3]!=='In attesa');s+=`\nRisolte: ${z.length}\nBrier: ${fmt(div(z.reduce((t,r)=>t+(num(r[1])/100-num(r[3]))**2,0),z.length))}`}else{const counts={};for(const r of rows)for(let i=0;i<r.length;i++)if(c.fields[i].startsWith('Direzione:')||c.fields[i].startsWith('Esito:'))counts[r[i]]=(counts[r[i]]||0)+1;s+='\n'+Object.entries(counts).map(([k,n])=>k+': '+n).join(' · ')}}
+if(b.dataset.b7==='29-1')s+='\nMinuti aperti: '+rows.filter(r=>!['Completata','Rifiutata'].includes(r[4])).reduce((t,r)=>t+(num(r[3])||0),0)+'\nFuori perimetro: '+rows.filter(r=>r[1]==='Fuori perimetro').length;
+if(b.dataset.b7==='29-3'){let z=rows.map(r=>r.slice(1).map(num));if(z.every(r=>r.every(x=>Number.isFinite(x)&&x>=0))){let m=0,h=0;s+='\n'+z.map(([f,c,w,e],i)=>{m+=f-c;h+=w+e;return rows[i][0]+': '+fmt(f-c)+' €; '+fmt(div(f-c,w+e))+' €/h'}).join('\n')+'\nMargine totale: '+fmt(m)+' €; rendimento: '+fmt(div(m,h))+' €/h'}else s+='\nDati non validi'}
+if(b.dataset.b7==='29-4'){let z=rows.map(r=>num(r[1])),t=z.reduce((a,b)=>a+b,0),l=Math.max(...z);if(t>0&&z.every(x=>Number.isFinite(x)&&x>=0)){s+='\nTotale: '+fmt(t)+' €\nQuota principale: '+fmt(l/t*100)+'%\nResiduo: '+fmt(t-l)+' €\nHHI: '+fmt(z.reduce((a,b)=>a+(b/t*100)**2,0))+'\nRicavi aggiuntivi per quota 40%: '+fmt(Math.max(0,l/.4-t))+' €';chart(z.map((x,i)=>[i,x]))}}
+if(b.dataset.b7==='34-4')s+='\nDocumentate: '+rows.filter(r=>r[2]==='Documentata').length+'\nDa rivedere: '+rows.filter(r=>r[2]!=='Documentata').length;
 if(op==='combine'&&rows.length)s+='\nConservate:\n'+rows.join('\n');out.textContent=s;}
 function renderRows(){rowsbox.replaceChildren();rows.forEach((r,i)=>{const d=el('div');d.style.margin='8px 0';d.append(el('span',typeof r==='string'?r:r[0]||'Voce '+(i+1)));if(op==='brier'){const e=el('select');['In attesa','1','0'].forEach(x=>{const o=el('option',x);o.value=x;e.append(o)});e.value=r[3];e.onchange=()=>{r[3]=e.value;refresh()};d.append(e)}else if(isreg){const e=el('button','Modifica');e.type='button';e.onclick=()=>{r.forEach((x,j)=>inputs[j].value=x);rows.splice(i,1);renderRows();refresh()};d.append(e)}if(Array.isArray(r)){const u=r[labels.indexOf('URL')];if(u&&/^https?:\/\//i.test(u)){const a=el('a',' Apri fonte ');a.href=u;a.target='_blank';a.rel='noopener noreferrer';d.append(a)}}const del=el('button','Elimina');del.type='button';del.onclick=()=>{rows.splice(i,1);renderRows();refresh()};d.append(del);rowsbox.append(d)})}
 if(isreg)btn('Aggiungi',()=>{const v=values();if(!v[0].trim())return;if(op==='brier'&&(!(num(v[1])>=0&&num(v[1])<=100)||!v[2])){status.textContent='Probabilità o scadenza non valida.';return}if(op==='quizreg'){const [a,b,t]=v.slice(3,6).map(num);if(!(Number.isInteger(t)&&t>0&&[a,b].every(x=>Number.isInteger(x)&&x>=0&&x<=t))){status.textContent='Risultati non validi.';return}}rows.push(v);renderRows();refresh()});if(op==='combine'){btn('Successiva / salta',()=>{idx++;refresh()});btn('Conserva',()=>{const s=out.textContent.split('\n')[0];if(s.startsWith('Combinazione')&&!rows.includes(s)){rows.push(s);renderRows();refresh()}})}if(op==='association')btn('Elemento successivo',()=>{inputs[1].value=topics[++ti%topics.length];refresh()});if(op==='query')btn('Cerca su Google',()=>window.open('https://www.google.com/search?q='+encodeURIComponent(out.textContent),'_blank','noopener'));if(c.instruction)btn('Apri ChatGPT',()=>window.open('https://chatgpt.com/?q='+encodeURIComponent(out.textContent),'_blank','noopener'));btn('Copia',async()=>{try{await navigator.clipboard.writeText(out.textContent);status.textContent='Copiato.'}catch{const t=el('textarea');t.value=out.textContent;b.append(t);t.select();status.textContent='Copia manualmente il testo selezionato.'}});btn('Azzera',()=>{inputs.forEach(e=>{if(e.tagName==='SELECT')e.selectedIndex=0;else e.value=''});rows=[];idx=0;renderRows();refresh()});fields.addEventListener('input',refresh);fields.addEventListener('change',refresh);refresh();}
