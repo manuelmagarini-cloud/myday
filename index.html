@@ -35,7 +35,7 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 #mydayProtocols{width:min(900px,96vw);max-height:90dvh;overflow:auto;padding:20px 24px;color:#17283a;background:#fff;border:0;border-radius:18px;box-shadow:0 12px 50px #10203033;line-height:1.55}
 #mydayProtocols::backdrop{background:#15253688}#mydayProtocols .mp-top{position:sticky;top:0;z-index:3;display:flex;justify-content:flex-end;background:#fff;padding:6px 0;border-bottom:1px solid #e3e9f0}#mydayProtocols h2{margin:12px 0 8px;font-size:25px}#mydayProtocols h3{margin:25px 0 8px;font-size:17px;color:#52637b}#mydayProtocols h4{font-size:18px;margin:26px 0 10px;padding-top:12px;border-top:1px solid #e3e9f0}#mydayProtocols h5{font-size:15px;margin:18px 0 8px}#mydayProtocols p{margin:8px 0;line-height:1.55}#mydayProtocols ul{padding-left:22px;margin:8px 0}#mydayProtocols li{margin:3px 0}#mydayProtocols .mp-protocol{border:1px solid #dce4ec;border-radius:12px;padding:12px 15px;margin:8px 0}#mydayProtocols summary{font-weight:700;cursor:pointer;font-size:16px}#mydayProtocols .mp-summary{background:#f1f5f9;border-left:3px solid #467daa;padding:12px;margin:14px 0;border-radius:5px}#mydayProtocols .mp-table{overflow-x:auto;margin:12px 0}#mydayProtocols table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45;text-align:left}#mydayProtocols td,#mydayProtocols th{border-bottom:1px solid #e3e9f0;padding:9px 10px;vertical-align:top;min-width:85px}#mydayProtocols th{background:#edf2f7;font-weight:650}#mydayProtocols td:first-child{font-weight:550}#mydayProtocols a{color:#235e9d;overflow-wrap:anywhere}#mydayProtocols .mp-tool{padding:14px;background:#f8fafc;border:1px solid #dce4ec;border-radius:12px;margin:14px 0}#mydayProtocols .mp-tool h5{margin:0 0 8px}#mydayProtocols .mp-note{font-size:12px;color:#52637b}#mydayProtocols .mp-field{display:flex;flex-direction:column;gap:4px;align-items:stretch;margin:8px 0;white-space:normal;font-size:14px;font-weight:550}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{width:100%;min-width:0;padding:9px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#17283a;font:inherit;box-sizing:border-box}#mydayProtocols textarea{resize:vertical;min-height:60px}#mydayProtocols .mp-fields3,#mydayProtocols .mp-fields2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#mydayProtocols .mp-fields2{grid-template-columns:repeat(2,minmax(0,1fr))}#mydayProtocols .mp-metric{background:white;border:1px solid #e3e9f0;padding:10px;border-radius:8px;font-size:12px;color:#52637b;overflow-wrap:anywhere}#mydayProtocols .mp-metric strong{display:block;color:#17283a;font-size:17px;margin-top:3px}#mydayProtocols .mp-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}#mydayProtocols button{cursor:pointer;font:inherit;font-size:13px;border:1px solid #cbd5e1;background:white;color:#17283a;padding:8px 12px;border-radius:8px;max-width:100%}#mydayProtocols button[aria-pressed=true]{background:#356e9f;color:white;border-color:#356e9f}#mydayProtocols .mp-check{display:flex;gap:10px;align-items:flex-start;margin:8px 0;white-space:normal}#mydayProtocols .mp-check input{width:18px;height:18px;min-width:18px;margin-top:3px;accent-color:#356e9f}#mydayProtocols .mp-check input:checked+span{text-decoration:line-through;color:#68758a}#mydayProtocols .mp-count,#mydayProtocols .mp-status{font-size:12px;color:#52637b}#mydayProtocols .mp-flow{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:14px 0}#mydayProtocols .mp-flow div{background:#edf2f7;border:1px solid #dce4ec;padding:9px 11px;border-radius:8px;font-size:13px}#mydayProtocols .mp-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:12px 0}#mydayProtocols .mp-days button{padding:7px 2px;min-height:60px;white-space:normal}#mydayProtocols .mp-days small{display:block;font-size:10px;line-height:1.15;overflow-wrap:anywhere}#mydayProtocols .mp-days [data-state="1"]{background:#e2f5e8;border-color:#76b98b}#mydayProtocols .mp-days [data-state="2"]{background:#fff0d9;border-color:#d6a25c}#mydayProtocols .mp-days [data-state="3"]{background:#e5e9ef;color:#52637b}#mydayProtocols .mp-scale-labels{display:flex;justify-content:space-between;font-size:12px}#mp-mobile-links{display:none}
 @media(max-width:850px),(hover:none) and (pointer:coarse){#mp-mobile-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}#mp-mobile-links button{font-size:13px;padding:7px 10px}#mydayProtocols{width:96vw;padding:12px;max-height:92dvh}#mydayProtocols .mp-protocol{padding:10px}#mydayProtocols .mp-fields3{grid-template-columns:1fr}#mydayProtocols .mp-days{grid-template-columns:repeat(4,minmax(0,1fr))}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{font-size:16px}}
-</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi tre blocchi: 15 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Lavoro</h3><details class="mp-protocol" id="mp-protocol-01"><summary>01 · Turno Virgilio Motori</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi quattro blocchi: 21 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Lavoro</h3><details class="mp-protocol" id="mp-protocol-01"><summary>01 · Turno Virgilio Motori</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
 <div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
 <p><strong>Obiettivo:</strong> migliorare il rapporto tra tempo investito, qualità editoriale, risultati e compensi.</p>
 <p><strong>Metodo:</strong> organizzare il turno attraverso procedure differenziate per news, articoli SEO, fotonotizie, Auto dei VIP e Storie di auto, dalla selezione degli argomenti alla consegna.</p>
@@ -4521,7 +4521,1112 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 <p>Dopo un primo periodo indicativo di due settimane, valutare:</p>
 <ul><li>Quantità e qualità delle conoscenze conservate.</li><li>Capacità di applicazione autonoma.</li><li>Tempo necessario per apprendere.</li><li>Difficoltà attentive riscontrate.</li><li>Sostenibilità del metodo.</li><li>Utilità degli strumenti adottati.</li></ul>
 <p>Le eventuali modifiche saranno elaborate nell&#x27;attività 51 – Metodi operativi, mentre il 10 – Bilancio settimanale consentirà di individuare le criticità generali.</p>
-<p>Non introdurre nuove tecniche soltanto perché teoricamente promettenti. Ogni modifica dovrà rispondere a una difficoltà concreta.</p></details><h3>Salute e sport</h3><details class="mp-protocol" id="mp-protocol-43"><summary>43 · Gestione dell&#x27;attenzione</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Facilitare avvio, mantenimento, ripresa e interruzione dell’attività. Prima azione concreta, blocchi personalizzati, riduzione delle distrazioni e segnalibro operativo. Due settimane di sperimentazione. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>43</td></tr><tr><td>Attività</td><td>Gestione dell&#x27;attenzione</td></tr><tr><td>Categoria</td><td>Salute e benessere</td></tr><tr><td>Tipologia</td><td>Sperimentale</td></tr><tr><td>Durata</td><td>2 sessioni da 30 minuti</td></tr><tr><td>Livello</td><td>Completo</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr><tr><td>Applicazione</td><td>Attività professionali, formative e personali</td></tr></tbody></table></div><h4 class="mp-section">1. Risultato atteso</h4>
+<p>Non introdurre nuove tecniche soltanto perché teoricamente promettenti. Ogni modifica dovrà rispondere a una difficoltà concreta.</p></details><h3>Salute e sport</h3><details class="mp-protocol" id="mp-protocol-37"><summary>37 · Allenamento</summary><p class="mp-note">Approvato · Versione 1.0, da sperimentare.</p><p><strong>Versione 1.0</strong></p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>37</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Salute e sport</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>60 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Dal lunedì al sabato</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Sviluppare massa muscolare e forza, migliorare la composizione corporea e le proporzioni muscolari, preservando la funzionalità fisica. Acquisire autonomia nella selezione degli esercizi, nella gestione dei carichi e nella valutazione dei risultati.</p>
+<p>La progressione deve riguardare prestazioni, qualità del movimento e sviluppo muscolare, non soltanto il numero di allenamenti completati. Il calendario delimita il tempo disponibile, non impone di esaurirlo a qualsiasi costo.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>È già presente una routine di allenamento con i pesi sei giorni alla settimana, organizzata prevalentemente per singoli gruppi muscolari. Se il petto è percepito come meno sviluppato rispetto alle gambe, considerare questa valutazione un'ipotesi di priorità, non una misurazione oggettiva.</p>
+<p>Mancano la scheda completa, l'inventario dell'attrezzatura, i carichi, le serie e le ripetizioni effettive. Non sostituire il programma esistente con una scheda generica prima di averlo esaminato. Considerare eventuali limitazioni fisiche e indicazioni cliniche già ricevute, senza dedurre controindicazioni specifiche da informazioni incomplete.</p>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attrezzatura già disponibile</td>
+<td>Esecuzione degli esercizi</td>
+</tr>
+<tr>
+<td>Excel, Google Sheets o quaderno</td>
+<td>Scheda e registro delle prestazioni</td>
+</tr>
+<tr>
+<td>Timer</td>
+<td>Recuperi tra le serie</td>
+</tr>
+<tr>
+<td>Smartphone, se utile</td>
+<td>Riprese tecniche private</td>
+</tr>
+<tr>
+<td>Bilancia e metro, se disponibili</td>
+<td>Misurazioni facoltative</td>
+</tr>
+<tr>
+<td>My Day</td>
+<td>Programmazione delle sessioni</td>
+</tr>
+<tr>
+<td>ACSM, PubMed e PubMed Central</td>
+<td>Studio delle evidenze</td>
+</tr>
+</tbody>
+</table></div>
+<p>Riferimento scientifico verificato: Currier et al., American College of Sports Medicine Position Stand, Resistance Training Prescription for Muscle Function, Hypertrophy, and Physical Performance in Healthy Adults (2026), DOI 10.1249/MSS.0000000000003897. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12965823/" rel="noopener noreferrer" target="_blank">Testo integrale gratuito</a>.</p>
+<p>La sintesi comprende 137 revisioni sistematiche e oltre 30.000 partecipanti. Indica benefici dell'allenamento contro resistenza, anche domestico; per l'ipertrofia emerge l'importanza del volume settimanale, mentre il cedimento non è indispensabile. Si tratta di evidenze per adulti sani, non di una prescrizione riabilitativa individuale.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre una scheda privata con tre sezioni: programma attuale, registro delle sedute, riepilogo dei progressi.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo della scheda</th>
+<th scope="col">Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Giorno</td>
+<td>Collocazione nella settimana</td>
+</tr>
+<tr>
+<td>Gruppo muscolare</td>
+<td>Principale e secondari coinvolti</td>
+</tr>
+<tr>
+<td>Esercizio e attrezzatura</td>
+<td>Variante realmente utilizzata</td>
+</tr>
+<tr>
+<td>Serie allenanti</td>
+<td>Distinte dalle serie di riscaldamento</td>
+</tr>
+<tr>
+<td>Ripetizioni</td>
+<td>Intervallo previsto</td>
+</tr>
+<tr>
+<td>Carico</td>
+<td>Kg e convenzione di registrazione</td>
+</tr>
+<tr>
+<td>Recupero</td>
+<td>Durata indicativa</td>
+</tr>
+<tr>
+<td>Note</td>
+<td>Tecnica, tollerabilità, eventuali adattamenti</td>
+</tr>
+</tbody>
+</table></div>
+<p>Registrare il carico per singolo manubrio o totale con una convenzione costante. Ricostruire il programma progressivamente durante le normali sedute, senza aggiungere appuntamenti o imporre test massimali.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>5.1 – Valutazione della distribuzione settimanale</h5>
+<p>Controllare la copertura di petto, dorso, spalle, bicipiti, tricipiti, quadricipiti, catena posteriore, polpacci e tronco. Distinguere lavoro diretto e indiretto: un esercizio multiarticolare può coinvolgere più gruppi, ma non tutte le serie valgono allo stesso modo per ciascuno.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Gruppo</th>
+<th scope="col" style="text-align:right">Serie dirette/settimana</th>
+<th scope="col" style="text-align:right">Sedute/settimana</th>
+<th scope="col">Lavoro indiretto e note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Petto</td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td></td>
+</tr>
+<tr>
+<td>Dorso</td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td></td>
+</tr>
+<tr>
+<td>Spalle</td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td></td>
+</tr>
+<tr>
+<td>Bicipiti</td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td></td>
+</tr>
+<tr>
+<td>Tricipiti</td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td></td>
+</tr>
+<tr>
+<td>Quadricipiti</td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td></td>
+</tr>
+<tr>
+<td>Glutei e posteriori della coscia</td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td></td>
+</tr>
+<tr>
+<td>Polpacci</td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td></td>
+</tr>
+<tr>
+<td>Tronco</td>
+<td style="text-align:right"></td>
+<td style="text-align:right"></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Una frequenza di sei allenamenti non equivale a sei stimoli per ogni muscolo. Il riferimento ACSM di circa dieci o più serie settimanali per gruppo per favorire l'ipertrofia è un dato generale, non una soglia obbligatoria né un volume da aggiungere automaticamente. Contano il livello di partenza, il lavoro indiretto, la qualità delle serie e il recupero.</p>
+<h5>5.2 – Priorità al petto</h5>
+<p>Prima di aumentare il volume, verificare gli esercizi utilizzati, la tecnica, la progressione, il ruolo di spalle e tricipiti e la distribuzione del lavoro. Non dedurre da una singola fotografia la causa di uno sviluppo muscolare differente.</p>
+<p>Se il programma risulta ben tollerato ma il petto riceve poco lavoro utile, valutare la redistribuzione delle serie esistenti in due sedute non consecutive, mantenendo inizialmente invariato il volume settimanale. Se il problema è la tecnica o la scelta degli esercizi, intervenire prima su quello. Non ridurre automaticamente il lavoro delle gambe solo perché appaiono più sviluppate.</p>
+<h5>5.3 – Tecnica ed esercizi</h5>
+<p>Per ogni esercizio conoscere il movimento, i muscoli principalmente coinvolti, le modalità di esecuzione e le possibili alternative compatibili con l'attrezzatura. Utilizzare un'ampiezza controllabile e tollerata, senza forzare posizioni o escursioni dolorose. Evitare compensi marcati, slanci non previsti e perdita di controllo per completare una ripetizione.</p>
+<p>Una ripresa privata può aiutare a confrontare l'esecuzione nel tempo, ma non sostituisce una valutazione professionale. Non usare l'allenamento come trattamento autonomo di alterazioni strutturali della colonna vertebrale.</p>
+<h5>5.4 – Intensità, serie e recupero</h5>
+<p>Per gli esercizi già conosciuti, mantenere inizialmente gli intervalli di ripetizioni tollerati. Come riferimento pratico, non obbligatorio, utilizzare 8–12 ripetizioni negli esercizi principali e 10–15 in quelli complementari, se appropriato.</p>
+<p>RIR (ripetizioni in riserva) indica quante ripetizioni tecnicamente corrette si stima di poter ancora eseguire. Un margine di circa 2–3 RIR è un punto di partenza prudente; la stima non è una misura esatta. Non ricercare sistematicamente il cedimento, soprattutto negli esercizi in cui perdere il controllo comporta rischi.</p>
+<p>Recuperi orientativi: 2–3 minuti negli esercizi impegnativi e 1–2 minuti nei complementari, prolungandoli quando necessario per mantenere la qualità. Non comprimere i recuperi solo per inserire più serie nell'ora disponibile.</p>
+<h5>5.5 – Sovraccarico progressivo</h5>
+<p>Adottare, dove applicabile, la doppia progressione: mantenere il carico, aumentare gradualmente le ripetizioni entro l'intervallo scelto e incrementare il peso soltanto quando tutte le serie raggiungono il limite superiore con tecnica stabile e margine adeguato, confermato in sedute comparabili. Dopo l'aumento, ripartire dalla parte inferiore dell'intervallo.</p>
+<p>Esempio puramente illustrativo, tre serie da 8–12 ripetizioni:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Seduta</th>
+<th scope="col" style="text-align:right">Carico</th>
+<th scope="col">Ripetizioni</th>
+<th scope="col">Decisione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td style="text-align:right">10 kg</td>
+<td>10 / 9 / 8</td>
+<td>Mantenere</td>
+</tr>
+<tr>
+<td>2</td>
+<td style="text-align:right">10 kg</td>
+<td>11 / 10 / 9</td>
+<td>Mantenere</td>
+</tr>
+<tr>
+<td>3</td>
+<td style="text-align:right">10 kg</td>
+<td>12 / 12 / 12</td>
+<td>Verificare tecnica e margine</td>
+</tr>
+<tr>
+<td>4</td>
+<td style="text-align:right">10 kg</td>
+<td>12 / 12 / 12</td>
+<td>Se confermato, valutare aumento</td>
+</tr>
+<tr>
+<td>5</td>
+<td style="text-align:right">11 kg</td>
+<td>9 / 8 / 8</td>
+<td>Consolidare</td>
+</tr>
+</tbody>
+</table></div>
+<p>I carichi non sono una prescrizione. Se l'incremento minimo disponibile è troppo grande, consolidare le ripetizioni e il controllo invece di forzarlo. Non modificare simultaneamente carico, volume, frequenza ed esercizi: sarebbe difficile identificare la causa dei risultati.</p>
+<h5>5.6 – Recupero e autoregolazione</h5>
+<p>Prima della seduta verificare energia, riposo, dolore insolito e recupero del gruppo da allenare. In condizioni ordinarie seguire la scheda; in presenza di stanchezza significativa ridurre il lavoro e mantenere un margine maggiore; con dolore nuovo o crescente, malattia o sintomi incompatibili con l'esercizio, sospendere e valutare la situazione.</p>
+<p>Interrompere immediatamente in caso di dolore toracico, svenimento, grave difficoltà respiratoria insolita o improvvisi deficit neurologici e richiedere assistenza urgente. Dolori persistenti, irradiati o associati a debolezza richiedono valutazione sanitaria. Non utilizzare il protocollo per diagnosticare o trattare condizioni cliniche.</p>
+<p>Una seduta negativa non dimostra perdita di forza. Considerare sonno, recupero, alimentazione, tecnica e condizioni di esecuzione prima di modificare il programma.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Ordinaria</th>
+<th scope="col" style="text-align:right">Ridotta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preparazione e riscaldamento specifico</td>
+<td style="text-align:right">8 min</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Esercizi prioritari</td>
+<td style="text-align:right">30 min</td>
+<td style="text-align:right">15 min</td>
+</tr>
+<tr>
+<td>Esercizi complementari</td>
+<td style="text-align:right">17 min</td>
+<td style="text-align:right">3 min</td>
+</tr>
+<tr>
+<td>Registrazione e chiusura</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">2 min</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">60 min</td>
+<td style="text-align:right">25 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>I recuperi sono compresi nei blocchi di lavoro. La mobilità programmata separatamente non sostituisce le serie preparatorie specifiche. La modalità ridotta è facoltativa e non si applica quando riposare è la scelta appropriata. Non recuperare automaticamente sedute saltate raddoppiando il volume.</p>
+<p>Nel backup 51 risultano 36 sedute da 60 minuti dal 27 novembre 2026 al 7 gennaio 2027, sei per ciascun giorno da lunedì a sabato. Le prossime sedute sono 3 dicembre 18:20–19:20, 4 dicembre 19:30–20:30, 5 dicembre 18:50–19:50. La domenica non prevede allenamento con i pesi. Gli orari successivi variano secondo il calendario.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<p>Prima seduta utile: recuperare la scheda e scegliere gli esercizi già previsti (3 min), riscaldarsi (7 min), eseguire il programma tollerato registrando carichi, ripetizioni e margine (45 min), annotare il risultato e la prossima azione (5 min). Nei successivi sei allenamenti completare la fotografia del programma, senza aumentare il volume per il solo fatto di aver avviato il protocollo.</p>
+<p>Modello di registrazione: data; esercizio e variante; carico; ripetizioni di ciascuna serie; RIR indicativo dell'ultima serie; recupero; eventuale difficoltà tecnica o dolore; decisione per la prossima seduta.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form37"><h5>Registro della seduta</h5><label class="mp-field"><span>Data</span><textarea data-mp-field="Data" rows="2"></textarea></label><label class="mp-field"><span>Esercizio e variante</span><textarea data-mp-field="Esercizio e variante" rows="2"></textarea></label><label class="mp-field"><span>Carico e convenzione</span><textarea data-mp-field="Carico e convenzione" rows="2"></textarea></label><label class="mp-field"><span>Ripetizioni per serie</span><textarea data-mp-field="Ripetizioni per serie" rows="2"></textarea></label><label class="mp-field"><span>RIR indicativo ultima serie</span><textarea data-mp-field="RIR indicativo ultima serie" rows="2"></textarea></label><label class="mp-field"><span>Recupero</span><textarea data-mp-field="Recupero" rows="2"></textarea></label><label class="mp-field"><span>Tecnica e tollerabilità</span><textarea data-mp-field="Tecnica e tollerabilità" rows="2"></textarea></label><label class="mp-field"><span>Prossima azione</span><textarea data-mp-field="Prossima azione" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><button data-mp4-clear="" type="button">Azzera campi</button><span class="mp-status" role="status"></span></div><p class="mp-note">Campi temporanei: nessun salvataggio automatico o sincronizzazione. Copiare solo in un archivio privato.</p></div><h4 class="mp-section">8. Risultati da conservare</h4>
+<p>Conservare la scheda attuale, il registro delle sedute, le modifiche con motivazione e data, le misurazioni facoltative e le eventuali riprese tecniche. Non creare registri paralleli. I dati sanitari, le fotografie e i dettagli personali restano in un archivio privato, non nell'HTML pubblico di My Day.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Frequenza</th>
+<th scope="col">Interpretazione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carico e ripetizioni a tecnica comparabile</td>
+<td>Ogni seduta</td>
+<td>Progressione prestazionale</td>
+</tr>
+<tr>
+<td>Serie dirette e distribuzione per gruppo</td>
+<td>Settimanale</td>
+<td>Volume e frequenza</td>
+</tr>
+<tr>
+<td>Recupero e tollerabilità</td>
+<td>Ogni seduta</td>
+<td>Sostenibilità</td>
+</tr>
+<tr>
+<td>Qualità dell'esecuzione</td>
+<td>Periodica</td>
+<td>Controllo del movimento</td>
+</tr>
+<tr>
+<td>Peso medio, se misurato</td>
+<td>Settimanale</td>
+<td>Tendenza, non massa muscolare isolata</td>
+</tr>
+<tr>
+<td>Circonferenze o foto, facoltative</td>
+<td>Ogni 4–6 settimane</td>
+<td>Variazioni indicative</td>
+</tr>
+</tbody>
+</table></div>
+<p>Per le misurazioni corporee utilizzare condizioni comparabili. Peso, circonferenze e foto non distinguono con precisione massa muscolare, grasso e liquidi. Non ricavare percentuali di grasso da immagini né imporre controlli estetici quotidiani. Una singola prestazione o misura non giustifica una revisione.</p>
+<h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stallo in più sedute comparabili</td>
+<td>Verificare tecnica, recupero e dose di lavoro prima di aggiungere serie</td>
+</tr>
+<tr>
+<td>Stanchezza accumulata</td>
+<td>Ridurre temporaneamente volume o intensità; rivalutare la distribuzione</td>
+</tr>
+<tr>
+<td>Carichi limitati dall'attrezzatura</td>
+<td>Consolidare ripetizioni e tecnica, valutare varianti sicure</td>
+</tr>
+<tr>
+<td>Petto apparentemente poco sviluppato</td>
+<td>Esaminare stimolo e progressione, non moltiplicare gli esercizi alla cieca</td>
+</tr>
+<tr>
+<td>Dolore o movimento non tollerato</td>
+<td>Interrompere l'esercizio; valutare alternative e, se necessario, assistenza sanitaria</td>
+</tr>
+<tr>
+<td>Sessione saltata</td>
+<td>Riprendere la sequenza compatibilmente con il recupero</td>
+</tr>
+<tr>
+<td>Registrazione onerosa</td>
+<td>Semplificare ai dati che determinano decisioni</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<p>Prima settimana: rilevare il programma effettivo. Seconda settimana: individuare un solo intervento prioritario, se necessario. Settimane successive: confrontare sedute omogenee e verificare la tollerabilità. A fine ciclo (7 gennaio) valutare progressi prestazionali, sostenibilità e qualità dell'esecuzione; il periodo può essere troppo breve per conclusioni definitive sull'ipertrofia.</p>
+<p>Mantenere ciò che funziona. Modificare una variabile per volta. Ridurre la frequenza o il volume se la capacità di recupero non giustifica il carico attuale. Non imporre una settimana di scarico a intervalli fissi indipendentemente dai segnali osservati.</p>
+<p>Collegamenti: Mobilità articolare (41) per ampiezza e controllo; Studio alimentazione (42) per conoscenze nutrizionali; Qualità del sonno (46) per recupero; Gestione imprevisti (47) per adattamenti; Metodi operativi (51) per semplificare il registro; Bilancio settimanale (10) per verificare la sostenibilità. La camminata resta un'attività distinta.</p>
+<p>Il protocollo organizza il miglioramento del programma esistente, non prescrive una scheda clinica o un nuovo split in assenza dei dati necessari.</p>
+</details><details class="mp-protocol" id="mp-protocol-41"><summary>41 · Mobilità articolare</summary><p class="mp-note">Approvato · Versione 1.0, da sperimentare.</p><p>Versione 1.0</p>
+<div class="mp-summary"><strong>Sintesi estrema</strong>
+<p>Obiettivo: migliorare ampiezza, controllo e qualità dei movimenti, riducendo le rigidità che ostacolano l'allenamento e le attività quotidiane.</p>
+<p>Metodo: individuare le limitazioni individuali, studiare gli esercizi pertinenti, sperimentare una routine di mobilità dinamica e verificarne gli effetti.</p>
+<p>Sessioni: lunedì, martedì e giovedì, 15 minuti prima dell'allenamento.</p>
+<p>Strumenti: esercizi a corpo libero, attrezzatura disponibile, risorse fisioterapiche e scientifiche gratuite.</p>
+<p>Risultato: routine personalizzata, breve, sostenibile e funzionale agli esercizi con i pesi.</p>
+<p>Principio fondamentale: migliorare la funzionalità del corpo, non forzarlo verso un modello teorico di postura perfetta. L'attività non sostituisce la fisioterapia e non mira a correggere alterazioni strutturali della colonna vertebrale.</p>
+</div><div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>41</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Salute e sport</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva e sperimentale</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>15 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Lunedì, martedì e giovedì</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Costruire una routine individuale che migliori la disponibilità e il controllo del movimento nelle attività quotidiane e negli esercizi con i pesi. Acquisire le conoscenze necessarie per scegliere gli esercizi, eseguirli correttamente e riconoscere quando non sono adatti.</p>
+<p>La mobilità non coincide con la capacità di raggiungere posizioni estreme. L'obiettivo è disporre dell'ampiezza utile al compito, controllandola senza dolore o compensi eccessivi.</p>
+<p>Confini: la mobilità riguarda ampiezza e controllo; l'allenamento riguarda principalmente forza e massa muscolare; la camminata mantiene l'attività motoria quotidiana. La routine non è un trattamento riabilitativo.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>L'attività si inserisce in un programma di sei allenamenti settimanali con i pesi e camminate regolari. Rispettare eventuali caratteristiche individuali della colonna vertebrale nella scelta dei movimenti.</p>
+<p>Non sono ancora disponibili una valutazione funzionale, una mappa delle limitazioni articolari, la scheda dettagliata dei pesi o indicazioni cliniche specifiche per ciascun esercizio. Non presumere che una particolare articolazione sia rigida soltanto sulla base dell'aspetto corporeo. Non interpretare le asimmetrie come difetti da correggere automaticamente.</p>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parete e sedia stabile</td>
+<td>Appoggio e controllo</td>
+</tr>
+<tr>
+<td>Tappetino, se disponibile</td>
+<td>Esercizi compatibili a terra</td>
+</tr>
+<tr>
+<td>Timer</td>
+<td>Delimitazione dei blocchi</td>
+</tr>
+<tr>
+<td>Registro privato</td>
+<td>Routine, osservazioni e progressi</td>
+</tr>
+<tr>
+<td>Smartphone, facoltativo</td>
+<td>Confronto di movimenti in condizioni analoghe</td>
+</tr>
+<tr>
+<td>Risorse NHS e PubMed</td>
+<td>Studio delle tecniche e delle evidenze</td>
+</tr>
+</tbody>
+</table></div>
+<p>Risorse consultate:</p>
+<ul>
+<li><a href="https://www.nhs.uk/live-well/exercise/flexibility-exercises/" rel="noopener noreferrer" target="_blank">NHS – Flexibility exercises</a>: esempi illustrati di esercizi generali.</li>
+<li><a href="https://www.nhs.uk/live-well/exercise/strength-and-flex-exercise-plan-how-to-videos/" rel="noopener noreferrer" target="_blank">NHS – Strength and Flex: video</a>: dimostrazioni e avvertenze di sicurezza.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/26642915/" rel="noopener noreferrer" target="_blank">Behm et al., 2016</a>: revisione sistematica degli effetti immediati dello stretching su ampiezza articolare e prestazioni.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/37301370/" rel="noopener noreferrer" target="_blank">Konrad et al., 2024</a>: revisione sistematica e meta-analisi sugli effetti dello stretching nel tempo.</li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12305623/" rel="noopener noreferrer" target="_blank">Consensus internazionale, 2025</a>: raccomandazioni pratiche sull'impiego dello stretching.</li>
+</ul>
+<p>Le risorse sono generali, non prescrizioni individuali. Lo stretching dinamico può aumentare temporaneamente l'ampiezza del movimento e inserirsi nella preparazione ai pesi. Lo stretching statico prolungato immediatamente prima di sforzi massimali può ridurre temporaneamente la prestazione; quello breve non è automaticamente controindicato. Lo stretching non è indispensabile in ogni riscaldamento e non garantisce la prevenzione degli infortuni.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre un unico registro privato con tre sezioni: mappa funzionale, schede degli esercizi e routine con osservazioni.</p>
+<p>Per ogni movimento annotare: compito concreto, articolazione coinvolta, limitazione percepita, eventuali sintomi, esercizio da studiare, fonte, modalità di esecuzione, condizioni di arresto, risultato osservato.</p>
+<p>Partire dai movimenti già familiari. Non eseguire test massimali, manovre provocatorie o tentativi di diagnosi. Se un movimento provoca dolore o sintomi neurologici, non utilizzarlo come test ripetuto.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>5.1 – Distinguere le componenti</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Concetto</th>
+<th scope="col">Significato operativo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flessibilità</td>
+<td>Capacità dei tessuti di consentire un determinato allungamento</td>
+</tr>
+<tr>
+<td>Mobilità</td>
+<td>Ampiezza di movimento disponibile e utilizzabile</td>
+</tr>
+<tr>
+<td>Stabilità</td>
+<td>Capacità di mantenere il controllo articolare durante il movimento o sotto carico</td>
+</tr>
+<tr>
+<td>Controllo motorio</td>
+<td>Coordinazione del movimento in funzione del compito</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un'ampiezza maggiore non è necessariamente migliore. Un movimento può essere limitato da anatomia, dolore, forza, coordinazione o altri fattori, non soltanto dalla flessibilità.</p>
+<h5>5.2 – Individuare le priorità funzionali</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Area</th>
+<th scope="col">Movimento da osservare</th>
+<th scope="col">Possibile utilità</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spalle e scapole</td>
+<td>Sollevamento controllato delle braccia</td>
+<td>Esercizi per petto, dorso e spalle</td>
+</tr>
+<tr>
+<td>Gomiti e polsi</td>
+<td>Flessione ed estensione confortevoli</td>
+<td>Prese e appoggi</td>
+</tr>
+<tr>
+<td>Anche</td>
+<td>Sollevamento controllato della coscia</td>
+<td>Esercizi per gli arti inferiori</td>
+</tr>
+<tr>
+<td>Ginocchia</td>
+<td>Flessione ed estensione nel movimento abituale</td>
+<td>Accosciata e attività quotidiane</td>
+</tr>
+<tr>
+<td>Caviglie</td>
+<td>Avanzamento controllato del ginocchio con tallone a terra</td>
+<td>Appoggi e accosciata</td>
+</tr>
+<tr>
+<td>Tronco</td>
+<td>Controllo nei movimenti già tollerati</td>
+<td>Esecuzione dei pesi e attività quotidiane</td>
+</tr>
+</tbody>
+</table></div>
+<p>Questi sono esempi di osservazione, non test diagnostici né obiettivi universali. Selezionare una o due priorità iniziali in base a un problema effettivo. Non forzare la simmetria, non cercare di correggere la forma della colonna con esercizi generici.</p>
+<h5>5.3 – Studiare prima di inserire un esercizio</h5>
+<p>Checklist: finalità chiara; movimento pertinente; fonte attendibile; modalità comprese; appoggi e attrezzatura sicuri; eventuali controindicazioni considerate; condizioni di arresto definite.</p>
+<p>Se non è chiaro se l'esercizio sia compatibile con le condizioni individuali, rimandarne l'inserimento fino a una valutazione professionale. Non usare il dolore come misura di efficacia.</p>
+<h5>5.4 – Repertorio iniziale da valutare</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Esercizio candidato</th>
+<th scope="col">Esecuzione generale</th>
+<th scope="col">Finalità</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Circonduzioni piccole delle spalle</td>
+<td>Movimento lento, senza slanci</td>
+<td>Preparazione del cingolo scapolare</td>
+</tr>
+<tr>
+<td>Sollevamento delle braccia senza carico</td>
+<td>Salire soltanto nell'arco confortevole</td>
+<td>Controllo della spalla</td>
+</tr>
+<tr>
+<td>Flessione ed estensione dei polsi</td>
+<td>Avambraccio sostenuto, senza pressione esterna</td>
+<td>Preparazione delle prese</td>
+</tr>
+<tr>
+<td>Marcia controllata con appoggio</td>
+<td>Sollevare alternativamente le ginocchia senza forzare</td>
+<td>Controllo delle anche</td>
+</tr>
+<tr>
+<td>Mobilizzazione della caviglia con appoggio</td>
+<td>Avanzare lentamente il ginocchio, tallone a terra</td>
+<td>Dorsiflessione utilizzabile</td>
+</tr>
+<tr>
+<td>Alzarsi da una sedia stabile</td>
+<td>Movimento controllato, se già tollerato</td>
+<td>Coordinazione degli arti inferiori</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sono candidati generali, non una scheda da eseguire integralmente. Per i movimenti nuovi, consultare una dimostrazione attendibile e verificare l'idoneità prima di provarli. Evitare torsioni spinali forzate, manipolazioni, molleggi aggressivi e allungamenti imposti da carichi esterni. Non inserire automaticamente esercizi per il rachide senza conoscere le indicazioni individuali.</p>
+<h5>5.5 – Costruire la routine</h5>
+<p>Selezionare tre o quattro movimenti pertinenti, privilegiando quelli che preparano il lavoro previsto. Iniziare, se appropriato, con una serie di 5–8 ripetizioni lente per esercizio, per lato quando necessario. Il numero è orientativo. Non aumentare l'ampiezza a scapito del controllo e non produrre affaticamento prima dei pesi.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Modulo</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parte superiore</td>
+<td>Movimenti pertinenti a spalle, scapole e prese</td>
+</tr>
+<tr>
+<td>Parte inferiore</td>
+<td>Movimenti pertinenti ad anche, ginocchia e caviglie</td>
+</tr>
+<tr>
+<td>Priorità individuale</td>
+<td>Movimento già studiato e tollerato, legato a una limitazione concreta</td>
+</tr>
+</tbody>
+</table></div>
+<p>Scegliere i moduli in base all'allenamento successivo, non assegnarli rigidamente ai giorni prima di conoscere la scheda. Non è necessario utilizzare tutti i 15 minuti se la preparazione è sufficiente. Le serie preparatorie specifiche dei pesi restano nel protocollo 37.</p>
+<h5>5.6 – Progressione e sicurezza</h5>
+<p>Procedere da movimento semplice e controllato a ripetibilità, quindi a eventuale maggiore ampiezza o ripetizioni. Modificare una variabile per volta. Non cercare progressioni a ogni seduta.</p>
+<p>In presenza di dolore nuovo o crescente, formicolii, perdita di forza, vertigini o altri sintomi insoliti, interrompere il movimento. Se i sintomi persistono o ricompaiono, richiedere una valutazione sanitaria. Debolezza improvvisa, nuovi disturbi del controllo di vescica o intestino associati a sintomi spinali, o perdita di sensibilità nella zona perineale richiedono assistenza urgente. Non interpretare sintomi cronici già noti come nuovi senza considerarne l'andamento.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Ordinaria</th>
+<th scope="col" style="text-align:right">Ridotta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verifica condizioni e scelta del modulo</td>
+<td style="text-align:right">2 min</td>
+<td style="text-align:right">1 min</td>
+</tr>
+<tr>
+<td>Attivazione leggera</td>
+<td style="text-align:right">3 min</td>
+<td style="text-align:right">1 min</td>
+</tr>
+<tr>
+<td>Movimenti selezionati</td>
+<td style="text-align:right">8 min</td>
+<td style="text-align:right">3 min</td>
+</tr>
+<tr>
+<td>Annotazione essenziale</td>
+<td style="text-align:right">2 min</td>
+<td style="text-align:right">1 min</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">15 min</td>
+<td style="text-align:right">6 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>La modalità ridotta è facoltativa; non sostituisce il riposo quando necessario. Nelle prime sedute parte del blocco può essere dedicata allo studio. Non sacrificare la sicurezza per rispettare i minuti.</p>
+<p>Programmazione verificata nel backup 51: 18 sessioni dal 27 novembre 2026 al 7 gennaio 2027, per 270 minuti (4 ore e 30 minuti). Prossime date dal 3 dicembre: 3 dicembre 18:00–18:15; 7 dicembre 18:00–18:15; 8 dicembre 18:10–18:25; 10 dicembre 18:00–18:15. Non recuperare automaticamente le sedute saltate.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<p>Prima sessione utile (15 minuti): 3 minuti per individuare una limitazione concreta; 5 per studiare uno o due esercizi pertinenti; 5 per provare soltanto movimenti appropriati e già compresi, se tollerati; 2 per registrare il risultato. Se l'idoneità non è chiara, usare il tempo per lo studio e non per la prova.</p>
+<p>Nelle successive due sessioni verificare la ripetibilità e costruire una routine essenziale.</p>
+<p>Scheda esercizio: nome; finalità; fonte; modalità e appoggi; serie/ripetizioni; sensazioni e controllo; eventuali sintomi; decisione (mantenere, adattare, sospendere).</p>
+<p>Scheda routine: data; allenamento successivo; movimenti scelti; durata; qualità prima/dopo; eventuali sintomi; prossima azione.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form41-ex"><h5>Scheda esercizio</h5><label class="mp-field"><span>Nome</span><textarea data-mp-field="Nome" rows="2"></textarea></label><label class="mp-field"><span>Finalità</span><textarea data-mp-field="Finalità" rows="2"></textarea></label><label class="mp-field"><span>Fonte</span><textarea data-mp-field="Fonte" rows="2"></textarea></label><label class="mp-field"><span>Modalità e appoggi</span><textarea data-mp-field="Modalità e appoggi" rows="2"></textarea></label><label class="mp-field"><span>Serie e ripetizioni</span><textarea data-mp-field="Serie e ripetizioni" rows="2"></textarea></label><label class="mp-field"><span>Sensazioni e controllo</span><textarea data-mp-field="Sensazioni e controllo" rows="2"></textarea></label><label class="mp-field"><span>Eventuali sintomi</span><textarea data-mp-field="Eventuali sintomi" rows="2"></textarea></label><label class="mp-field"><span>Decisione</span><textarea data-mp-field="Decisione" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><button data-mp4-clear="" type="button">Azzera campi</button><span class="mp-status" role="status"></span></div><p class="mp-note">Campi temporanei: nessun salvataggio automatico o sincronizzazione. Copiare solo in un archivio privato.</p></div><div class="mp-tool" data-mp-form="" id="mp-form41-routine"><h5>Scheda routine</h5><label class="mp-field"><span>Data</span><textarea data-mp-field="Data" rows="2"></textarea></label><label class="mp-field"><span>Allenamento successivo</span><textarea data-mp-field="Allenamento successivo" rows="2"></textarea></label><label class="mp-field"><span>Movimenti scelti</span><textarea data-mp-field="Movimenti scelti" rows="2"></textarea></label><label class="mp-field"><span>Durata</span><textarea data-mp-field="Durata" rows="2"></textarea></label><label class="mp-field"><span>Qualità prima/dopo</span><textarea data-mp-field="Qualità prima/dopo" rows="2"></textarea></label><label class="mp-field"><span>Eventuali sintomi</span><textarea data-mp-field="Eventuali sintomi" rows="2"></textarea></label><label class="mp-field"><span>Prossima azione</span><textarea data-mp-field="Prossima azione" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><button data-mp4-clear="" type="button">Azzera campi</button><span class="mp-status" role="status"></span></div><p class="mp-note">Campi temporanei: nessun salvataggio automatico o sincronizzazione. Copiare solo in un archivio privato.</p></div><h4 class="mp-section">8. Risultati da conservare</h4>
+<p>Conservare la mappa funzionale, le schede degli esercizi verificati, le routine effettivamente utilizzate, le osservazioni e le modifiche motivate. Non accumulare video o esercizi senza una finalità concreta. Conservare eventuali dati clinici e riprese soltanto in un archivio privato, non nel codice pubblico di My Day.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Verifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ampiezza utilizzabile</td>
+<td>Movimento di riferimento, in condizioni analoghe</td>
+</tr>
+<tr>
+<td>Controllo</td>
+<td>Fluidità, appoggi e compensi osservabili</td>
+</tr>
+<tr>
+<td>Rigidità percepita</td>
+<td>Scala soggettiva 0–4</td>
+</tr>
+<tr>
+<td>Trasferimento ai pesi</td>
+<td>Facilità del movimento e qualità delle serie preparatorie</td>
+</tr>
+<tr>
+<td>Tollerabilità</td>
+<td>Assenza di nuovi sintomi o peggioramenti</td>
+</tr>
+<tr>
+<td>Sostenibilità</td>
+<td>Durata effettiva e utilità della routine</td>
+</tr>
+</tbody>
+</table></div>
+<p>Scala orientativa della rigidità: 0 assente; 1 lieve; 2 moderata; 3 marcata; 4 fortemente limitante. Non è una scala clinica validata e non misura il dolore.</p>
+<p>Confrontare lo stesso movimento, con posizione, appoggio e condizioni simili. Distinguere l'effetto immediato (prima/dopo) dal cambiamento stabile (prima della routine in settimane successive). Una maggiore ampiezza immediata non dimostra un adattamento permanente. Non misurare ogni articolazione a ogni seduta: scegliere uno o due riferimenti pertinenti.</p>
+<h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nessuna limitazione concreta</td>
+<td>Mantenere una preparazione essenziale, senza inventare problemi</td>
+</tr>
+<tr>
+<td>Movimento poco chiaro</td>
+<td>Studiare la tecnica prima di riprovare</td>
+</tr>
+<tr>
+<td>Dolore o sintomi insoliti</td>
+<td>Interrompere e valutare</td>
+</tr>
+<tr>
+<td>Asimmetria</td>
+<td>Non forzare il lato meno mobile; valutare se limita realmente il compito</td>
+</tr>
+<tr>
+<td>Affaticamento prima dei pesi</td>
+<td>Ridurre volume e intensità della routine</td>
+</tr>
+<tr>
+<td>Nessun beneficio ripetibile</td>
+<td>Rivedere la scelta dell'esercizio o eliminarlo</td>
+</tr>
+<tr>
+<td>Poco tempo</td>
+<td>Modalità ridotta oppure ripresa alla seduta successiva</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<p>Prima settimana: identificare le priorità e selezionare pochi esercizi. Seconda settimana: confrontare la routine in condizioni analoghe. Settimane successive: mantenere ciò che offre un beneficio, adattare o eliminare il resto. Il 7 gennaio valutare utilità, controllo, tollerabilità e trasferimento all'allenamento.</p>
+<p>Collegamenti: Allenamento (37) definisce le esigenze dei movimenti; Mobilità articolare (41) prepara e verifica; Bilancio settimanale (10) valuta utilità e sostenibilità; Metodi operativi (51) semplifica la procedura.</p>
+<p>Non imporre un aumento della mobilità come obiettivo permanente se quella disponibile è già sufficiente. Non trasformare 15 minuti di preparazione in una seconda seduta di allenamento.</p>
+<h4 class="mp-section">Note e limiti</h4>
+<p>Legenda e backup 51 consultati. Fonti scientifiche e NHS reperite per questa elaborazione. Esercizi, ripetizioni, scale e ripartizioni temporali sono proposte da valutare, non una prescrizione fisioterapica personalizzata. Non sono disponibili esame funzionale, indicazioni cliniche dettagliate o scheda completa dei pesi. Calendario e HTML invariati. Il Markdown conserva testo e modelli, non eventuali controlli interattivi della chat.</p>
+</details><details class="mp-protocol" id="mp-protocol-42"><summary>42 · Studio dell&#x27;alimentazione</summary><p class="mp-note">Approvato · Versione 1.0, da sperimentare.</p><div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> acquisire le conoscenze necessarie per organizzare autonomamente un'alimentazione compatibile con lo sviluppo muscolare, il fabbisogno energetico, la salute e il budget disponibile.</p>
+<p><strong>Metodo:</strong> ricostruire l'alimentazione attuale, analizzarne la composizione, approfondire i principi nutrizionali e individuare eventuali modifiche sostenibili.</p>
+<p><strong>Sessioni:</strong> due appuntamenti da 45 minuti.</p>
+<p><strong>Priorità da valutare:</strong> sviluppo muscolare, prevenzione delle recidive di calcolosi renale quando pertinente, tollerabilità degli alimenti e contenimento della spesa.</p>
+<p><strong>Strumenti:</strong> banche dati nutrizionali, linee guida scientifiche, etichette alimentari e foglio di calcolo.</p>
+<p><strong>Risultato:</strong> un quadro documentato dell'alimentazione attuale, una serie di possibili miglioramenti e un metodo per verificarne gli effetti.</p>
+<p><strong>Principio fondamentale:</strong> non costruire una dieta sulla base delle sole esigenze estetiche, ignorando le condizioni di salute. Prima conoscere, poi intervenire.</p>
+</div><h4 class="mp-section">Protocollo integrale – Versione 1.0</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>42</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Salute e sport</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Formativa e sperimentale</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>45 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Due sessioni non ricorrenti</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Comprendere il fabbisogno energetico, le funzioni dei nutrienti, la relazione tra alimentazione e allenamento e i principi di prevenzione nutrizionale della calcolosi. Ricostruire l'apporto attuale, individuare eventuali criticità, valutare alternative tollerabili ed economiche e predisporre uno schema alimentare flessibile. Non confondere una stima nutrizionale con una diagnosi di carenza. Le due sessioni avviano il metodo: non esauriscono lo studio della nutrizione né producono una dieta clinica.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>L'allenamento con i pesi e le camminate sono già regolari. Ricostruire eventuali modifiche dell'alimentazione legate a indicazioni sanitarie, con attenzione all'acqua, alla distribuzione delle fonti proteiche e alla tollerabilità digestiva. Verificare le quantità effettive e, quando pertinente, la composizione di eventuali calcoli, la funzione renale aggiornata e le indicazioni cliniche specifiche. Recuperare eventuali referti già disponibili e distinguere ciò che è noto da ciò che non lo è. Non dedurre la composizione del calcolo dalla dieta precedente. Non introdurre una dieta iperproteica, integratori o restrizioni cliniche sulla base di questo protocollo. Il medico di medicina generale può essere il primo riferimento per chiarire quali accertamenti siano necessari, anche senza ricorrere subito a una consulenza privata.</p>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bilancia da cucina, se disponibile</td>
+<td>Stima delle porzioni</td>
+</tr>
+<tr>
+<td>Etichette alimentari</td>
+<td>Composizione dei prodotti effettivi</td>
+</tr>
+<tr>
+<td>Tabelle CREA</td>
+<td>Valori medi degli alimenti</td>
+</tr>
+<tr>
+<td>Excel o Google Sheets</td>
+<td>Calcolo degli apporti e confronto dei costi</td>
+</tr>
+<tr>
+<td>Registro privato</td>
+<td>Abitudini, tollerabilità e modifiche</td>
+</tr>
+<tr>
+<td>Referti e indicazioni sanitarie</td>
+<td>Vincoli clinici da rispettare</td>
+</tr>
+</tbody>
+</table></div>
+<p>Risorse gratuite consultate:</p>
+<ul>
+<li><a href="https://www.alimentinutrizione.it/tabelle-di-composizione-degli-alimenti" rel="noopener noreferrer" target="_blank">CREA – Tabelle di composizione degli alimenti</a>: energia, macro e micronutrienti.</li>
+<li><a href="https://sapermangiare.an.crea.gov.it/483/linee-guida.html" rel="noopener noreferrer" target="_blank">CREA – Linee guida per una sana alimentazione</a>: orientamento nutrizionale generale.</li>
+<li><a href="https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention" rel="noopener noreferrer" target="_blank">EAU – Urolithiasis, prevenzione delle recidive</a>: raccomandazioni generali e specifiche per tipo di calcolo.</li>
+<li><a href="https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition" rel="noopener noreferrer" target="_blank">NIDDK – Alimentazione e calcoli renali</a>: spiegazioni accessibili ai pazienti.</li>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov/28698222/" rel="noopener noreferrer" target="_blank">Morton et al., 2018</a>: meta-analisi su proteine e allenamento contro resistenza in adulti sani.</li>
+<li><a href="https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults" rel="noopener noreferrer" target="_blank">NIDDK – Reflusso gastroesofageo</a>: alimentazione, sintomi e abitudini.</li>
+</ul>
+<p>Le fonti sportive non prevalgono sulle indicazioni cliniche individuali. Usare ChatGPT per spiegazioni e calcoli, verificando i dati originali.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre un unico foglio privato con quattro sezioni: 01 Alimentazione attuale; 02 Apporti e fabbisogno; 03 Alternative e costi; 04 Osservazioni e revisione. Recuperare eventuali indicazioni mediche senza trascriverle nell'HTML. Non acquistare strumenti o abbonamenti per iniziare.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>5.1 – Ricostruzione delle abitudini</h5>
+<p>Ricostruire una giornata tipica e, se possibile, altre due giornate rappresentative, includendo un giorno senza pesi. Registrare pasti, spuntini, bevande, condimenti, quantità, preparazione e marca quando rilevante. Specificare se il peso è a crudo o cotto e se riguarda la parte edibile. Annotare quantità sconosciute come stime, non come dati certi. Non modificare la dieta soltanto perché si sta registrando.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Pasto</th>
+<th scope="col">Alimento e preparazione</th>
+<th scope="col">Quantità</th>
+<th scope="col">Fonte nutrizionale</th>
+<th scope="col">Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Colazione</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Pranzo</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Cena</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Spuntini, bevande e condimenti</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<div class="mp-tool" data-mp-form="" id="mp-form42-meals"><h5>Ricostruzione della giornata</h5><label class="mp-field"><span>Colazione</span><textarea data-mp-field="Colazione" rows="2"></textarea></label><label class="mp-field"><span>Spuntino mattutino</span><textarea data-mp-field="Spuntino mattutino" rows="2"></textarea></label><label class="mp-field"><span>Pranzo</span><textarea data-mp-field="Pranzo" rows="2"></textarea></label><label class="mp-field"><span>Spuntino pomeridiano</span><textarea data-mp-field="Spuntino pomeridiano" rows="2"></textarea></label><label class="mp-field"><span>Cena</span><textarea data-mp-field="Cena" rows="2"></textarea></label><label class="mp-field"><span>Altri alimenti</span><textarea data-mp-field="Altri alimenti" rows="2"></textarea></label><label class="mp-field"><span>Bevande e condimenti</span><textarea data-mp-field="Bevande e condimenti" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><button data-mp4-clear="" type="button">Azzera campi</button><span class="mp-status" role="status"></span></div><p class="mp-note">Campi temporanei: nessun salvataggio automatico o sincronizzazione. Copiare solo in un archivio privato.</p></div><h5>5.2 – Calcolo degli apporti</h5>
+<p>Per ogni alimento riportare energia, proteine, carboidrati, grassi e, quando disponibili, fibre, sale e calcio per 100 g. Usare la corrispondente voce per alimento crudo o cotto. Per un prodotto confezionato privilegiare l'etichetta effettiva. Formula: valore della porzione = valore per 100 g × grammi consumati / 100. Sommare le porzioni per ottenere il totale giornaliero; confrontare più giornate. I dati mancanti non equivalgono a zero.</p>
+<p>Esempio puramente illustrativo: 80 g di un alimento con 350 kcal, 12 g di proteine, 70 g di carboidrati e 2 g di grassi per 100 g apportano 280 kcal, 9,6 g di proteine, 56 g di carboidrati e 1,6 g di grassi. I valori sono ipotetici, non riferiti a un prodotto specifico.</p>
+<div class="mp-tool" data-mp4-calc="" id="mp-portion42"><h5>Calcolatore nutrizionale per porzione</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Porzione (g)</span><input data-mp4-in="grams" min="0" step="any" type="number" value="80"/></label><label class="mp-field"><span>Energia per 100 g (kcal)</span><input data-mp4-in="kcal" min="0" step="any" type="number" value="350"/></label><label class="mp-field"><span>Proteine per 100 g (g)</span><input data-mp4-in="protein" min="0" step="any" type="number" value="12"/></label><label class="mp-field"><span>Carboidrati per 100 g (g)</span><input data-mp4-in="carbs" min="0" step="any" type="number" value="70"/></label><label class="mp-field"><span>Grassi per 100 g (g)</span><input data-mp4-in="fat" min="0" step="any" type="number" value="2"/></label><label class="mp-field"><span>Fibre per 100 g (g)</span><input data-mp4-in="fiber" min="0" step="any" type="number" value=""/></label><label class="mp-field"><span>Sale per 100 g (g)</span><input data-mp4-in="salt" min="0" step="any" type="number" value=""/></label><label class="mp-field"><span>Calcio per 100 g (mg)</span><input data-mp4-in="calcium" min="0" step="any" type="number" value=""/></label></div><div class="mp-fields2"><div class="mp-metric">Energia (kcal)<strong data-mp4-out="kcal">—</strong></div><div class="mp-metric">Proteine (g)<strong data-mp4-out="protein">—</strong></div><div class="mp-metric">Carboidrati (g)<strong data-mp4-out="carbs">—</strong></div><div class="mp-metric">Grassi (g)<strong data-mp4-out="fat">—</strong></div><div class="mp-metric">Fibre (g)<strong data-mp4-out="fiber">—</strong></div><div class="mp-metric">Sale (g)<strong data-mp4-out="salt">—</strong></div><div class="mp-metric">Calcio (mg)<strong data-mp4-out="calcium">—</strong></div></div><p class="mp-note">Valori ipotetici, non obiettivi personali. Lasciare vuoti i dati sconosciuti.</p></div><h5>5.3 – Fabbisogno energetico</h5>
+<p>Distinguere metabolismo a riposo, attività fisica, movimento quotidiano e termogenesi alimentare. Le formule predittive e i moltiplicatori di attività forniscono stime, non misurazioni. Non sommare due volte le calorie dell'allenamento se già comprese nel livello di attività. Confrontare l'apporto abituale con l'andamento del peso e delle prestazioni per almeno 2–3 settimane, quando i dati sono sufficienti. Un peso relativamente stabile suggerisce un equilibrio energetico medio, non dimostra l'esattezza del conteggio. Se l'obiettivo è aumentare la massa muscolare, valutare solo dopo questa analisi un eventuale incremento moderato dell'energia, compatibile con salute e tollerabilità. Non imporre un surplus né una riduzione dei passi a priori.</p>
+<h5>5.4 – Nutrienti e allenamento</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Componente</th>
+<th scope="col">Funzione da studiare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proteine</td>
+<td>Mantenimento e sintesi dei tessuti</td>
+</tr>
+<tr>
+<td>Carboidrati</td>
+<td>Energia e disponibilità di glicogeno</td>
+</tr>
+<tr>
+<td>Grassi</td>
+<td>Energia, membrane e assorbimento di vitamine liposolubili</td>
+</tr>
+<tr>
+<td>Fibre</td>
+<td>Funzione intestinale e qualità della dieta</td>
+</tr>
+<tr>
+<td>Vitamine e minerali</td>
+<td>Funzioni metaboliche e fisiologiche</td>
+</tr>
+<tr>
+<td>Acqua</td>
+<td>Idratazione e termoregolazione</td>
+</tr>
+</tbody>
+</table></div>
+<p>La meta-analisi di Morton et al. (49 studi, 1.863 partecipanti sani) ha stimato un plateau medio del beneficio aggiuntivo della supplementazione proteica sulla massa magra intorno a 1,6 g/kg/die di proteine totali. Non è un minimo obbligatorio, un limite di sicurezza o un obiettivo individuale per chi ha avuto calcoli renali. La quantità appropriata dipende anche dalla funzione renale e dalle indicazioni sanitarie. Distinguere proteine totali, animali e vegetali; anche latticini, pesce e uova contribuiscono alle proteine animali. Non aumentare automaticamente carne, formaggi o integratori per raggiungere un numero.</p>
+<div class="mp-tool" data-mp4-calc="" id="mp-macros42"><h5>Energia dei macronutrienti</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Proteine (g)</span><input data-mp4-in="protein" min="0" step="any" type="number" value="100"/></label><label class="mp-field"><span>Carboidrati (g)</span><input data-mp4-in="carbs" min="0" step="any" type="number" value="250"/></label><label class="mp-field"><span>Grassi (g)</span><input data-mp4-in="fat" min="0" step="any" type="number" value="80"/></label></div><div class="mp-fields2"><div class="mp-metric">Energia totale (kcal)<strong data-mp4-out="total">—</strong></div><div class="mp-metric">Quota energetica proteine<strong data-mp4-out="protein">—</strong></div><div class="mp-metric">Quota energetica carboidrati<strong data-mp4-out="carbs">—</strong></div><div class="mp-metric">Quota energetica grassi<strong data-mp4-out="fat">—</strong></div></div><p class="mp-note">Calcolo semplificato 4/4/9, non prescrizione. Le etichette possono comprendere altri contributi energetici.</p></div><h5>5.5 – Calcolosi renale e idratazione</h5>
+<p>Le linee guida EAU indicano, come orientamento generale per la prevenzione delle recidive, 2,5–3 L di liquidi al giorno, prevalentemente acqua, calcio alimentare 1.000–1.200 mg/die, sale 4–5 g/die e contenimento delle proteine animali a 0,8–1 g/kg/die. La raccomandazione sull'idratazione mira a una diuresi superiore a 2,5 L nelle 24 ore. Apporto di liquidi e diuresi non coincidono. Questi riferimenti non costituiscono prescrizioni personali; vanno adattati alla funzione renale, alle perdite di liquidi, al tipo di calcolo e a eventuali limitazioni mediche.</p>
+<p>Non eliminare indiscriminatamente il calcio alimentare, né adottare una dieta povera di ossalati o purine senza indicazione pertinente. Non assumere citrati, bicarbonato, calcio o vitamine ad alte dosi come trattamento autonomo. Distribuire l'acqua nella giornata secondo le indicazioni ricevute, evitando di bere quantità eccessive tutte insieme. Registrare l'acqua effettivamente bevuta e distinguere sale da sodio (sale in grammi ≈ sodio in grammi × 2,5). Verificare anche il sale dei formaggi e dei prodotti confezionati. Chiarire con il medico composizione del calcolo, funzione renale, eventuali esami e apporto proteico e idrico appropriato. In presenza di forte dolore al fianco con febbre, brividi o impossibilità a urinare, richiedere assistenza urgente.</p>
+<div class="mp-tool" data-mp4-calc="" id="mp-salt42"><h5>Conversione sale e sodio</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Sodio (g)</span><input data-mp4-in="sodium" min="0" step="any" type="number" value="1"/></label><label class="mp-field"><span>Sale (g)</span><input data-mp4-in="salt" min="0" step="any" type="number" value="1"/></label></div><div class="mp-fields2"><div class="mp-metric">Equivalente in sale (g), dal sodio<strong data-mp4-out="salt">—</strong></div><div class="mp-metric">Equivalente in sodio (g), dal sale<strong data-mp4-out="sodium">—</strong></div></div><p class="mp-note">Conversioni indipendenti: sale ≈ sodio × 2,5; sodio ≈ sale / 2,5.</p></div><div class="mp-tool" data-mp-checklist="" id="mp-check42"><h5>Informazioni da chiarire, se pertinenti</h5><p aria-live="polite" class="mp-count">0/6</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Composizione del calcolo, se conosciuta</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Funzione renale ed esami disponibili</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Eventuali accertamenti consigliati</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Apporto proteico appropriato</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Indicazioni individuali sull’idratazione</span></label><label class="mp-check"><input data-mp-field="5" type="checkbox"/><span>Eventuali restrizioni alimentari specifiche</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div><h5>5.6 – Tollerabilità digestiva</h5>
+<p>Registrare alimento, porzione, preparazione, orario, sintomo e tempo trascorso. Distinguere un episodio isolato da un'associazione ripetuta, senza attribuire automaticamente causalità. Per il reflusso notturno, NIDDK suggerisce di valutare la distanza di circa tre ore tra pasto e posizione sdraiata e di identificare gli alimenti che aggravano i sintomi. Non eliminare intere categorie di frutta o verdura: valutare alternative, porzioni e preparazioni tollerate. Non provocare deliberatamente sintomi per verificare un'ipotesi. Difficoltà a deglutire, sangue nel vomito, feci nere o perdita di peso involontaria richiedono valutazione sanitaria tempestiva; sanguinamento importante o malessere grave richiedono assistenza urgente.</p>
+<h5>5.7 – Alternative economiche</h5>
+<p>Confrontare alimenti per porzione effettiva, costo, nutrienti, sale, tollerabilità, praticità e sprechi. Esaminare, se compatibili, legumi, cereali, uova, latticini, pesce e carne già presenti nella spesa. Non classificare un alimento soltanto per il contenuto proteico.</p>
+<p>Formula: costo della porzione = prezzo confezione × quantità utilizzata / quantità netta utilizzabile. Costo per 10 g di proteine = costo porzione × 10 / proteine della porzione, se note e maggiori di zero. Esempio ipotetico: confezione da 500 g a 2 euro, porzione da 100 g con 8 g di proteine: costo 0,40 euro, costo per 10 g di proteine 0,50 euro. Il costo non determina l'idoneità clinica. Usare Finanze personali per il budget complessivo, senza duplicare i conti.</p>
+<div class="mp-tool" data-mp4-calc="" id="mp-cost42"><h5>Convenienza alimentare</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Prezzo confezione (€)</span><input data-mp4-in="price" min="0" step="any" type="number" value="2"/></label><label class="mp-field"><span>Quantità utilizzabile (g)</span><input data-mp4-in="pack" min="0" step="any" type="number" value="500"/></label><label class="mp-field"><span>Porzione (g)</span><input data-mp4-in="portion" min="0" step="any" type="number" value="100"/></label><label class="mp-field"><span>Proteine nella porzione (g)</span><input data-mp4-in="protein" min="0" step="any" type="number" value="8"/></label></div><div class="mp-fields2"><div class="mp-metric">Costo per porzione<strong data-mp4-out="portion">—</strong></div><div class="mp-metric">Costo per 10 g di proteine<strong data-mp4-out="protein">—</strong></div></div><p class="mp-note">Il costo non determina l’idoneità clinica. I dati iniziali sono illustrativi.</p></div><h5>5.8 – Schema alimentare e sperimentazione</h5>
+<p>Per ciascun pasto definire alimenti abituali, quantità indicative, alternative tollerate, costo e vincoli da verificare. Mantenere le abitudini funzionali. Se emerge una modifica ragionevole e non clinicamente rischiosa, sperimentarne una per volta, ad esempio un'alternativa già tollerata o una diversa organizzazione della spesa. Annotare ipotesi, modifica, durata, risultati e decisione. Non modificare autonomamente i vincoli clinici o i farmaci. Se manca un'informazione sanitaria essenziale, lasciare il punto aperto invece di completare artificialmente lo schema.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione 1 – Conoscere la situazione</th>
+<th scope="col" style="text-align:right">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recuperare abitudini e indicazioni disponibili</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Ricostruire pasti e quantità</td>
+<td style="text-align:right">15</td>
+</tr>
+<tr>
+<td>Consultare etichette e tabelle</td>
+<td style="text-align:right">15</td>
+</tr>
+<tr>
+<td>Individuare dati mancanti e priorità</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Salvare il quadro e la prossima azione</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">45</td>
+</tr>
+</tbody>
+</table></div>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione 2 – Elaborare le alternative</th>
+<th scope="col" style="text-align:right">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riprendere il quadro della prima sessione</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Studiare fabbisogno, nutrienti e allenamento</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>Approfondire prevenzione renale e tollerabilità</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>Confrontare alternative e costruire lo schema</td>
+<td style="text-align:right">15</td>
+</tr>
+<tr>
+<td>Definire verifica e punti da chiarire</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">45</td>
+</tr>
+</tbody>
+</table></div>
+<p>Modalità ridotta facoltativa: 15 minuti (3 ripresa, 10 singolo approfondimento o calcolo, 2 annotazione). Riprendere dal punto interrotto. Non dichiarare conclusa una fase se mancano passaggi essenziali.</p>
+<p>Programmazione verificata nel backup 51: 30 novembre 2026, 15:00–15:45; 5 dicembre 2026, 15:05–15:50. La prima data è trascorsa e il backup non dimostra lo svolgimento effettivo. Se la prima sessione non è stata completata, recuperarla prima della seconda in uno spazio sostenibile, senza sacrificare il sonno o modificare automaticamente il calendario.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<p>Prima azione: aprire il foglio e ricostruire una giornata reale, partendo dagli alimenti abituali. Non cercare subito la dieta ideale. Completare il quadro durante le due sessioni e con brevi annotazioni facoltative durante i pasti, senza creare nuove attività ricorrenti.</p>
+<p>Scheda di sintesi da compilare: giornata osservata; energia stimata; proteine totali/animali/vegetali; carboidrati; grassi; fibre; sale; calcio; acqua bevuta; dati mancanti; tollerabilità; costo; priorità; quesiti clinici; modifica eventualmente scelta; data di revisione.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form42"><h5>Sintesi nutrizionale</h5><label class="mp-field"><span>Giornata osservata</span><textarea data-mp-field="Giornata osservata" rows="2"></textarea></label><label class="mp-field"><span>Energia stimata (kcal)</span><textarea data-mp-field="Energia stimata (kcal)" rows="2"></textarea></label><label class="mp-field"><span>Proteine totali / animali / vegetali (g)</span><textarea data-mp-field="Proteine totali / animali / vegetali (g)" rows="2"></textarea></label><label class="mp-field"><span>Carboidrati (g)</span><textarea data-mp-field="Carboidrati (g)" rows="2"></textarea></label><label class="mp-field"><span>Grassi (g)</span><textarea data-mp-field="Grassi (g)" rows="2"></textarea></label><label class="mp-field"><span>Fibre (g)</span><textarea data-mp-field="Fibre (g)" rows="2"></textarea></label><label class="mp-field"><span>Sale (g)</span><textarea data-mp-field="Sale (g)" rows="2"></textarea></label><label class="mp-field"><span>Calcio (mg)</span><textarea data-mp-field="Calcio (mg)" rows="2"></textarea></label><label class="mp-field"><span>Acqua bevuta (L)</span><textarea data-mp-field="Acqua bevuta (L)" rows="2"></textarea></label><label class="mp-field"><span>Costo giornaliero (€)</span><textarea data-mp-field="Costo giornaliero (€)" rows="2"></textarea></label><label class="mp-field"><span>Dati mancanti</span><textarea data-mp-field="Dati mancanti" rows="2"></textarea></label><label class="mp-field"><span>Tollerabilità</span><textarea data-mp-field="Tollerabilità" rows="2"></textarea></label><label class="mp-field"><span>Priorità</span><textarea data-mp-field="Priorità" rows="2"></textarea></label><label class="mp-field"><span>Questioni cliniche da chiarire</span><textarea data-mp-field="Questioni cliniche da chiarire" rows="2"></textarea></label><label class="mp-field"><span>Eventuale modifica</span><textarea data-mp-field="Eventuale modifica" rows="2"></textarea></label><label class="mp-field"><span>Data di revisione</span><textarea data-mp-field="Data di revisione" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><button data-mp4-clear="" type="button">Azzera campi</button><span class="mp-status" role="status"></span></div><p class="mp-note">Campi temporanei: nessun salvataggio automatico o sincronizzazione. Copiare solo in un archivio privato.</p></div><h4 class="mp-section">8. Risultati da conservare</h4>
+<p>Registro delle abitudini, calcoli con fonti, sintesi delle conoscenze, alternative e costi, schema alimentare, quesiti da chiarire e risultati delle modifiche. Conservare referti, sintomi e dati corporei in un archivio privato, non nel codice pubblico di My Day. Non duplicare il registro dell'allenamento o delle finanze.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Apporti stimati e completezza dei dati</td>
+<td>Conoscenza della situazione</td>
+</tr>
+<tr>
+<td>Peso medio, se utile e tollerato</td>
+<td>Tendenza energetica, non misura diretta della massa muscolare</td>
+</tr>
+<tr>
+<td>Prestazioni con i pesi</td>
+<td>Riscontro funzionale</td>
+</tr>
+<tr>
+<td>Tollerabilità e varietà</td>
+<td>Sostenibilità alimentare</td>
+</tr>
+<tr>
+<td>Idratazione e rispetto delle indicazioni cliniche</td>
+<td>Prevenzione, non prova di assenza di calcoli</td>
+</tr>
+<tr>
+<td>Costo e praticità</td>
+<td>Sostenibilità economica</td>
+</tr>
+</tbody>
+</table></div>
+<p>Se si misura il peso, usare condizioni simili e confrontare medie settimanali, senza obbligo di pesarsi ogni giorno. Le variazioni brevi possono riflettere liquidi e contenuto intestinale. Non usare il conteggio calorico come giudizio morale. L'assenza di coliche non dimostra che la prevenzione sia ottimale. Non usare sintomi o misurazioni domestiche per diagnosticare carenze o alterazioni renali.</p>
+<h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Porzioni ignote</td>
+<td>Stima dichiarata o rilevazione successiva</td>
+</tr>
+<tr>
+<td>Dati nutrizionali discordanti</td>
+<td>Verificare alimento, marca e stato crudo/cotto</td>
+</tr>
+<tr>
+<td>Obiettivi sportivi in conflitto con salute</td>
+<td>Chiarire i vincoli clinici prima di intervenire</td>
+</tr>
+<tr>
+<td>Alimenti poco tollerati</td>
+<td>Valutare alternative già tollerate, senza esclusioni indiscriminate</td>
+</tr>
+<tr>
+<td>Spesa elevata</td>
+<td>Confrontare costo per porzione e sprechi</td>
+</tr>
+<tr>
+<td>Peso o prestazioni oscillanti</td>
+<td>Confrontare tendenze e condizioni analoghe</td>
+</tr>
+<tr>
+<td>Registrazione onerosa</td>
+<td>Ridurre a giornate rappresentative e dati utili</td>
+</tr>
+<tr>
+<td>Informazioni cliniche mancanti</td>
+<td>Recuperare referti e formulare quesiti al medico</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<p>Dopo le due sessioni conservare lo schema e le questioni aperte. Se viene introdotta una modifica, valutarne tollerabilità e praticità subito e l'andamento energetico e prestazionale dopo circa 2–3 settimane, senza attribuire causalità a un singolo dato. Nel bilancio del 7 gennaio valutare conoscenze acquisite, sostenibilità, necessità di approfondimenti e utilità di ulteriori sessioni. Non creare un nuovo appuntamento ricorrente senza una decisione esplicita. Collegamenti: Allenamento per le prestazioni, Camminata per l'attività motoria, Finanze personali per il budget, Bilancio settimanale per la verifica, Metodi operativi per semplificare il registro. Il protocollo non sostituisce una valutazione clinica o nutrizionale personalizzata.</p>
+</details><details class="mp-protocol" id="mp-protocol-43"><summary>43 · Gestione dell&#x27;attenzione</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Facilitare avvio, mantenimento, ripresa e interruzione dell’attività. Prima azione concreta, blocchi personalizzati, riduzione delle distrazioni e segnalibro operativo. Due settimane di sperimentazione. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>43</td></tr><tr><td>Attività</td><td>Gestione dell&#x27;attenzione</td></tr><tr><td>Categoria</td><td>Salute e benessere</td></tr><tr><td>Tipologia</td><td>Sperimentale</td></tr><tr><td>Durata</td><td>2 sessioni da 30 minuti</td></tr><tr><td>Livello</td><td>Completo</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr><tr><td>Applicazione</td><td>Attività professionali, formative e personali</td></tr></tbody></table></div><h4 class="mp-section">1. Risultato atteso</h4>
 <p>Sviluppare un sistema personale per dirigere, mantenere e recuperare l&#x27;attenzione durante lo svolgimento delle attività.</p>
 <p>Gli obiettivi specifici sono:</p>
 <ul><li>Ridurre la difficoltà di avvio dei compiti.</li><li>Limitare le distrazioni ambientali e digitali.</li><li>Gestire gli impulsi a interrompere l&#x27;attività in corso.</li><li>Recuperare il filo del lavoro dopo un&#x27;interruzione.</li><li>Ridurre il carico sulla memoria di lavoro attraverso supporti esterni.</li><li>Riconoscere le condizioni che favoriscono oppure ostacolano la concentrazione.</li><li>Migliorare la continuità operativa anche nelle attività poco stimolanti.</li></ul>
@@ -4644,7 +5749,1148 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 <p>Attraverso l&#x27;attività Metodi operativi, elaborare le modifiche necessarie.</p>
 <div class="mp-table"><table><thead><tr><th scope="col">Attività</th><th scope="col">Funzione</th></tr></thead><tbody><tr><td>Gestione dell&#x27;attenzione</td><td>Acquisizione delle strategie</td></tr><tr><td>Attività quotidiane</td><td>Sperimentazione concreta</td></tr><tr><td>Bilancio settimanale</td><td>Individuazione delle criticità</td></tr><tr><td>Metodi operativi</td><td>Elaborazione dei miglioramenti</td></tr><tr><td>Protocollo personale</td><td>Consolidamento delle strategie efficaci</td></tr></tbody></table></div>
 <p>Conservare soltanto le strategie che producono un beneficio concreto in termini di continuità, qualità, sostenibilità o autonomia.</p>
-<p>Il protocollo non sostituisce un eventuale trattamento specialistico dell&#x27;ADHD e non prevede interventi farmacologici.</p></details><details class="mp-protocol" id="mp-protocol-47"><summary>47 · Gestione degli imprevisti</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Valutare impatto, risorse e priorità. Mantenere, ridurre, spostare o saltare. Costruire una procedura rapida in una sessione e verificarla negli imprevisti reali. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>47</td></tr><tr><td>Attività</td><td>Gestione degli imprevisti</td></tr><tr><td>Categoria</td><td>Salute e benessere</td></tr><tr><td>Tipologia</td><td>Esecutiva e sperimentale</td></tr><tr><td>Durata</td><td>1 sessione da 30 minuti</td></tr><tr><td>Livello</td><td>Intermedio</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr></tbody></table></div><p>A differenza dei protocolli precedenti, questo prevede cinque sezioni, secondo la struttura concordata per le attività di livello intermedio.</p>
+<p>Il protocollo non sostituisce un eventuale trattamento specialistico dell&#x27;ADHD e non prevede interventi farmacologici.</p></details><details class="mp-protocol" id="mp-protocol-45"><summary>45 · Gestione dello stress</summary><p class="mp-note">Approvato · Versione 1.0, da sperimentare.</p><div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> riconoscere tempestivamente le condizioni di sovraccarico e acquisire strumenti pratici per ridurre la tensione, recuperare lucidità e preservare le energie.</p>
+<p><strong>Metodo:</strong> identificare le fonti di stress, distinguere quelle modificabili da quelle non controllabili, apprendere tecniche di regolazione e sperimentarle nelle situazioni quotidiane.</p>
+<p><strong>Sessioni:</strong> due appuntamenti da 30 minuti.</p>
+<p><strong>Strumenti:</strong> registro essenziale, timer, tecniche di rilassamento, respirazione non forzata e risorse scientifiche gratuite.</p>
+<p><strong>Risultato:</strong> una procedura personale per prevenire e gestire il sovraccarico, utilizzabile anche al di fuori delle sessioni programmate.</p>
+<p><strong>Confini:</strong> la gestione dello stress riguarda il carico psicofisico presente. L'elaborazione dei traumi rimane nell'ambito della psicoterapia.</p>
+<p><strong>Principio fondamentale:</strong> aumentare la capacità di sostenere un carico non significa dover accettare qualsiasi carico. Quando il problema è strutturale, occorre intervenire sulle condizioni che lo producono, non soltanto sulla propria reazione.</p>
+</div><h4 class="mp-section">Protocollo integrale – Versione 1.0</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>45</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Salute e sport</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Sperimentale</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Due sessioni non ricorrenti</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Acquisire la capacità di riconoscere i segnali di sovraccarico prima che compromettano significativamente le prestazioni, la lucidità decisionale e il benessere.</p>
+<p>Sequenza operativa: riconoscimento (accorgersi tempestivamente della tensione); identificazione (comprendere che cosa la sta alimentando); regolazione (ridurre l'attivazione quando necessario); intervento (modificare le condizioni che generano sovraccarico); recupero (ripristinare le risorse psicofisiche).</p>
+<p>L'obiettivo non è raggiungere uno stato di calma permanente, ma disporre di strumenti adeguati alle diverse situazioni.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>My Day prevede numerose attività professionali, formative, organizzative e fisiche. La loro sostenibilità dipende anche dalla capacità di recuperare tra un impegno e l'altro.</p>
+<p>Le principali condizioni da esaminare sono accumulo di impegni e decisioni, pressione economica e professionale, affaticamento cognitivo, insufficienza del riposo, circostanze personali e ambientali difficilmente controllabili, difficoltà nel disimpegnarsi da un'attività.</p>
+<p>Queste sono ipotesi da verificare, non una diagnosi delle cause dello stress individuale.</p>
+<p>Non trasformare la gestione dello stress in un ulteriore obbligo prestazionale.</p>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Registro privato</td>
+<td>Identificazione delle condizioni ricorrenti</td>
+</tr>
+<tr>
+<td>Timer</td>
+<td>Delimitazione delle pause</td>
+</tr>
+<tr>
+<td>Ambiente tranquillo</td>
+<td>Sperimentazione delle tecniche</td>
+</tr>
+<tr>
+<td>My Day</td>
+<td>Distribuzione degli impegni</td>
+</tr>
+<tr>
+<td>Risorse OMS e NHS</td>
+<td>Apprendimento delle strategie</td>
+</tr>
+</tbody>
+</table></div>
+<h5>Risorse gratuite</h5>
+<ul>
+<li>OMS, <a href="https://www.who.int/publications/i/item/9789240003927/" rel="noopener noreferrer" target="_blank">Doing What Matters in Times of Stress</a>, 2020. Guida illustrata per affrontare le situazioni di stress, disponibile anche in italiano e accompagnata da esercizi audio. <a href="https://who.canto.global/b/JCOO2" rel="noopener noreferrer" target="_blank">Esercizi audio in italiano</a>, collegamento indicato dall'OMS.</li>
+<li>NHS, <a href="https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/" rel="noopener noreferrer" target="_blank">Breathing exercises for stress</a>. Tecnica di respirazione dolce e regolare.</li>
+<li>NHS Inform, <a href="https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/progressive-muscle-relaxation" rel="noopener noreferrer" target="_blank">Progressive muscle relaxation</a>. Introduzione al rilassamento muscolare progressivo.</li>
+<li>NHS Inform, <a href="https://www.nhsinform.scot/healthy-living/mental-wellbeing/breathing-and-relaxation-exercises/" rel="noopener noreferrer" target="_blank">Breathing and relaxation exercises</a>. Raccolta di tecniche alternative di regolazione e rilassamento.</li>
+<li>OMS, <a href="https://www.who.int/news-room/questions-and-answers/item/stress" rel="noopener noreferrer" target="_blank">Stress</a>. Indicazioni generali per la gestione dello stress.</li>
+</ul>
+<p>Non è necessario apprendere tutte le tecniche. Selezionare quelle concretamente utili e tollerate.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre un unico archivio privato:</p>
+<ul>
+<li>01 – Mappa del sovraccarico: fonti, segnali precoci e condizioni ricorrenti.</li>
+<li>02 – Tecniche di regolazione: procedure apprese, finalità e precauzioni.</li>
+<li>03 – Strategie personali: interventi sperimentati e risultati.</li>
+</ul>
+<p>Registrare soltanto le informazioni necessarie per riconoscere una situazione e scegliere un intervento. Non ricostruire sistematicamente gli episodi dolorosi del passato.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>5.1 – Comprendere le diverse forme di stress</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Condizione</th>
+<th scope="col">Caratteristiche</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attivazione funzionale</td>
+<td>Aumento temporaneo delle risorse in risposta a un compito</td>
+</tr>
+<tr>
+<td>Stress occasionale</td>
+<td>Tensione legata a una circostanza delimitata</td>
+</tr>
+<tr>
+<td>Stress cumulativo</td>
+<td>Accumulo di richieste e recupero insufficiente</td>
+</tr>
+<tr>
+<td>Stress prolungato</td>
+<td>Persistenza della tensione o delle condizioni che la producono</td>
+</tr>
+</tbody>
+</table></div>
+<p>Schema concettuale: un'attivazione seguita da recupero è diversa da un sovraccarico progressivo, nel quale le richieste si accumulano senza recupero sufficiente. Non si tratta di dati fisiologici misurati.</p>
+<p>La presenza di stress non implica automaticamente un problema. Diventa importante intervenire quando la tensione è sproporzionata, persistente o interferisce con il funzionamento quotidiano.</p>
+<h5>5.2 – Riconoscere i segnali precoci</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Segnali</th>
+<th scope="col">Esempi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fisici</td>
+<td>Tensione muscolare, affaticamento, irrequietezza</td>
+</tr>
+<tr>
+<td>Cognitivi</td>
+<td>Confusione, indecisione, pensieri ripetitivi</td>
+</tr>
+<tr>
+<td>Emotivi</td>
+<td>Irritabilità, insofferenza, sensazione di sopraffazione</td>
+</tr>
+<tr>
+<td>Comportamentali</td>
+<td>Procrastinazione, fretta, difficoltà a interrompersi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Individuare due o tre segnali personali che tendono a comparire prima del sovraccarico significativo.</p>
+<p>Non attribuire automaticamente allo stress qualsiasi sintomo fisico o difficoltà cognitiva.</p>
+<h5>5.3 – Distinguere le fonti di stress</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Fonte</th>
+<th scope="col">Possibile intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Eccesso di attività</td>
+<td>Ridistribuzione o riduzione del carico</td>
+</tr>
+<tr>
+<td>Incertezza</td>
+<td>Ricerca delle informazioni necessarie</td>
+</tr>
+<tr>
+<td>Problema economico</td>
+<td>Azioni professionali e finanziarie concrete</td>
+</tr>
+<tr>
+<td>Ambiente disturbante</td>
+<td>Modifica delle condizioni di lavoro</td>
+</tr>
+<tr>
+<td>Mancanza di recupero</td>
+<td>Riposo e pause effettive</td>
+</tr>
+<tr>
+<td>Circostanza non controllabile</td>
+<td>Regolazione della risposta e adattamento</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mappa del controllo: agire direttamente dove possibile, influenzare ciò che è modificabile solo in parte e limitare il dispendio di energie sulle condizioni che non dipendono da noi.</p>
+<p>Una tecnica di respirazione può ridurre la tensione provocata da un problema economico. Non può risolvere il problema economico. Le due forme di intervento sono complementari, non intercambiabili.</p>
+<h5>5.4 – Tecniche di regolazione</h5>
+<p><strong>A. Respirazione regolare (circa 5 minuti).</strong> Sistemarsi comodamente e respirare con dolcezza, senza aumentare artificialmente la profondità del respiro. Un conteggio regolare può aiutare, purché risulti confortevole. Non imporre apnee, ritmi rigidi o inspirazioni profonde. Interrompere se compaiono vertigini, agitazione o disagio. Fonte: NHS, Breathing exercises for stress.</p>
+<p><strong>B. Rilassamento muscolare (5–10 minuti).</strong> Individuare i muscoli contratti e lasciar diminuire gradualmente la tensione. La tecnica progressiva prevede una breve contrazione seguita dal rilascio. Escludere le aree dolorose. È possibile limitarsi al rilascio, senza contrazione volontaria, se questa risulta poco tollerabile. Fonte: NHS Inform, Progressive muscle relaxation.</p>
+<p><strong>C. Orientamento al presente (1–3 minuti).</strong> Mantenere gli occhi aperti, osservare l'ambiente, riconoscere gli oggetti presenti e riportare l'attenzione a un'attività concreta. Privilegiare riferimenti esterni se concentrarsi sulle sensazioni corporee aumenta il disagio. Fonti: OMS, Doing What Matters in Times of Stress; NHS Inform, Breathing and relaxation exercises.</p>
+<p><strong>D. Decompressione attraverso il movimento (5–15 minuti).</strong> Cambiare ambiente, camminare tranquillamente o interrompere la posizione mantenuta a lungo. Non trasformare la pausa in un'altra prestazione fisica da misurare.</p>
+<p><strong>E. Scarico cognitivo (2–5 minuti).</strong> Trasferire su un supporto esterno gli impegni, le decisioni e le questioni che occupano contemporaneamente l'attenzione. Individuare una sola azione successiva. Rimandare le altre senza continuare a riesaminarle.</p>
+<p>Sperimentare inizialmente le tecniche in condizioni di relativa tranquillità. Non insistere con esercizi che aumentano l'angoscia, il senso di distacco o la disconnessione dall'ambiente. Non utilizzare le sessioni per evocare ricordi traumatici.</p>
+<h5>5.5 – Gestione delle pause e del recupero</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Tipo</th>
+<th scope="col" style="text-align:right">Durata indicativa</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Micropausa</td>
+<td style="text-align:right">1–3 min</td>
+<td>Interrompere l'accumulo di tensione</td>
+</tr>
+<tr>
+<td>Pausa di recupero</td>
+<td style="text-align:right">5–15 min</td>
+<td>Disimpegnarsi temporaneamente dal compito</td>
+</tr>
+<tr>
+<td>Riposo effettivo</td>
+<td style="text-align:right">Secondo necessità</td>
+<td>Recuperare dopo un carico significativo</td>
+</tr>
+</tbody>
+</table></div>
+<p>Una pausa può consistere anche nell'ascoltare musica, stare all'aperto o non fare nulla. Non deve necessariamente produrre conoscenze, risultati o benefici misurabili. Il riposo non deve essere subordinato al completamento di tutte le attività programmate.</p>
+<h5>5.6 – Riconoscere le risposte automatiche</h5>
+<p>Sequenza: condizione stressante (evento, richiesta o accumulo di impegni); segnale di sovraccarico (tensione, stanchezza, confusione); risposta automatica (comportamento adottato senza una scelta deliberata); funzione della risposta (sollievo, distrazione, recupero o evitamento); valutazione (il comportamento aiuta? Produce conseguenze indesiderate?).</p>
+<p>Non considerare automaticamente disfunzionale un comportamento che offre sollievo o piacere. Intervenire quando la risposta comporta conseguenze indesiderate, interferisce con esigenze importanti o riduce significativamente la libertà di scelta. Valutare eventuali alternative sulla base della funzione svolta, non di un giudizio morale.</p>
+<h5>5.7 – Procedura di intervento immediato</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Condizione</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tensione contenuta, funzionamento conservato</td>
+<td>Intervento leggero: completare il passaggio in corso, fare una breve pausa e verificare se sia opportuno continuare.</td>
+</tr>
+<tr>
+<td>Sovraccarico che interferisce con il compito</td>
+<td>Interruzione temporanea: sospendere il compito, ridurre gli stimoli, scegliere una tecnica tollerata e rivalutare il carico dopo una pausa.</td>
+</tr>
+<tr>
+<td>Sovraccarico intenso, difficoltà a proseguire</td>
+<td>Sospensione del carico: interrompere le richieste non indispensabili. Privilegiare riposo, orientamento al presente e sicurezza. Se la difficoltà è intensa o persistente, ricorrere a un supporto appropriato.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Schema operativo orientativo, non strumento di valutazione clinica. Non prendere decisioni importanti e non urgenti soltanto per ottenere un sollievo immediato.</p>
+<p>In caso di sintomi fisici nuovi o gravi, non presumere che si tratti di stress. Se emergono difficoltà persistenti nel funzionamento quotidiano, confrontarsi con un professionista sanitario.</p>
+<h5>5.8 – Prevenzione del sovraccarico</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Condizione ricorrente</th>
+<th scope="col">Strategia preventiva</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Troppe decisioni</td>
+<td>Procedure standard e priorità definite</td>
+</tr>
+<tr>
+<td>Passaggi frequenti tra attività</td>
+<td>Raggruppamento dei compiti omogenei</td>
+</tr>
+<tr>
+<td>Interruzioni ambientali</td>
+<td>Riduzione degli stimoli evitabili</td>
+</tr>
+<tr>
+<td>Sessioni troppo impegnative</td>
+<td>Ridimensionamento del carico</td>
+</tr>
+<tr>
+<td>Riposo insufficiente</td>
+<td>Protezione dei tempi di recupero</td>
+</tr>
+<tr>
+<td>Pressione da calendario</td>
+<td>Revisione della programmazione</td>
+</tr>
+</tbody>
+</table></div>
+<p>La prevenzione deve coinvolgere anche l'organizzazione della giornata. L'OMS include regolarità delle abitudini, riposo e attività fisica tra le strategie generali di gestione dello stress (OMS, Stress).</p>
+<p>Non compensare sistematicamente una giornata difficile comprimendo il riposo o eliminando le attività piacevoli.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Sessione 1 – Riconoscimento</th>
+<th scope="col" style="text-align:right">Sessione 2 – Applicazione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ricostruzione delle condizioni / ripresa del lavoro precedente</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Mappa delle fonti e dei segnali / verifica delle prove</td>
+<td style="text-align:right">8 min</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Studio e prova di una tecnica / prova di una seconda tecnica</td>
+<td style="text-align:right">10 min</td>
+<td style="text-align:right">8 min</td>
+</tr>
+<tr>
+<td>Scelta delle condizioni di utilizzo / costruzione della procedura personale</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">9 min</td>
+</tr>
+<tr>
+<td>Registrazione e prossima azione</td>
+<td style="text-align:right">2 min</td>
+<td style="text-align:right">3 min</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">30 min</td>
+<td style="text-align:right">30 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Modalità ridotta: 2 minuti per individuare una condizione concreta, 6 minuti per studiare o sperimentare una tecnica tollerata, 2 minuti per salvare il risultato. Totale 10 minuti. Non imporre una prova quando riposare è più appropriato. Completare i passaggi essenziali prima di proseguire.</p>
+<h5>Programmazione effettiva</h5>
+<p>Backup 51 di My Day: due sessioni non ricorrenti, 60 minuti complessivi.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Data</th>
+<th scope="col">Orario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3 dicembre 2026</td>
+<td>12:15–12:45</td>
+</tr>
+<tr>
+<td>11 dicembre 2026</td>
+<td>12:35–13:05</td>
+</tr>
+</tbody>
+</table></div>
+<p>La prima fascia è trascorsa. Se la sessione non è stata svolta, recuperarla prima della seconda in uno spazio sostenibile. Nessuna nuova ricorrenza obbligatoria.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<h5>Prima sessione utile</h5>
+<p>Individuare una situazione recente di sovraccarico, senza ripercorrere episodi traumatici. Identificare due segnali precoci e una fonte modificabile. Scegliere una tecnica semplice e tollerata. Definire una circostanza concreta in cui utilizzarla. Registrare la prossima azione.</p>
+<div class="mp-tool" data-mp-checklist="" id="mp-check45"><h5>Avvio del protocollo</h5><p aria-live="polite" class="mp-count">0/6</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Individuare una situazione recente di sovraccarico non traumatica</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Identificare due segnali precoci</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Individuare una fonte modificabile</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Scegliere una tecnica tollerata</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Definire una circostanza concreta di utilizzo</span></label><label class="mp-check"><input data-mp-field="5" type="checkbox"/><span>Registrare la prossima azione</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div><h5>Scheda di intervento</h5>
+<ul>
+<li>Situazione e carico presente:</li>
+<li>Segnale precoce:</li>
+<li>Fonte ipotizzata:</li>
+<li>Controllabilità (diretta / parziale / assente / incerta):</li>
+<li>Tecnica o intervento ambientale scelto:</li>
+<li>Risultato osservato:</li>
+<li>Prossima azione:</li>
+</ul>
+<p>Esempio professionale: durante un turno di scrittura si accumulano schede aperte e decisioni editoriali; aumenta la confusione. Salvare il punto di lavoro, esternalizzare le questioni aperte, fare una pausa e riprendere da un solo articolo. Se il problema si ripete, intervenire sul flusso di lavoro nel protocollo 51.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form45"><h5>Scheda di intervento</h5><label class="mp-field"><span>Situazione e carico presente</span><textarea data-mp-field="Situazione e carico presente" rows="2"></textarea></label><label class="mp-field"><span>Segnale precoce</span><textarea data-mp-field="Segnale precoce" rows="2"></textarea></label><label class="mp-field"><span>Fonte ipotizzata</span><textarea data-mp-field="Fonte ipotizzata" rows="2"></textarea></label><label class="mp-field"><span>Controllabilità: diretta / parziale / assente / incerta</span><textarea data-mp-field="Controllabilità: diretta / parziale / assente / incerta" rows="2"></textarea></label><label class="mp-field"><span>Tecnica o intervento ambientale</span><textarea data-mp-field="Tecnica o intervento ambientale" rows="2"></textarea></label><label class="mp-field"><span>Risultato osservato</span><textarea data-mp-field="Risultato osservato" rows="2"></textarea></label><label class="mp-field"><span>Prossima azione</span><textarea data-mp-field="Prossima azione" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><button data-mp4-clear="" type="button">Azzera campi</button><span class="mp-status" role="status"></span></div><p class="mp-note">Campi temporanei: nessun salvataggio automatico o sincronizzazione. Copiare solo in un archivio privato.</p></div><h5>Procedura personale rapida</h5>
+<ol>
+<li>Riconoscere il segnale.</li>
+<li>Sospendere o ridurre la richiesta, se necessario.</li>
+<li>Scegliere una tecnica tollerata o una pausa.</li>
+<li>Decidere se riprendere, ridurre, rinviare o interrompere il compito.</li>
+<li>Se la causa è modificabile, definire un intervento concreto.</li>
+</ol>
+<p>La procedura è disponibile al bisogno, non costituisce un nuovo appuntamento.</p>
+<h4 class="mp-section">8. Risultati da conservare</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Materiale</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mappa delle fonti e dei segnali</td>
+<td>Riconoscimento precoce</td>
+</tr>
+<tr>
+<td>Schede delle tecniche</td>
+<td>Procedure riutilizzabili</td>
+</tr>
+<tr>
+<td>Osservazioni selezionate</td>
+<td>Valutazione della tollerabilità</td>
+</tr>
+<tr>
+<td>Procedura rapida</td>
+<td>Intervento nelle situazioni quotidiane</td>
+</tr>
+<tr>
+<td>Modifiche organizzative</td>
+<td>Prevenzione del sovraccarico</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non creare un diario obbligatorio. Conservare eventuali informazioni sanitarie e personali in un archivio privato, non nel codice pubblico di My Day.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Verifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riconoscimento precoce</td>
+<td>Segnali identificati prima della perdita di funzionalità</td>
+</tr>
+<tr>
+<td>Tensione percepita</td>
+<td>Confronto facoltativo prima e dopo</td>
+</tr>
+<tr>
+<td>Tollerabilità</td>
+<td>Assenza di peggioramento durante la tecnica</td>
+</tr>
+<tr>
+<td>Capacità decisionale</td>
+<td>Possibilità di scegliere l'azione successiva</td>
+</tr>
+<tr>
+<td>Recupero</td>
+<td>Ripresa sostenibile o decisione appropriata di riposare</td>
+</tr>
+<tr>
+<td>Prevenzione</td>
+<td>Riduzione delle condizioni ricorrenti di sovraccarico</td>
+</tr>
+</tbody>
+</table></div>
+<p>Scala soggettiva facoltativa 0–4: 0 assente; 1 lieve; 2 moderata; 3 marcata; 4 fortemente interferente. Non è una scala clinicamente validata. Registrare prima e dopo soltanto in occasioni selezionate, insieme al contesto e all'intervento. Non interpretare la differenza come prova causale o punteggio di salute. Anche decidere di interrompere un compito può essere un esito utile. Non ricercare obbligatoriamente il valore zero.</p>
+<div class="mp-tool" data-mp4-calc="" id="mp-tension45"><h5>Verifica facoltativa della tensione</h5><div class="mp-fields2"><label class="mp-field"><span>Prima</span><select data-mp4-in="before"><option value="">Non rilevato</option><option value="0">0 – Assente</option><option value="1">1 – Lieve</option><option value="2">2 – Moderata</option><option value="3">3 – Marcata</option><option value="4">4 – Fortemente interferente</option></select></label><label class="mp-field"><span>Dopo</span><select data-mp4-in="after"><option value="">Non rilevato</option><option value="0">0 – Assente</option><option value="1">1 – Lieve</option><option value="2">2 – Moderata</option><option value="3">3 – Marcata</option><option value="4">4 – Fortemente interferente</option></select></label></div><div class="mp-metric"><strong data-mp4-out="result">—</strong></div><p class="mp-note">Scala soggettiva non clinicamente validata. Il confronto non dimostra causalità.</p></div><h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Segnali riconosciuti troppo tardi</td>
+<td>Individuare un indicatore precoce più concreto</td>
+</tr>
+<tr>
+<td>Respirazione o rilassamento poco tollerati</td>
+<td>Interrompere e scegliere una strategia esterna</td>
+</tr>
+<tr>
+<td>Pausa che non offre recupero</td>
+<td>Cambiare ambiente o ridurre le richieste</td>
+</tr>
+<tr>
+<td>Sovraccarico ricorrente</td>
+<td>Modificare le condizioni di lavoro o la programmazione</td>
+</tr>
+<tr>
+<td>Impossibilità di concentrarsi</td>
+<td>Sospendere il compito e valutare il recupero</td>
+</tr>
+<tr>
+<td>Registrazione laboriosa</td>
+<td>Conservare solo segnale, intervento e risultato</td>
+</tr>
+<tr>
+<td>Difficoltà intense o persistenti</td>
+<td>Richiedere supporto sanitario appropriato</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non insistere per ottenere un effetto immediato. Una tecnica non adatta può essere abbandonata.</p>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<ul>
+<li>Prima sessione: identificare le fonti, i segnali e una prima strategia.</li>
+<li>Tra le sessioni: sperimentare al bisogno, senza introdurre nuovi obblighi.</li>
+<li>Seconda sessione: confrontare le esperienze e predisporre la procedura personale.</li>
+<li>Fino al 7 gennaio: verificare utilità, tollerabilità e sostenibilità; mantenere, modificare o eliminare le strategie.</li>
+</ul>
+<p>Collegamenti: 43 Gestione dell'attenzione (risorse attentive); 47 Gestione degli imprevisti (riorganizzazione del calendario); 46 Qualità del sonno (riposo notturno); 48 Gestione delle emozioni (reazioni emotive e conseguenze); 40 EMDR (elaborazione terapeutica delle esperienze traumatiche); 10 Bilancio settimanale (sostenibilità); 51 Metodi operativi (modifica delle condizioni organizzative).</p>
+<p>Non introdurre automaticamente altre sessioni. L'obiettivo è rendere disponibili strumenti utilizzabili quando servono, non occupare permanentemente il calendario con attività di regolazione.</p>
+<h5>Note di elaborazione</h5>
+<p>Consultata la voce 45 della legenda integrata in myday-protocolli-blocco-3.html e verificati i due appuntamenti nel backup 51. Fonti OMS e NHS consultate il 3 dicembre 2026; il collegamento agli audio italiani è riportato dalla pagina OMS, non testato separatamente. Durate, classificazione operativa, schede e scala soggettiva sono proposte da sperimentare, non strumenti clinici. Il Markdown conserva testo, tabelle e procedure, non i widget. HTML e calendario invariati.</p>
+</details><details class="mp-protocol" id="mp-protocol-46"><summary>46 · Qualità del sonno</summary><p class="mp-note">Approvato · Versione 1.0, da sperimentare.</p><div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> migliorare la qualità e la regolarità del riposo notturno, tutelando le risorse cognitive, fisiche ed emotive necessarie durante la giornata.</p>
+<p><strong>Metodo:</strong> analizzare le abitudini attuali, individuare i fattori che ostacolano il sonno, studiare le strategie disponibili e sperimentare modifiche mirate.</p>
+<p><strong>Sessioni:</strong> due appuntamenti da 30 minuti.</p>
+<p><strong>Strumenti:</strong> registro essenziale del sonno, risorse scientifiche gratuite, organizzazione dell'ambiente e delle abitudini serali.</p>
+<p><strong>Risultato:</strong> una procedura personale per favorire l'addormentamento, proteggere il riposo e gestire le giornate successive a una notte difficile.</p>
+<p><strong>Principio fondamentale:</strong> il sonno non rappresenta una riserva di tempo da utilizzare quando il calendario è troppo pieno. È una delle condizioni che rendono possibile il funzionamento dell'intero sistema.</p>
+</div><h4 class="mp-section">Protocollo integrale – Versione 1.0</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>46</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Salute e sport</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Sperimentale</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Due sessioni non ricorrenti</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Comprendere i principali meccanismi del sonno e individuare le condizioni che consentono di ottenere un riposo adeguato.</p>
+<p>Il riposo notturno sostiene la funzionalità cognitiva (attenzione, memoria e apprendimento), il recupero fisico (allenamento e disponibilità energetica), la regolazione emotiva (gestione delle reazioni e della tensione) e la funzionalità professionale (lucidità e qualità del lavoro).</p>
+<p>Il risultato non deve essere valutato esclusivamente attraverso il numero di ore dormite, ma anche considerando la continuità del sonno, la sensazione di recupero e il funzionamento diurno.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>My Day comprende attività professionali, formative, fisiche e ricreative distribuite lungo l'intera giornata.</p>
+<p>La programmazione serale attuale include la visione di film e serie, eventuali attività personali e la lettura dalle 23:30 alle 23:59.</p>
+<p>Occorre verificare la compatibilità di questa struttura con il riposo effettivo, senza presumere che le attività serali siano necessariamente problematiche.</p>
+<p>Non disponiamo ancora di rilevazioni sistematiche relative agli orari di addormentamento, ai risvegli e alla durata del sonno.</p>
+<p>Distinguere due situazioni:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Situazione</th>
+<th scope="col">Intervento principale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tempo insufficiente destinato al sonno</td>
+<td>Riorganizzazione degli orari</td>
+</tr>
+<tr>
+<td>Difficoltà a dormire nonostante il tempo disponibile</td>
+<td>Analisi delle condizioni e, se necessario, valutazione clinica</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Registro essenziale</td>
+<td>Osservazione delle abitudini</td>
+</tr>
+<tr>
+<td>My Day</td>
+<td>Analisi della distribuzione degli impegni</td>
+</tr>
+<tr>
+<td>Sveglia</td>
+<td>Riferimento temporale</td>
+</tr>
+<tr>
+<td>Ambiente domestico</td>
+<td>Sperimentazione delle condizioni</td>
+</tr>
+<tr>
+<td>Risorse scientifiche</td>
+<td>Apprendimento dei meccanismi del sonno</td>
+</tr>
+</tbody>
+</table></div>
+<h5>Risorse gratuite</h5>
+<ul>
+<li><a href="https://www.cdc.gov/sleep/about/" rel="noopener noreferrer" target="_blank">CDC – About Sleep</a>: durata raccomandata, qualità del riposo e abitudini quotidiane.</li>
+<li><a href="https://health.nih.gov/health-topics-a-z/healthy-sleep" rel="noopener noreferrer" target="_blank">NIH – Healthy Sleep</a>: fabbisogno individuale e ritmo circadiano.</li>
+<li><a href="https://www.nhs.uk/conditions/insomnia/" rel="noopener noreferrer" target="_blank">NHS – Insomnia</a>: difficoltà di addormentamento, strategie generali e indicazioni per rivolgersi al medico.</li>
+<li><a href="https://www.nhlbi.nih.gov/health/insomnia/treatment" rel="noopener noreferrer" target="_blank">NHLBI – Insomnia Treatment</a>: trattamenti dell'insonnia e introduzione alla terapia cognitivo-comportamentale specifica (CBT-I).</li>
+<li><a href="https://health.nih.gov/health-topics-a-z/insomnia" rel="noopener noreferrer" target="_blank">NIH – Insomnia</a>: approfondimento sulla CBT-I.</li>
+</ul>
+<p>Non è necessario acquistare dispositivi, integratori, applicazioni o abbonamenti per iniziare.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre un unico archivio privato.</p>
+<ul>
+<li>01 – Conoscenze: meccanismi del sonno e sintesi delle fonti.</li>
+<li>02 – Osservazioni: orari, qualità percepita e fattori interferenti.</li>
+<li>03 – Routine serale: abitudini sperimentate e procedura personale.</li>
+</ul>
+<p>Utilizzare stime ragionevoli. Non controllare continuamente l'orologio durante la notte per ottenere rilevazioni più precise.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>5.1 – Comprendere i meccanismi del sonno</h5>
+<p>Il sonno è regolato principalmente dall'interazione tra due processi: la pressione omeostatica, che aumenta durante la veglia e diminuisce dormendo, e il segnale circadiano di vigilanza, che modula la propensione alla veglia secondo il ritmo biologico. Lo schema grafico mostrato in chat è concettuale e non rappresenta misurazioni individuali.</p>
+<p>Durante la notte si alternano inoltre fasi NREM e REM, con caratteristiche e funzioni differenti. Non è necessario programmare il risveglio sulla base di presunti cicli esatti di 90 minuti: la loro durata varia.</p>
+<h5>5.2 – Comprendere il fabbisogno</h5>
+<p>Riferimenti generali: CDC, almeno 7 ore per gli adulti di 18–60 anni; NHS, 7–9 ore in media per gli adulti. Il fabbisogno effettivo varia individualmente. Dormire sette ore non garantisce necessariamente un recupero sufficiente.</p>
+<p>Distinguere il tempo disponibile per dormire dal tempo effettivamente trascorso dormendo.</p>
+<p><strong>Calcolatore della durata del sonno:</strong> finestra disponibile = intervallo tra inizio del tentativo di dormire e risveglio definitivo (tenendo conto del passaggio della mezzanotte). Sonno effettivo stimato = finestra disponibile − latenza di addormentamento − minuti di veglia durante la notte. Percentuale della finestra trascorsa dormendo = sonno stimato / finestra × 100, se la finestra è positiva.</p>
+<p>Esempio ipotetico: inizio 00:00, risveglio 08:00, latenza 20 minuti, veglia notturna 15 minuti. Finestra 8 ore; sonno stimato 7 ore e 25 minuti, circa 93% della finestra.</p>
+<p>Stima domestica, non misurazione clinica. Non utilizzare il risultato per restringere autonomamente il tempo destinato al sonno.</p>
+<div class="mp-tool" data-mp4-calc="" id="mp-sleep46"><h5>Calcolatore della durata del sonno</h5><p class="mp-note">Valori iniziali ipotetici. Non misurare la veglia con il cronometro.</p><div class="mp-fields2"><label class="mp-field"><span>Inizio tentativo di dormire</span><input data-mp4-in="bed" type="time" value="00:00"/></label><label class="mp-field"><span>Risveglio definitivo</span><input data-mp4-in="wake" type="time" value="08:00"/></label><label class="mp-field"><span>Latenza (min)</span><input data-mp4-in="latency" min="0" step="1" type="number" value="20"/></label><label class="mp-field"><span>Veglia notturna (min)</span><input data-mp4-in="awake" min="0" step="1" type="number" value="15"/></label></div><div class="mp-fields2"><div class="mp-metric">Finestra disponibile<strong data-mp4-out="window">—</strong></div><div class="mp-metric">Sonno stimato<strong data-mp4-out="sleep">—</strong></div><div class="mp-metric">Percentuale della finestra<strong data-mp4-out="rate">—</strong></div></div><p class="mp-note">Stima non clinica. Dati mancanti o incoerenti non producono una stima. Non usare per restringere il tempo di riposo.</p></div><h5>5.3 – Individuare i fattori interferenti</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Fattore</th>
+<th scope="col">Elementi da osservare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Orari</td>
+<td>Regolarità del risveglio e tempo disponibile</td>
+</tr>
+<tr>
+<td>Luce</td>
+<td>Esposizione naturale diurna e illuminazione serale</td>
+</tr>
+<tr>
+<td>Stimoli</td>
+<td>Attività coinvolgenti o difficili da interrompere</td>
+</tr>
+<tr>
+<td>Caffeina</td>
+<td>Quantità e orario dell'ultima assunzione</td>
+</tr>
+<tr>
+<td>Alimentazione</td>
+<td>Orario, quantità e tollerabilità della cena</td>
+</tr>
+<tr>
+<td>Attività fisica</td>
+<td>Intensità, orario e risposta individuale</td>
+</tr>
+<tr>
+<td>Ambiente</td>
+<td>Rumori, temperatura e luminosità</td>
+</tr>
+<tr>
+<td>Condizioni personali</td>
+<td>Dolore, tensione, farmaci e altri sintomi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non attribuire automaticamente una notte difficile all'ultima attività svolta prima di coricarsi. Un'associazione occasionale non dimostra un rapporto causale.</p>
+<h5>5.4 – Regolare le abitudini quotidiane</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Momento</th>
+<th scope="col">Indicazione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mattina</td>
+<td>Mantenere un orario di risveglio relativamente stabile e favorire l'esposizione alla luce naturale.</td>
+</tr>
+<tr>
+<td>Giornata</td>
+<td>Svolgere le normali attività, camminare e allenarsi secondo le proprie condizioni.</td>
+</tr>
+<tr>
+<td>Sera</td>
+<td>Ridurre gradualmente gli stimoli che interferiscono con l'addormentamento.</td>
+</tr>
+<tr>
+<td>Notte</td>
+<td>Proteggere il tempo destinato al riposo.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Come riferimento iniziale, se si assume caffeina, sperimentare un intervallo di almeno sei ore tra l'ultima assunzione e il sonno. Valutare anche gli effetti dell'allenamento serale, dei pasti abbondanti e dell'illuminazione intensa (NHS e CDC).</p>
+<p>Non introdurre divieti generalizzati prima di aver identificato un problema concreto.</p>
+<h5>5.5 – Costruire la routine serale</h5>
+<p>La routine deve essere una transizione verso il riposo, non un'ulteriore sequenza di obblighi.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Tempo precedente al momento in cui si intende dormire</th>
+<th scope="col">Struttura indicativa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60 minuti prima</td>
+<td>Concludere le attività impegnative e lasciare spazio allo svago.</td>
+</tr>
+<tr>
+<td>30 minuti prima</td>
+<td>Ridurre l'illuminazione e gli stimoli, se interferiscono con il sonno.</td>
+</tr>
+<tr>
+<td>Ultimi minuti</td>
+<td>Igiene personale, lettura o altra attività tranquilla.</td>
+</tr>
+<tr>
+<td>Quando compare sonnolenza</td>
+<td>Coricarsi.</td>
+</tr>
+</tbody>
+</table></div>
+<p>La lettura già programmata può costituire una parte della transizione serale.</p>
+<p>Film, serie, musica e intimità personale non devono essere eliminati automaticamente. Valutare la loro influenza effettiva sul riposo, distinguendo il piacere dell'attività dalla difficoltà di interromperla.</p>
+<p>Se la lettura termina a mezzanotte e l'orario di risveglio non lascia una finestra adeguata per dormire, il problema va affrontato anticipando o adattando la programmazione.</p>
+<h5>5.6 – Ottimizzare l'ambiente</h5>
+<p>Checklist della camera da letto:</p>
+<ul>
+<li>Luminosità compatibile con il riposo.</li>
+<li>Temperatura confortevole.</li>
+<li>Rumori contenuti per quanto possibile.</li>
+<li>Materasso e cuscino confortevoli.</li>
+<li>Notifiche non necessarie disattivate.</li>
+<li>Orologio non continuamente visibile.</li>
+</ul>
+<p>Individuare eventuali interventi utili, privilegiando quelli gratuiti.</p>
+<p>Non cercare condizioni ambientali perfette. Modificare ciò che interferisce concretamente con il riposo.</p>
+<div class="mp-tool" data-mp-checklist="" id="mp-check46"><h5>Verifica della camera da letto</h5><p aria-live="polite" class="mp-count">0/6</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Luminosità compatibile con il riposo</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Temperatura confortevole</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Rumori contenuti per quanto possibile</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Materasso e cuscino confortevoli</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Notifiche non necessarie disattivate</span></label><label class="mp-check"><input data-mp-field="5" type="checkbox"/><span>Orologio non continuamente visibile</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div><h5>5.7 – Gestire le difficoltà di addormentamento</h5>
+<ol>
+<li>Difficoltà ad addormentarsi: evitare di controllare ripetutamente l'ora.</li>
+<li>Aumento della tensione: non sforzarsi di ottenere il sonno.</li>
+<li>Veglia prolungata: se possibile, alzarsi e dedicarsi a un'attività tranquilla con luce attenuata.</li>
+<li>Ritorno della sonnolenza: tornare a letto.</li>
+</ol>
+<p>Non utilizzare un cronometro per decidere quando alzarsi.</p>
+<p>Se la tensione impedisce il riposo, utilizzare eventualmente una tecnica tollerata del protocollo 45, senza insistere quando risulta controproducente.</p>
+<p>Per l'insonnia persistente, la CBT-I costituisce un trattamento di prima scelta. Le sole abitudini favorevoli al sonno possono non essere sufficienti. Non applicare autonomamente tecniche cliniche di restrizione del sonno (NHLBI e NIH).</p>
+<p>Non modificare farmaci o assumere prodotti per dormire senza averne verificato l'appropriatezza con un professionista sanitario.</p>
+<h5>5.8 – Gestire una notte difficile</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Condizione al risveglio</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stanchezza lieve</td>
+<td>Mantenere la giornata, adattandola se necessario</td>
+</tr>
+<tr>
+<td>Concentrazione ridotta</td>
+<td>Semplificare i compiti e ridurre le richieste</td>
+</tr>
+<tr>
+<td>Affaticamento significativo</td>
+<td>Rinviare le attività non indispensabili e favorire il recupero</td>
+</tr>
+<tr>
+<td>Sonnolenza incompatibile con la sicurezza</td>
+<td>Evitare guida e attività rischiose</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non utilizzare la caffeina come sostituto sistematico del riposo.</p>
+<p>Mantenere, per quanto ragionevole, la regolarità degli orari, senza trasformarla in un obbligo di restare svegli in condizioni di forte sonnolenza.</p>
+<p>Applicare il protocollo 47 per riorganizzare la giornata e non accumulare arretrati indiscriminatamente.</p>
+<h5>5.9 – Sperimentare modifiche mirate</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Ipotesi</th>
+<th scope="col">Modifica da valutare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Finestra di sonno insufficiente</td>
+<td>Anticipare la conclusione delle attività</td>
+</tr>
+<tr>
+<td>Stimolazione serale eccessiva</td>
+<td>Ridurre o anticipare lo stimolo specifico</td>
+</tr>
+<tr>
+<td>Caffeina troppo tardiva</td>
+<td>Anticipare l'ultima assunzione</td>
+</tr>
+<tr>
+<td>Orari irregolari</td>
+<td>Stabilizzare gradualmente il risveglio</td>
+</tr>
+<tr>
+<td>Ambiente disturbante</td>
+<td>Intervenire sulla causa identificata</td>
+</tr>
+</tbody>
+</table></div>
+<p>Quando possibile, modificare una sola variabile per volta e osservare diverse notti prima di formulare conclusioni.</p>
+<p>Se il riposo è già soddisfacente, non inventare cambiamenti per giustificare l'esistenza del protocollo.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione 1 – Conoscere il sonno</th>
+<th scope="col" style="text-align:right">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ricostruire le abitudini attuali</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Studiare i meccanismi e il fabbisogno</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td>Individuare i fattori interferenti</td>
+<td style="text-align:right">7</td>
+</tr>
+<tr>
+<td>Scegliere una modifica e predisporre il registro</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td>Salvare la prossima azione</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">30</td>
+</tr>
+</tbody>
+</table></div>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione 2 – Costruire la routine</th>
+<th scope="col" style="text-align:right">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riprendere il lavoro precedente</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Esaminare le osservazioni disponibili</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td>Studiare le strategie di addormentamento</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Elaborare la routine personale</td>
+<td style="text-align:right">9</td>
+</tr>
+<tr>
+<td>Definire verifica e revisione</td>
+<td style="text-align:right">3</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">30</td>
+</tr>
+</tbody>
+</table></div>
+<p>Modalità ridotta: riprendere la situazione (2 minuti), completare un approfondimento o definire una modifica (6 minuti), registrare il risultato (2 minuti). Totale 10 minuti. Completare i passaggi essenziali prima di proseguire.</p>
+<h5>Programmazione effettiva</h5>
+<p>Backup 51 di My Day: due appuntamenti non ricorrenti, 60 minuti complessivi.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Data</th>
+<th scope="col">Orario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7 dicembre 2026</td>
+<td>12:15–12:45</td>
+</tr>
+<tr>
+<td>11 dicembre 2026</td>
+<td>15:20–15:50</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tra le due sessioni sono disponibili soltanto quattro notti. Le osservazioni costituiscono quindi una verifica preliminare, non una valutazione definitiva. Non aggiungere appuntamenti ricorrenti.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<h5>Prima sessione utile</h5>
+<p>Ricostruire l'orario abituale di conclusione delle attività, l'inizio del tentativo di dormire e il risveglio. Individuare un fattore concretamente modificabile. Predisporre una rilevazione mattutina facoltativa e breve.</p>
+<h5>Registro essenziale del sonno</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo</th>
+<th scope="col">Valore da registrare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data</td>
+<td>Notte osservata</td>
+</tr>
+<tr>
+<td>Inizio del tentativo di dormire</td>
+<td>Orario approssimativo</td>
+</tr>
+<tr>
+<td>Risveglio definitivo</td>
+<td>Orario approssimativo</td>
+</tr>
+<tr>
+<td>Tempo di addormentamento</td>
+<td>Minuti stimati</td>
+</tr>
+<tr>
+<td>Risvegli</td>
+<td>Numero indicativo</td>
+</tr>
+<tr>
+<td>Veglia notturna complessiva</td>
+<td>Minuti stimati</td>
+</tr>
+<tr>
+<td>Recupero al risveglio</td>
+<td>Scala facoltativa 0–4</td>
+</tr>
+<tr>
+<td>Funzionalità diurna</td>
+<td>Osservazione sintetica</td>
+</tr>
+<tr>
+<td>Fattori rilevanti</td>
+<td>Solo quelli pertinenti</td>
+</tr>
+</tbody>
+</table></div>
+<p>Annotare al mattino i dati notturni, aggiungendo eventualmente una breve osservazione diurna. Non svegliarsi o controllare l'orologio per compilare il registro. I dati sconosciuti rimangono tali, non diventano zero.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form46"><h5>Registro della notte</h5><label class="mp-field"><span>Data</span><textarea data-mp-field="Data" rows="2"></textarea></label><label class="mp-field"><span>Inizio del tentativo di dormire</span><textarea data-mp-field="Inizio del tentativo di dormire" rows="2"></textarea></label><label class="mp-field"><span>Risveglio definitivo</span><textarea data-mp-field="Risveglio definitivo" rows="2"></textarea></label><label class="mp-field"><span>Tempo di addormentamento (min)</span><textarea data-mp-field="Tempo di addormentamento (min)" rows="2"></textarea></label><label class="mp-field"><span>Numero indicativo di risvegli</span><textarea data-mp-field="Numero indicativo di risvegli" rows="2"></textarea></label><label class="mp-field"><span>Veglia notturna complessiva (min)</span><textarea data-mp-field="Veglia notturna complessiva (min)" rows="2"></textarea></label><label class="mp-field"><span>Recupero facoltativo 0–4</span><textarea data-mp-field="Recupero facoltativo 0–4" rows="2"></textarea></label><label class="mp-field"><span>Funzionalità diurna</span><textarea data-mp-field="Funzionalità diurna" rows="2"></textarea></label><label class="mp-field"><span>Fattori rilevanti</span><textarea data-mp-field="Fattori rilevanti" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><button data-mp4-clear="" type="button">Azzera campi</button><span class="mp-status" role="status"></span></div><p class="mp-note">Campi temporanei: nessun salvataggio automatico o sincronizzazione. Copiare solo in un archivio privato.</p></div><h5>Scheda di sperimentazione</h5>
+<ul>
+<li>Problema osservato:</li>
+<li>Ipotesi:</li>
+<li>Modifica scelta:</li>
+<li>Periodo di osservazione:</li>
+<li>Risultato atteso:</li>
+<li>Risultato osservato:</li>
+<li>Decisione: mantenere / modificare / sospendere / approfondire.</li>
+</ul>
+<p>Esempio ipotetico: se la conclusione delle attività serali lascia soltanto sei ore e mezza prima del risveglio necessario, anticipare la conclusione delle attività. Non ridurre automaticamente lo svago: verificare prima quali impegni possono essere spostati o abbreviati.</p>
+<div class="mp-tool" data-mp-form="" id="mp-exp46"><h5>Scheda di sperimentazione</h5><label class="mp-field"><span>Problema osservato</span><textarea data-mp-field="Problema osservato" rows="2"></textarea></label><label class="mp-field"><span>Ipotesi</span><textarea data-mp-field="Ipotesi" rows="2"></textarea></label><label class="mp-field"><span>Modifica scelta</span><textarea data-mp-field="Modifica scelta" rows="2"></textarea></label><label class="mp-field"><span>Periodo di osservazione</span><textarea data-mp-field="Periodo di osservazione" rows="2"></textarea></label><label class="mp-field"><span>Risultato atteso</span><textarea data-mp-field="Risultato atteso" rows="2"></textarea></label><label class="mp-field"><span>Risultato osservato</span><textarea data-mp-field="Risultato osservato" rows="2"></textarea></label><label class="mp-field"><span>Decisione: mantenere / modificare / sospendere / approfondire</span><textarea data-mp-field="Decisione: mantenere / modificare / sospendere / approfondire" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><button data-mp4-clear="" type="button">Azzera campi</button><span class="mp-status" role="status"></span></div><p class="mp-note">Campi temporanei: nessun salvataggio automatico o sincronizzazione. Copiare solo in un archivio privato.</p></div><h4 class="mp-section">8. Risultati da conservare</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Materiale</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sintesi delle conoscenze</td>
+<td>Comprensione dei meccanismi</td>
+</tr>
+<tr>
+<td>Registro temporaneo</td>
+<td>Individuazione delle condizioni ricorrenti</td>
+</tr>
+<tr>
+<td>Schede delle modifiche</td>
+<td>Verifica delle ipotesi</td>
+</tr>
+<tr>
+<td>Routine personale</td>
+<td>Riferimento operativo</td>
+</tr>
+<tr>
+<td>Procedura dopo una notte difficile</td>
+<td>Adattamento della giornata</td>
+</tr>
+<tr>
+<td>Questioni sanitarie aperte</td>
+<td>Eventuali approfondimenti clinici</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conservare dati sanitari, sintomi e osservazioni individuali in un archivio privato, non nel codice pubblico di My Day. Interrompere il registro quando non offre più informazioni utili.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Verifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Finestra disponibile</td>
+<td>Tempo riservato al riposo</td>
+</tr>
+<tr>
+<td>Durata stimata</td>
+<td>Media delle notti registrate</td>
+</tr>
+<tr>
+<td>Addormentamento</td>
+<td>Andamento indicativo della latenza</td>
+</tr>
+<tr>
+<td>Continuità</td>
+<td>Risvegli e veglia notturna</td>
+</tr>
+<tr>
+<td>Recupero</td>
+<td>Sensazione al risveglio</td>
+</tr>
+<tr>
+<td>Funzionalità diurna</td>
+<td>Attenzione, energia e sonnolenza</td>
+</tr>
+<tr>
+<td>Sostenibilità</td>
+<td>Compatibilità della routine con la vita quotidiana</td>
+</tr>
+</tbody>
+</table></div>
+<p>Scala soggettiva facoltativa del recupero: 0 = per nulla riposato; 1 = poco riposato; 2 = parzialmente riposato; 3 = abbastanza riposato; 4 = ben riposato. Scala personale non validata clinicamente.</p>
+<p>Media della durata = somma delle durate stimate / numero delle notti con dati disponibili. Non includere dati mancanti come zero. Confrontare periodi sufficientemente rappresentativi e considerare eventuali cambiamenti di carico, salute e orari. Non ricavare un voto complessivo del sonno.</p>
+<p>Una notte difficile non annulla i progressi. Non inseguire la precisione delle rilevazioni né interpretare le stime dei dispositivi consumer come diagnosi delle fasi del sonno.</p>
+<h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Orario di conclusione troppo tardivo</td>
+<td>Rivedere la distribuzione degli impegni</td>
+</tr>
+<tr>
+<td>Difficoltà a interrompere un'attività</td>
+<td>Definire un punto di arresto realistico</td>
+</tr>
+<tr>
+<td>Tensione prima di dormire</td>
+<td>Tecnica tollerata del protocollo 45 o attività tranquilla</td>
+</tr>
+<tr>
+<td>Risvegli ricorrenti</td>
+<td>Osservare le condizioni e valutare eventuali cause sanitarie</td>
+</tr>
+<tr>
+<td>Registrazione fonte di ansia</td>
+<td>Semplificare o interrompere</td>
+</tr>
+<tr>
+<td>Nessun miglioramento</td>
+<td>Rivedere l'ipotesi e valutare supporto clinico</td>
+</tr>
+</tbody>
+</table></div>
+<p>Se le difficoltà persistono, compromettono il funzionamento diurno o si associano a russamento intenso, pause respiratorie osservate, risvegli con sensazione di soffocamento o sonnolenza eccessiva, rivolgersi al medico. Non occorre attendere mesi quando il problema interferisce significativamente con la vita quotidiana. Non guidare in condizioni di sonnolenza (NHS, NHLBI).</p>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<ul>
+<li>Prima sessione: conoscere le abitudini e scegliere una modifica, se necessaria.</li>
+<li>Tra le sessioni: osservazione facoltativa nelle quattro notti disponibili.</li>
+<li>Seconda sessione: verifica preliminare e costruzione della routine.</li>
+<li>Successivi 7–14 giorni: verificare le modifiche, se utili e sostenibili.</li>
+<li>7 gennaio: valutare qualità del riposo, funzionamento diurno e sostenibilità; mantenere, modificare o abbandonare le strategie.</li>
+</ul>
+<h5>Collegamento con le altre attività</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Protocollo</th>
+<th scope="col">Confine o collegamento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>43 – Gestione dell'attenzione</td>
+<td>Risorse attentive durante la giornata</td>
+</tr>
+<tr>
+<td>45 – Gestione dello stress</td>
+<td>Regolazione della tensione psicofisica</td>
+</tr>
+<tr>
+<td>47 – Gestione degli imprevisti</td>
+<td>Adattamento della giornata dopo una notte difficile</td>
+</tr>
+<tr>
+<td>49 – Gestione delle abitudini</td>
+<td>Consolidamento dei comportamenti funzionali</td>
+</tr>
+<tr>
+<td>37 – Allenamento</td>
+<td>Carico fisico e recupero</td>
+</tr>
+<tr>
+<td>42 – Studio dell'alimentazione</td>
+<td>Alimentazione e tollerabilità</td>
+</tr>
+<tr>
+<td>10 – Bilancio settimanale</td>
+<td>Sostenibilità della programmazione</td>
+</tr>
+<tr>
+<td>51 – Metodi operativi</td>
+<td>Correzione delle cause organizzative</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non introdurre automaticamente altre sessioni. L'obiettivo è dormire meglio, non diventare esperti nella misurazione del proprio sonno.</p>
+<h4 class="mp-section">Nota di elaborazione</h4>
+<p>Consultata la legenda nel file myday-protocolli-blocco-3.html e verificati gli appuntamenti nel backup 51. Fonti istituzionali reperite il 3 dicembre 2026. Durate delle procedure, scala soggettiva e finestre di osservazione sono proposte operative, non strumenti clinici. Mancano dati sistematici sul riposo: non è stato fissato un orario personale di sonno né formulata una diagnosi. I widget e gli schemi grafici sono rappresentati qui da testo, formule e modelli. Calendario e HTML invariati.</p>
+</details><details class="mp-protocol" id="mp-protocol-47"><summary>47 · Gestione degli imprevisti</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Valutare impatto, risorse e priorità. Mantenere, ridurre, spostare o saltare. Costruire una procedura rapida in una sessione e verificarla negli imprevisti reali. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>47</td></tr><tr><td>Attività</td><td>Gestione degli imprevisti</td></tr><tr><td>Categoria</td><td>Salute e benessere</td></tr><tr><td>Tipologia</td><td>Esecutiva e sperimentale</td></tr><tr><td>Durata</td><td>1 sessione da 30 minuti</td></tr><tr><td>Livello</td><td>Intermedio</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr></tbody></table></div><p>A differenza dei protocolli precedenti, questo prevede cinque sezioni, secondo la struttura concordata per le attività di livello intermedio.</p>
 <h4 class="mp-section">1. Risultato atteso</h4>
 <p>Acquisire una procedura decisionale per affrontare gli eventi che alterano la programmazione quotidiana, limitandone le conseguenze sulle attività successive.</p>
 <p>Gli obiettivi sono:</p>
@@ -4709,7 +6955,589 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 <p>Le modifiche strutturali saranno elaborate attraverso l&#x27;attività 51 – Metodi operativi.</p>
 <h5>Principi permanenti</h5>
 <ul><li>Non considerare una giornata parzialmente compromessa come interamente perduta.</li><li>Non trasferire indiscriminatamente gli arretrati al giorno successivo.</li><li>Non attendere l&#x27;inizio di una nuova settimana per riprendere.</li><li>Non sacrificare sistematicamente il riposo e il piacere personale.</li><li>Non modificare l&#x27;intero calendario in risposta a un singolo episodio.</li><li>Non confondere la flessibilità con l&#x27;abbandono degli obiettivi.</li></ul>
-<p>Il calendario deve poter assorbire le perturbazioni della vita reale senza richiedere ogni volta una ricostruzione completa.</p></details><details class="mp-protocol" id="mp-protocol-49"><summary>49 · Gestione delle abitudini</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Modificare gli automatismi attraverso stimoli, ambiente, riduzione dell’attrito e piani se-allora. Progettare un intervento su una sola abitudine e valutarlo dopo 14 giorni. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>49</td></tr><tr><td>Attività</td><td>Gestione delle abitudini</td></tr><tr><td>Categoria</td><td>Salute e benessere</td></tr><tr><td>Tipologia</td><td>Sperimentale</td></tr><tr><td>Durata</td><td>2 sessioni da 30 minuti</td></tr><tr><td>Livello</td><td>Completo</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr></tbody></table></div><h4 class="mp-section">1. Risultato atteso</h4>
+<p>Il calendario deve poter assorbire le perturbazioni della vita reale senza richiedere ogni volta una ricostruzione completa.</p></details><details class="mp-protocol" id="mp-protocol-48"><summary>48 · Gestione delle emozioni</summary><p class="mp-note">Approvato · Versione 1.0, da sperimentare.</p><div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> riconoscere le reazioni emotive, comprenderne la funzione e conservare la capacità di scegliere come comportarsi anche nei momenti di maggiore intensità.</p>
+<p><strong>Metodo:</strong> distinguere eventi, interpretazioni, emozioni, impulsi e comportamenti; apprendere strategie di regolazione e applicarle a situazioni quotidiane concrete.</p>
+<p><strong>Sessioni:</strong> due appuntamenti da 30 minuti.</p>
+<p><strong>Priorità:</strong> gestione della rabbia, della frustrazione, della tristezza e della ruminazione; recupero della lucidità decisionale.</p>
+<p><strong>Strumenti:</strong> schede di analisi, tecniche di regolazione emotiva e risorse psicologiche gratuite.</p>
+<p><strong>Risultato:</strong> una procedura personale per affrontare le emozioni intense senza reprimerle né lasciare che determinino automaticamente le proprie azioni.</p>
+<p><strong>Confini:</strong> l'attività riguarda la gestione delle reazioni nel presente. L'elaborazione delle esperienze traumatiche rimane nell'ambito della psicoterapia.</p>
+<p><strong>Principio fondamentale:</strong> un'emozione può essere autentica e legittima senza che tutte le conclusioni formulate sotto la sua influenza siano corrette.</p>
+</div><h4 class="mp-section">Protocollo integrale – Versione 1.0</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>48</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Salute e sport</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Sperimentale</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Due sessioni non ricorrenti</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Ridurre progressivamente il rischio che una singola esperienza emotivamente destabilizzante condizioni tutte le decisioni e le attività successive.</p>
+<p>Riconoscimento (identificare l'emozione presente) → Comprensione (distinguere l'accaduto dalla sua interpretazione) → Regolazione (creare uno spazio tra impulso e comportamento) → Decisione (scegliere una risposta coerente con i propri interessi) → Recupero (riappropriarsi della capacità di orientare la giornata).</p>
+<p>Il risultato non coincide necessariamente con la scomparsa dell'emozione. È possibile recuperare autonomia decisionale continuando a provare tristezza, rabbia o delusione.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>Individuare le situazioni quotidiane nelle quali una reazione emotiva tende a estendersi oltre l'evento che l'ha provocata.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Ambito</th>
+<th scope="col">Possibile situazione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Professionale</td>
+<td>Rifiuto, critica, mancata opportunità</td>
+</tr>
+<tr>
+<td>Economico</td>
+<td>Imprevisto, perdita, incertezza</td>
+</tr>
+<tr>
+<td>Personale</td>
+<td>Delusione, ricordo doloroso, conflitto</td>
+</tr>
+<tr>
+<td>Organizzativo</td>
+<td>Mancato rispetto della programmazione</td>
+</tr>
+<tr>
+<td>Formativo</td>
+<td>Errore, difficoltà, risultato inferiore alle aspettative</td>
+</tr>
+<tr>
+<td>Relazionale</td>
+<td>Incomprensione, comportamento altrui percepito come ingiusto</td>
+</tr>
+</tbody>
+</table></div>
+<p>Gli esempi rappresentano situazioni da esaminare, non reazioni necessariamente presenti.</p>
+<p>Considerare anche le condizioni che possono amplificare la vulnerabilità emotiva, come la stanchezza, il dolore, il sovraccarico e il riposo insufficiente.</p>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Registro privato</td>
+<td>Analisi di episodi selezionati</td>
+</tr>
+<tr>
+<td>Scheda operativa</td>
+<td>Distinzione tra fatti, pensieri ed emozioni</td>
+</tr>
+<tr>
+<td>Timer facoltativo</td>
+<td>Delimitazione delle pause</td>
+</tr>
+<tr>
+<td>My Day</td>
+<td>Riorganizzazione delle attività</td>
+</tr>
+<tr>
+<td>Risorse psicologiche gratuite</td>
+<td>Apprendimento delle tecniche</td>
+</tr>
+</tbody>
+</table></div>
+<h5>Risorse istituzionali</h5>
+<ul>
+<li><a href="https://tdr.who.int/home/our-work/global-engagement/9789240003927" rel="noopener noreferrer" target="_blank">OMS – Doing What Matters in Times of Stress</a>: tecniche per riconoscere pensieri ed emozioni difficili, riportare l'attenzione al presente e agire secondo i propri valori. Disponibile anche in italiano.</li>
+<li><a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts/?cc_opt_out=true" rel="noopener noreferrer" target="_blank">NHS – Reframing unhelpful thoughts</a>: strategie per esaminare le interpretazioni automatiche e individuare prospettive alternative.</li>
+<li><a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/thought-record/" rel="noopener noreferrer" target="_blank">NHS – Thought record</a>: esercizio di derivazione cognitivo-comportamentale per esaminare pensieri, emozioni ed evidenze.</li>
+<li><a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/?hidden=true%2F" rel="noopener noreferrer" target="_blank">NHS – Self-help CBT techniques</a>: raccolta di strategie per affrontare preoccupazioni, problemi e difficoltà quotidiane.</li>
+</ul>
+<p>Le tecniche di autoaiuto non sostituiscono un trattamento psicologico individuale.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre un archivio essenziale: Gestione delle emozioni.</p>
+<ul>
+<li>01 – Reazioni emotive: situazioni, segnali e risposte ricorrenti.</li>
+<li>02 – Tecniche di regolazione: procedure apprese e condizioni di utilizzo.</li>
+<li>03 – Strategie personali: interventi sperimentati e risultati.</li>
+</ul>
+<p>Non predisporre un diario emotivo obbligatorio. Registrare soltanto gli episodi utili all'apprendimento di una strategia.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>5.1 – Distinguere le componenti della reazione emotiva</h5>
+<p>Esempio ipotetico: Evento (una candidatura viene respinta) → Interpretazione (non riuscirò mai a migliorare la mia condizione professionale) → Emozione (frustrazione, rabbia, scoraggiamento) → Impulso (interrompere la ricerca di lavoro) → Comportamento (abbandonare le candidature successive) → Conseguenza (riduzione delle opportunità professionali).</p>
+<p>Le componenti possono influenzarsi reciprocamente e non seguono sempre una sequenza lineare.</p>
+<p>Il rifiuto è un fatto. La previsione di non riuscire mai a trovare un'opportunità migliore è una conclusione che richiede ulteriori evidenze.</p>
+<p>L'emozione non deve essere contestata per poter esaminare l'interpretazione o modificare il comportamento.</p>
+<h5>5.2 – Comprendere la funzione delle emozioni</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Emozione</th>
+<th scope="col">Possibile funzione informativa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rabbia</td>
+<td>Segnalazione di un ostacolo, un'ingiustizia o una violazione dei limiti</td>
+</tr>
+<tr>
+<td>Paura</td>
+<td>Riconoscimento di una minaccia o di un'incertezza</td>
+</tr>
+<tr>
+<td>Tristezza</td>
+<td>Riconoscimento di una perdita o di qualcosa di significativo</td>
+</tr>
+<tr>
+<td>Frustrazione</td>
+<td>Segnalazione di un obiettivo ostacolato</td>
+</tr>
+<tr>
+<td>Senso di colpa</td>
+<td>Valutazione di una possibile responsabilità</td>
+</tr>
+<tr>
+<td>Vergogna</td>
+<td>Percezione di esposizione o giudizio negativo</td>
+</tr>
+<tr>
+<td>Gioia</td>
+<td>Riconoscimento di un'esperienza gratificante</td>
+</tr>
+</tbody>
+</table></div>
+<p>Queste funzioni sono indicative. Un'emozione non dimostra automaticamente che la minaccia, l'ingiustizia o la responsabilità percepita corrispondano alla realtà.</p>
+<h5>5.3 – Riconoscere l'intensificazione della reazione</h5>
+<p>Schema concettuale: segnali precoci → possibile picco → recupero. Le emozioni possono persistere, oscillare o intensificarsi nuovamente.</p>
+<p>Individuare i segnali che precedono una perdita di lucidità: urgenza di reagire, pensieri assoluti, tensione fisica, ripetizione mentale dell'episodio o desiderio di prendere decisioni drastiche.</p>
+<p>Intervenire prima del picco, quando possibile. Se non si riesce, utilizzare strategie più semplici e rinviare le analisi complesse.</p>
+<h5>5.4 – Verificare le interpretazioni automatiche</h5>
+<p>L'NHS propone di riconoscere i pensieri problematici, esaminare le evidenze e formulare interpretazioni alternative più realistiche (risorse NHS Reframing unhelpful thoughts e Thought record, sezione 3).</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Interpretazione</th>
+<th scope="col">Domanda di verifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«Va sempre tutto male»</td>
+<td>Quali episodi confermano o contraddicono questa conclusione?</td>
+</tr>
+<tr>
+<td>«Non cambierà mai nulla»</td>
+<td>Dispongo di informazioni sufficienti per prevedere il futuro?</td>
+</tr>
+<tr>
+<td>«Ho commesso un errore, quindi sono incapace»</td>
+<td>L'errore riguarda un comportamento o tutte le mie capacità?</td>
+</tr>
+<tr>
+<td>«Ho rovinato la giornata»</td>
+<td>Quale parte della giornata è effettivamente compromessa?</td>
+</tr>
+<tr>
+<td>«Devo reagire subito»</td>
+<td>Esiste una ragione concreta per non aspettare?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non sostituire automaticamente un pensiero negativo con uno positivo. L'alternativa deve essere più aderente ai fatti, anche quando la realtà rimane spiacevole.</p>
+<h5>5.5 – Selezionare la strategia appropriata</h5>
+<p>A. Riconoscere e nominare: identificare l'emozione senza trasformarla in un giudizio sulla propria persona.</p>
+<p>B. Sospendere la risposta impulsiva: rimandare un comportamento non urgente quando le conseguenze potrebbero essere indesiderate.</p>
+<p>C. Orientarsi al presente: osservare l'ambiente e dedicare attenzione a un'attività concreta, senza dover eliminare il pensiero.</p>
+<p>D. Riesaminare l'interpretazione: verificare le conclusioni quando si dispone della lucidità necessaria.</p>
+<p>E. Affrontare il problema: intervenire sulle circostanze modificabili con un'azione specifica.</p>
+<p>F. Lasciare spazio all'emozione: consentire a un sentimento di essere presente senza alimentarlo deliberatamente o imporne la scomparsa.</p>
+<p>Le strategie di riconoscimento, distanziamento dai pensieri e orientamento verso azioni significative riprendono alcuni principi della <a href="https://www.who.int/thailand/news/feature-stories/detail/doing-what-matters-in-times-of-stress" rel="noopener noreferrer" target="_blank">guida OMS</a>.</p>
+<p>Non insistere con esercizi introspettivi o corporei se aumentano il disagio o la sensazione di disconnessione dall'ambiente.</p>
+<h5>5.6 – Interrompere la ruminazione</h5>
+<p>Distinguere la riflessione utile dalla ripetizione mentale che non produce nuove informazioni, decisioni o comprensione.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Riflessione utile</th>
+<th scope="col">Ruminazione improduttiva</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Esamina informazioni nuove</td>
+<td>Ripercorre ripetutamente gli stessi elementi</td>
+</tr>
+<tr>
+<td>Formula ipotesi verificabili</td>
+<td>Ripete conclusioni già formulate</td>
+</tr>
+<tr>
+<td>Può generare una decisione</td>
+<td>Mantiene il problema mentalmente attivo</td>
+</tr>
+<tr>
+<td>Ammette una conclusione provvisoria</td>
+<td>Ricerca una risposta definitiva anche quando non è disponibile</td>
+</tr>
+</tbody>
+</table></div>
+<p>Verifica del pensiero ricorrente:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Condizione</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sto acquisendo nuove informazioni o comprendendo qualcosa</td>
+<td>Proseguire, se utile. Delimitare la riflessione e conservarne l'eventuale risultato.</td>
+</tr>
+<tr>
+<td>Esiste un'azione concreta che posso intraprendere</td>
+<td>Passare all'azione. Definire il prossimo intervento concretamente realizzabile.</td>
+</tr>
+<tr>
+<td>Sto ripetendo le stesse conclusioni senza ottenere nulla di nuovo</td>
+<td>Disimpegnarsi dal ragionamento. Annotare eventualmente il punto raggiunto e riportare l'attenzione a un'altra attività.</td>
+</tr>
+<tr>
+<td>Sto semplicemente provando un'emozione dolorosa</td>
+<td>Non imporre una soluzione. Lasciare spazio al sentimento, scegliendo eventualmente riposo, compagnia o un'attività piacevole.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Schema orientativo. Le condizioni possono coesistere.</p>
+<p>Non confondere il dolore emotivo con la ruminazione. Provare tristezza o piangere non costituisce di per sé un comportamento da interrompere.</p>
+<div class="mp-tool" id="mp-rum48"><h5>Verifica del pensiero ricorrente</h5><label class="mp-field"><span>Condizione presente</span><select data-mp4-choice=""><option value="">Selezionare, se utile</option><option value="0">Sto acquisendo nuove informazioni</option><option value="1">Esiste un’azione concreta</option><option value="2">Sto ripetendo le stesse conclusioni</option><option value="3">Sto provando un’emozione dolorosa</option></select></label><p aria-live="polite" data-mp4-response="">Le condizioni possono coesistere.</p></div><h5>5.7 – Gestire gli impulsi decisionali</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Impulso</th>
+<th scope="col">Risposta alternativa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inviare un messaggio aggressivo</td>
+<td>Preparare eventualmente una bozza e rileggerla in seguito</td>
+</tr>
+<tr>
+<td>Abbandonare un progetto</td>
+<td>Rinviare la decisione e riesaminare costi e benefici</td>
+</tr>
+<tr>
+<td>Formulare un giudizio definitivo su di sé</td>
+<td>Distinguere il singolo episodio dalle conclusioni generali</td>
+</tr>
+<tr>
+<td>Rinunciare al resto della giornata</td>
+<td>Valutare quali attività siano ancora sostenibili</td>
+</tr>
+<tr>
+<td>Cercare sollievo immediato</td>
+<td>Considerare le conseguenze concrete, senza demonizzare il piacere</td>
+</tr>
+</tbody>
+</table></div>
+<p>Per le decisioni importanti e non urgenti, attendere di aver recuperato sufficiente lucidità. Non è necessario raggiungere uno stato di calma assoluta.</p>
+<p>Non rimandare invece le azioni necessarie per proteggere la propria sicurezza o far fronte a un'emergenza.</p>
+<h5>5.8 – Distinguere responsabilità e autopunizione</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Responsabilità</th>
+<th scope="col">Autopunizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riconoscere un comportamento sbagliato</td>
+<td>Trasformare l'errore in una condanna personale</td>
+</tr>
+<tr>
+<td>Comprenderne le conseguenze</td>
+<td>Ripetere indefinitamente il giudizio</td>
+</tr>
+<tr>
+<td>Rimediare, quando possibile e appropriato</td>
+<td>Pretendere di modificare un passato irreversibile</td>
+</tr>
+<tr>
+<td>Modificare i comportamenti futuri</td>
+<td>Considerare il dolore una forma di espiazione</td>
+</tr>
+</tbody>
+</table></div>
+<p>Riconoscere la responsabilità non implica mantenere indefinitamente la stessa intensità del senso di colpa.</p>
+<p>Quando non esiste una riparazione concretamente praticabile, il margine d'intervento riguarda soprattutto le scelte presenti e future.</p>
+<h5>5.9 – Recuperare la giornata</h5>
+<p>Schema concettuale: episodio negativo → possibile estensione della reazione a tutta la giornata, oppure tempo di recupero → tempo nuovamente disponibile per scelte autonome. Non costituisce una previsione dei tempi di recupero.</p>
+<p>Dopo un episodio destabilizzante, valutare le risorse effettivamente disponibili e applicare il protocollo 47 per mantenere, ridurre, rinviare o interrompere le attività previste.</p>
+<p>Recuperare la giornata può significare anche riposare, ascoltare musica o guardare una serie. Non necessariamente tornare a produrre.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione 1 – Riconoscimento</th>
+<th scope="col" style="text-align:right">Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Individuare una situazione quotidiana</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Distinguere evento, pensieri, emozioni e impulsi</td>
+<td style="text-align:right">8 min</td>
+</tr>
+<tr>
+<td>Studiare una tecnica di regolazione</td>
+<td style="text-align:right">7 min</td>
+</tr>
+<tr>
+<td>Applicarla a un esempio non traumatico</td>
+<td style="text-align:right">7 min</td>
+</tr>
+<tr>
+<td>Salvare il risultato e la prossima azione</td>
+<td style="text-align:right">3 min</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">30 min</td>
+</tr>
+</tbody>
+</table></div>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione 2 – Autonomia decisionale</th>
+<th scope="col" style="text-align:right">Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riprendere il lavoro precedente</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Esaminare eventuali prove effettuate</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Approfondire ruminazione e impulsi decisionali</td>
+<td style="text-align:right">8 min</td>
+</tr>
+<tr>
+<td>Costruire e simulare la procedura personale</td>
+<td style="text-align:right">9 min</td>
+</tr>
+<tr>
+<td>Definire verifica e revisione</td>
+<td style="text-align:right">3 min</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">30 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Modalità ridotta: scegliere una situazione gestibile (2 min), esaminare o provare una strategia (6 min), salvare il risultato (2 min). Totale 10 minuti. Non imporre esercizi in condizioni di forte destabilizzazione. Completare i passaggi essenziali prima di proseguire.</p>
+<h5>Programmazione effettiva</h5>
+<p>Backup 51 di My Day: due appuntamenti non ricorrenti, 60 minuti complessivi.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Data</th>
+<th scope="col">Orario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7 dicembre 2026</td>
+<td>13:50–14:20</td>
+</tr>
+<tr>
+<td>23 dicembre 2026</td>
+<td>13:50–14:20</td>
+</tr>
+</tbody>
+</table></div>
+<p>Intervallo di 16 giorni tra le sessioni. Sperimentare le tecniche soltanto quando se ne presenta l'occasione. Nessun nuovo appuntamento ricorrente.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<h5>Prima sessione utile</h5>
+<p>Scegliere un episodio recente e gestibile, ad esempio un contrattempo professionale. Identificare un segnale precoce, distinguere i fatti dalle interpretazioni e formulare una risposta alternativa. Non evocare deliberatamente esperienze traumatiche.</p>
+<h5>Scheda di analisi</h5>
+<ul>
+<li>Situazione: che cosa è accaduto concretamente?</li>
+<li>Emozione: che cosa provo?</li>
+<li>Interpretazione: quale conclusione sto formulando?</li>
+<li>Impulso: che cosa vorrei fare immediatamente?</li>
+<li>Evidenze: quali elementi sostengono o limitano la conclusione?</li>
+<li>Strategia: quale risposta scelgo?</li>
+<li>Esito: quali conseguenze osservo?</li>
+</ul>
+<h5>Esempio pratico (ipotetico)</h5>
+<p>Situazione: un risultato di un quiz è inferiore al precedente. Interpretazione: sto perdendo le mie capacità. Emozione: frustrazione. Impulso: ripetere il quiz finché non miglioro. Verifica: un singolo risultato non dimostra un peggioramento stabile. Risposta: terminare la sessione prevista e riesaminare gli errori nella successiva. Esito da verificare: rispetto del punto di arresto e libertà di dedicarsi ad altro.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form48"><h5>Analisi della reazione emotiva</h5><label class="mp-field"><span>Situazione</span><textarea data-mp-field="Situazione" rows="2"></textarea></label><label class="mp-field"><span>Emozione</span><textarea data-mp-field="Emozione" rows="2"></textarea></label><label class="mp-field"><span>Interpretazione</span><textarea data-mp-field="Interpretazione" rows="2"></textarea></label><label class="mp-field"><span>Impulso</span><textarea data-mp-field="Impulso" rows="2"></textarea></label><label class="mp-field"><span>Evidenze</span><textarea data-mp-field="Evidenze" rows="2"></textarea></label><label class="mp-field"><span>Strategia</span><textarea data-mp-field="Strategia" rows="2"></textarea></label><label class="mp-field"><span>Esito</span><textarea data-mp-field="Esito" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><button data-mp4-clear="" type="button">Azzera campi</button><span class="mp-status" role="status"></span></div><p class="mp-note">Campi temporanei: nessun salvataggio automatico o sincronizzazione. Copiare solo in un archivio privato.</p></div><h5>Procedura rapida</h5>
+<ol>
+<li>Riconoscere l'emozione e l'impulso.</li>
+<li>Sospendere le azioni non urgenti potenzialmente dannose.</li>
+<li>Distinguere il fatto dalla conclusione, se si dispone di sufficiente lucidità.</li>
+<li>Scegliere tra intervento sul problema, regolazione, riposo o richiesta di supporto.</li>
+<li>Decidere la prossima azione sostenibile.</li>
+</ol>
+<p>Se l'intensità è elevata, limitarsi ai primi due passaggi e cercare condizioni di sicurezza e supporto. Non obbligarsi a completare la scheda. Se emergono pensieri di farsi del male, rivolgersi tempestivamente a una persona fidata e a un professionista sanitario; in caso di pericolo immediato, contattare i servizi di emergenza.</p>
+<h4 class="mp-section">8. Risultati da conservare</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Materiale</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mappa dei segnali precoci</td>
+<td>Riconoscimento tempestivo</td>
+</tr>
+<tr>
+<td>Schede selezionate</td>
+<td>Apprendimento dalle situazioni concrete</td>
+</tr>
+<tr>
+<td>Strategie sperimentate</td>
+<td>Identificazione delle risposte utili e tollerate</td>
+</tr>
+<tr>
+<td>Procedura rapida</td>
+<td>Riferimento nelle situazioni quotidiane</td>
+</tr>
+<tr>
+<td>Questioni da approfondire</td>
+<td>Eventuale confronto con un professionista</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conservare osservazioni personali e sanitarie in un archivio privato, non nel codice pubblico di My Day. Non registrare sistematicamente ogni emozione.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Verifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riconoscimento</td>
+<td>Individuazione dell'emozione e dei segnali precoci</td>
+</tr>
+<tr>
+<td>Distinzione</td>
+<td>Separazione tra fatto, interpretazione e impulso</td>
+</tr>
+<tr>
+<td>Autonomia decisionale</td>
+<td>Possibilità di scegliere una risposta diversa da quella automatica</td>
+</tr>
+<tr>
+<td>Ruminazione</td>
+<td>Capacità di disimpegnarsi quando la riflessione non è più utile</td>
+</tr>
+<tr>
+<td>Conseguenze</td>
+<td>Riduzione delle azioni successivamente giudicate controproducenti</td>
+</tr>
+<tr>
+<td>Recupero</td>
+<td>Ritorno a una scelta autonoma, compreso il riposo</td>
+</tr>
+<tr>
+<td>Tollerabilità</td>
+<td>Assenza di peggioramento dovuto alla tecnica</td>
+</tr>
+</tbody>
+</table></div>
+<p>Scala soggettiva facoltativa della libertà di scelta: 0 = non riesco a individuare alternative; 1 = riconosco un'alternativa ma non riesco ad adottarla; 2 = riesco a rinviare la risposta automatica; 3 = riesco a scegliere una risposta alternativa con difficoltà; 4 = riesco a scegliere una risposta coerente con le mie esigenze. Scala non clinicamente validata, da usare solo se utile e non come voto personale.</p>
+<p>Registrare eventualmente il tempo indicativo necessario a recuperare la capacità di scelta, non il tempo necessario a smettere di provare l'emozione. Non imporre un limite temporale al dolore. Considerare intensità, contesto e condizioni di partenza; non confrontare direttamente episodi molto diversi.</p>
+<h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Emozione difficile da identificare</td>
+<td>Descrivere la reazione senza imporre un'etichetta</td>
+</tr>
+<tr>
+<td>Analisi che alimenta la ruminazione</td>
+<td>Interrompere la scheda e orientarsi al presente</td>
+</tr>
+<tr>
+<td>Intensità troppo elevata</td>
+<td>Ridurre le richieste, privilegiare sicurezza e supporto</td>
+</tr>
+<tr>
+<td>Interpretazione negativa sostenuta dai fatti</td>
+<td>Riconoscerla e valutare gli interventi possibili</td>
+</tr>
+<tr>
+<td>Impulso decisionale urgente ma non necessario</td>
+<td>Rinviare la decisione e stabilire quando riesaminarla</td>
+</tr>
+<tr>
+<td>Emozione persistente</td>
+<td>Non imporne la scomparsa; valutare supporto se interferisce significativamente con la vita quotidiana</td>
+</tr>
+<tr>
+<td>Esercizi che aumentano il disagio</td>
+<td>Sospenderli e confrontarsi con il professionista di riferimento</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non utilizzare il protocollo come sostituto della psicoterapia, come strumento di esposizione autonoma a ricordi traumatici o come misura del proprio valore.</p>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<p>7 dicembre: apprendere il modello e scegliere una strategia. Tra le sessioni: applicazione facoltativa nelle situazioni reali. 23 dicembre: riesaminare le prove e predisporre la procedura personale. Fino al 7 gennaio: valutare utilità, tollerabilità, autonomia decisionale e conseguenze; mantenere, modificare o abbandonare le tecniche.</p>
+<p>Collegamenti: 45 – Gestione dello stress (tensione psicofisica e sovraccarico); 43 – Gestione dell'attenzione (risorse attentive); 47 – Gestione degli imprevisti (riorganizzazione operativa); 46 – Qualità del sonno (riposo); 20 – Gestione delle relazioni (comunicazione e limiti); 40 – EMDR (elaborazione terapeutica); 10 – Bilancio settimanale (sostenibilità); 51 – Metodi operativi (correzione delle cause organizzative).</p>
+<p>Non aggiungere automaticamente altre sessioni. L'obiettivo è conservare la capacità di scegliere anche quando non è possibile scegliere ciò che si prova.</p>
+<h4 class="mp-section">Nota di elaborazione</h4>
+<p>Legenda consultata nel file myday-protocolli-blocco-3.html, appuntamenti verificati nel backup 51. Fonti istituzionali reperite il 3 dicembre 2026. Schemi, durate, scala soggettiva ed esempi sono proposte operative, non strumenti clinici validati. Il Markdown conserva contenuti, modelli e procedure in forma statica, non i widget. Nessuna modifica al calendario o all'HTML. Bozza da approvare.</p>
+</details><details class="mp-protocol" id="mp-protocol-49"><summary>49 · Gestione delle abitudini</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Modificare gli automatismi attraverso stimoli, ambiente, riduzione dell’attrito e piani se-allora. Progettare un intervento su una sola abitudine e valutarlo dopo 14 giorni. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>49</td></tr><tr><td>Attività</td><td>Gestione delle abitudini</td></tr><tr><td>Categoria</td><td>Salute e benessere</td></tr><tr><td>Tipologia</td><td>Sperimentale</td></tr><tr><td>Durata</td><td>2 sessioni da 30 minuti</td></tr><tr><td>Livello</td><td>Completo</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr></tbody></table></div><h4 class="mp-section">1. Risultato atteso</h4>
 <p>Acquisire un metodo personale per introdurre, consolidare, modificare ed eventualmente abbandonare abitudini quotidiane.</p>
 <p>Gli obiettivi specifici sono:</p>
 <ul><li>Ridurre la dipendenza dalla motivazione momentanea.</li><li>Facilitare l&#x27;esecuzione dei comportamenti desiderati.</li><li>Individuare i meccanismi che alimentano gli automatismi indesiderati.</li><li>Progettare interventi sostenibili sull&#x27;ambiente e sulle routine.</li><li>Recuperare la continuità dopo un&#x27;interruzione.</li><li>Distinguere le abitudini funzionali da quelle che non producono benefici concreti.</li><li>Conservare la capacità di modificare le proprie routine quando cambiano le esigenze.</li></ul>
@@ -4961,4 +7789,23 @@ if(btn.hasAttribute('data-mp3-copy'))copy(b,b.id==='mp-meta01'?qa(b,'[data-mp3-m
 if(btn.hasAttribute('data-mp3-clear')){qa(b,'textarea,input').forEach(x=>x.value='');qa(b,'select').forEach(x=>x.selectedIndex=0);q(b,'.mp-status').textContent='';refresh(b);}});
 qa(root,'[data-mp3-calc],#mp-meta01,#mp-search02,#mp-composer02,#mp-composer03').forEach(refresh);
 })();
-</script></html>
+</script><script>(()=>{const root=document.getElementById('mydayProtocols');if(!root)return;
+const q=(b,s)=>b.querySelector(s),qa=(b,s)=>Array.from(b.querySelectorAll(s));
+const fmt=n=>Number.isFinite(n)?n.toLocaleString('it-IT',{maximumFractionDigits:2}):'—';const eur=n=>Number.isFinite(n)?n.toLocaleString('it-IT',{style:'currency',currency:'EUR'}):'—';
+const num=e=>e.value.trim()!==''&&Number.isFinite(Number(e.value))&&Number(e.value)>=0?Number(e.value):NaN;
+const mins=s=>/^([01]\d|2[0-3]):[0-5]\d$/.test(s)?Number(s.slice(0,2))*60+Number(s.slice(3)):NaN;
+const time=n=>Number.isFinite(n)?Math.floor(n/60)+' h '+Math.floor(n%60)+' min':'—';
+function refresh(b){const x={},v={};for(const e of qa(b,'[data-mp4-in]')){x[e.dataset.mp4In]=num(e);v[e.dataset.mp4In]=e.value;}let o={};switch(b.id){
+case 'mp-portion42':for(const k of ['kcal','protein','carbs','fat','fiber','salt','calcium'])o[k]=fmt(x[k]*x.grams/100);break;
+case 'mp-macros42':{const p=x.protein*4,c=x.carbs*4,f=x.fat*9,t=p+c+f;const pct=n=>t>0?fmt(n/t*100)+'%':'—';o={total:fmt(t),protein:pct(p),carbs:pct(c),fat:pct(f)};break;}
+case 'mp-salt42':o={salt:fmt(x.sodium*2.5),sodium:fmt(x.salt/2.5)};break;
+case 'mp-cost42':{const p=x.pack>0?x.price*x.portion/x.pack:NaN;o={portion:eur(p),protein:eur(x.protein>0?p*10/x.protein:NaN)};break;}
+case 'mp-sleep46':{const b=mins(v.bed),w=mins(v.wake),window=(w-b+1440)%1440;const s=window>0&&Number.isInteger(x.latency)&&Number.isInteger(x.awake)&&x.latency+x.awake<=window?window-x.latency-x.awake:NaN;o={window:time(window>0?window:NaN),sleep:time(s),rate:Number.isFinite(s)?fmt(s/window*100)+'%':'—'};break;}
+case 'mp-tension45':o={result:!Number.isFinite(x.before)||!Number.isFinite(x.after)?'—':x.after<x.before?'Tensione percepita diminuita':x.after>x.before?'Tensione percepita aumentata':'Tensione percepita invariata'};break;}
+for(const e of qa(b,'[data-mp4-out]'))e.textContent=o[e.dataset.mp4Out]??'—';}
+const responses=["Proseguire, se utile, delimitando la riflessione.", "Definire il prossimo intervento realizzabile.", "Annotare eventualmente il punto raggiunto e disimpegnarsi dal ragionamento.", "Non imporre una soluzione; lasciare spazio al sentimento, scegliere eventualmente riposo, compagnia o un’attività piacevole."];
+function onChange(e){const b=e.target.closest('[data-mp4-calc]');if(b)refresh(b);if(e.target.hasAttribute('data-mp4-choice'))q(e.target.closest('.mp-tool'),'[data-mp4-response]').textContent=responses[e.target.value]||'Le condizioni possono coesistere.';}
+root.addEventListener('input',onChange);root.addEventListener('change',onChange);
+root.addEventListener('click',e=>{const btn=e.target.closest('[data-mp4-clear]');if(!btn)return;const b=btn.closest('.mp-tool');qa(b,'[data-mp-field]').forEach(x=>x.value='');q(b,'.mp-status').textContent='Campi azzerati.';});
+qa(root,'[data-mp4-calc]').forEach(refresh);
+})();</script></html>
