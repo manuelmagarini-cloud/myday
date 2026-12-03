@@ -35,7 +35,7 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 #mydayProtocols{width:min(900px,96vw);max-height:90dvh;overflow:auto;padding:20px 24px;color:#17283a;background:#fff;border:0;border-radius:18px;box-shadow:0 12px 50px #10203033;line-height:1.55}
 #mydayProtocols::backdrop{background:#15253688}#mydayProtocols .mp-top{position:sticky;top:0;z-index:3;display:flex;justify-content:flex-end;background:#fff;padding:6px 0;border-bottom:1px solid #e3e9f0}#mydayProtocols h2{margin:12px 0 8px;font-size:25px}#mydayProtocols h3{margin:25px 0 8px;font-size:17px;color:#52637b}#mydayProtocols h4{font-size:18px;margin:26px 0 10px;padding-top:12px;border-top:1px solid #e3e9f0}#mydayProtocols h5{font-size:15px;margin:18px 0 8px}#mydayProtocols p{margin:8px 0;line-height:1.55}#mydayProtocols ul{padding-left:22px;margin:8px 0}#mydayProtocols li{margin:3px 0}#mydayProtocols .mp-protocol{border:1px solid #dce4ec;border-radius:12px;padding:12px 15px;margin:8px 0}#mydayProtocols summary{font-weight:700;cursor:pointer;font-size:16px}#mydayProtocols .mp-summary{background:#f1f5f9;border-left:3px solid #467daa;padding:12px;margin:14px 0;border-radius:5px}#mydayProtocols .mp-table{overflow-x:auto;margin:12px 0}#mydayProtocols table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45;text-align:left}#mydayProtocols td,#mydayProtocols th{border-bottom:1px solid #e3e9f0;padding:9px 10px;vertical-align:top;min-width:85px}#mydayProtocols th{background:#edf2f7;font-weight:650}#mydayProtocols td:first-child{font-weight:550}#mydayProtocols a{color:#235e9d;overflow-wrap:anywhere}#mydayProtocols .mp-tool{padding:14px;background:#f8fafc;border:1px solid #dce4ec;border-radius:12px;margin:14px 0}#mydayProtocols .mp-tool h5{margin:0 0 8px}#mydayProtocols .mp-note{font-size:12px;color:#52637b}#mydayProtocols .mp-field{display:flex;flex-direction:column;gap:4px;align-items:stretch;margin:8px 0;white-space:normal;font-size:14px;font-weight:550}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{width:100%;min-width:0;padding:9px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#17283a;font:inherit;box-sizing:border-box}#mydayProtocols textarea{resize:vertical;min-height:60px}#mydayProtocols .mp-fields3,#mydayProtocols .mp-fields2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#mydayProtocols .mp-fields2{grid-template-columns:repeat(2,minmax(0,1fr))}#mydayProtocols .mp-metric{background:white;border:1px solid #e3e9f0;padding:10px;border-radius:8px;font-size:12px;color:#52637b;overflow-wrap:anywhere}#mydayProtocols .mp-metric strong{display:block;color:#17283a;font-size:17px;margin-top:3px}#mydayProtocols .mp-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}#mydayProtocols button{cursor:pointer;font:inherit;font-size:13px;border:1px solid #cbd5e1;background:white;color:#17283a;padding:8px 12px;border-radius:8px;max-width:100%}#mydayProtocols button[aria-pressed=true]{background:#356e9f;color:white;border-color:#356e9f}#mydayProtocols .mp-check{display:flex;gap:10px;align-items:flex-start;margin:8px 0;white-space:normal}#mydayProtocols .mp-check input{width:18px;height:18px;min-width:18px;margin-top:3px;accent-color:#356e9f}#mydayProtocols .mp-check input:checked+span{text-decoration:line-through;color:#68758a}#mydayProtocols .mp-count,#mydayProtocols .mp-status{font-size:12px;color:#52637b}#mydayProtocols .mp-flow{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:14px 0}#mydayProtocols .mp-flow div{background:#edf2f7;border:1px solid #dce4ec;padding:9px 11px;border-radius:8px;font-size:13px}#mydayProtocols .mp-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:12px 0}#mydayProtocols .mp-days button{padding:7px 2px;min-height:60px;white-space:normal}#mydayProtocols .mp-days small{display:block;font-size:10px;line-height:1.15;overflow-wrap:anywhere}#mydayProtocols .mp-days [data-state="1"]{background:#e2f5e8;border-color:#76b98b}#mydayProtocols .mp-days [data-state="2"]{background:#fff0d9;border-color:#d6a25c}#mydayProtocols .mp-days [data-state="3"]{background:#e5e9ef;color:#52637b}#mydayProtocols .mp-scale-labels{display:flex;justify-content:space-between;font-size:12px}#mp-mobile-links{display:none}
 @media(max-width:850px),(hover:none) and (pointer:coarse){#mp-mobile-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}#mp-mobile-links button{font-size:13px;padding:7px 10px}#mydayProtocols{width:96vw;padding:12px;max-height:92dvh}#mydayProtocols .mp-protocol{padding:10px}#mydayProtocols .mp-fields3{grid-template-columns:1fr}#mydayProtocols .mp-days{grid-template-columns:repeat(4,minmax(0,1fr))}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{font-size:16px}}
-</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi cinque blocchi: 27 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Lavoro</h3><details class="mp-protocol" id="mp-protocol-01"><summary>01 · Turno Virgilio Motori</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi sei blocchi: 33 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Lavoro</h3><details class="mp-protocol" id="mp-protocol-01"><summary>01 · Turno Virgilio Motori</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
 <div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
 <p><strong>Obiettivo:</strong> migliorare il rapporto tra tempo investito, qualità editoriale, risultati e compensi.</p>
 <p><strong>Metodo:</strong> organizzare il turno attraverso procedure differenziate per news, articoli SEO, fotonotizie, Auto dei VIP e Storie di auto, dalla selezione degli argomenti alla consegna.</p>
@@ -5315,6 +5315,770 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 <p><strong>La prova della formazione è ciò che si riesce a fare dopo aver studiato.</strong></p>
 <hr/>
 <p>Nota di elaborazione: consultata la legenda di My Day nel file myday-protocolli-blocco-4.html e verificato il backup 51, incluse ricorrenze ed eccezioni. Consultate le pagine pubbliche delle risorse indicate il 3 dicembre 2026; non testati iscrizione, completamento o rilascio degli attestati. Non è stata condotta un'analisi attuale degli annunci: le aree e i ruoli sono ipotesi da verificare. Durate interne, campione, scale e percorso sono proposte operative. Il Markdown conserva testo, modelli e formule in forma statica, non i widget. Calendario e HTML invariati.</p>
+</details><details class="mp-protocol" id="mp-protocol-12"><summary>12 · Cultura
+(Sporcle)</summary>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l’approvazione</h4>
+<p><strong>Obiettivo:</strong> ampliare progressivamente il patrimonio
+di cultura generale, consolidando le conoscenze già acquisite e colmando
+le lacune attraverso esercizi di recupero attivo dalla memoria.</p>
+<p><strong>Metodo:</strong> quiz, individuazione degli errori,
+approfondimento mirato, associazioni mnemoniche e verifiche
+differite.</p>
+<p><strong>Sessioni:</strong> quotidiane, ordinariamente da 25
+minuti.</p>
+<p><strong>Priorità:</strong> consolidare la conoscenza dei Paesi del
+mondo, poi estendere il percorso ad altri ambiti culturali.</p>
+<p><strong>Strumenti:</strong> Sporcle, risorse enciclopediche, carte
+geografiche, IA e My Day.</p>
+<p><strong>Risultato:</strong> conoscenze ampie, stabili, recuperabili e
+utilizzabili fuori dai quiz.</p>
+<p><strong>Principio fondamentale:</strong> il punteggio misura la
+prestazione del momento; la conoscenza si misura nella capacità di
+ricordare, comprendere e collegare le informazioni nel tempo.</p>
+<h1 id="protocollo-integrale">Protocollo integrale</h1>
+<p>Versione 1.0</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>12</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa</td>
+</tr>
+<tr class="even">
+<td>Durata ordinaria</td>
+<td>25 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Quotidiana</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Quindicinale</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Costruire una base di cultura generale trasversale alternando
+verifica, acquisizione e consolidamento.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Capacità</th>
+<th>Risultato</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ampiezza</td>
+<td>Conoscere un numero crescente di argomenti</td>
+</tr>
+<tr class="even">
+<td>Precisione</td>
+<td>Distinguere informazioni simili</td>
+</tr>
+<tr class="odd">
+<td>Recupero</td>
+<td>Richiamare informazioni senza suggerimenti</td>
+</tr>
+<tr class="even">
+<td>Collegamento</td>
+<td>Inserire le conoscenze in un contesto più ampio</td>
+</tr>
+</tbody>
+</table></div>
+<p>Il quiz è uno strumento diagnostico e formativo, non il risultato
+finale.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Ultimo risultato noto: 173/197 Paesi (87,8%). Mancano 24 Paesi:
+Africa 11, Oceania 5, America 4, Asia 3, Europa 1. Metodo già
+individuato: associare a ciascun Paese una personalità femminile, un
+calciatore prevalentemente degli anni Duemila e una storia
+significativa. Non è ancora disponibile una valutazione sistematica
+degli altri ambiti.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Risorsa</th>
+<th>Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://www.sporcle.com/">Sporcle</a></td>
+<td>Quiz principali</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.geoguessr.com/quiz/seterra">Seterra</a></td>
+<td>Localizzazione geografica</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.treccani.it/enciclopedia/">Treccani</a></td>
+<td>Approfondimenti</td>
+</tr>
+<tr class="even">
+<td><a href="https://it.wikipedia.org/">Wikipedia</a></td>
+<td>Orientamento e fonti</td>
+</tr>
+<tr class="odd">
+<td><a href="https://earth.google.com/web/">Google Earth</a></td>
+<td>Esplorazione geografica</td>
+</tr>
+<tr class="even">
+<td><a href="https://apps.ankiweb.net/">Anki</a></td>
+<td>Ripasso facoltativo</td>
+</tr>
+<tr class="odd">
+<td><a href="https://chatgpt.com/">ChatGPT</a></td>
+<td>Associazioni, spiegazioni e verifiche</td>
+</tr>
+<tr class="even">
+<td>My Day</td>
+<td>Programmazione e strumenti</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sporcle è lo strumento principale. Non è necessario sottoscrivere
+abbonamenti per iniziare.</p>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Archivio 12 · Cultura generale: sottocartelle per le dieci aree della
+sezione 5.1 e registro dei percorsi e delle verifiche. Creare cartelle
+solo quando utilizzate. Per ciascun percorso individuare quiz
+principale, complementari, risultato iniziale e lacune
+significative.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-aree-di-apprendimento">5.1. Aree di apprendimento</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Area</th>
+<th>Possibili percorsi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Geografia</td>
+<td>Paesi, capitali, bandiere, città, fiumi, montagne</td>
+</tr>
+<tr class="even">
+<td>Storia</td>
+<td>Civiltà, avvenimenti, personaggi, cronologie</td>
+</tr>
+<tr class="odd">
+<td>Politica e istituzioni</td>
+<td>Organizzazioni, sistemi politici, istituzioni italiane</td>
+</tr>
+<tr class="even">
+<td>Economia</td>
+<td>Concetti, valute, settori produttivi</td>
+</tr>
+<tr class="odd">
+<td>Scienze</td>
+<td>Anatomia, astronomia, fisica, chimica, biologia</td>
+</tr>
+<tr class="even">
+<td>Arte</td>
+<td>Artisti, opere, correnti, architettura</td>
+</tr>
+<tr class="odd">
+<td>Letteratura</td>
+<td>Autori, opere, movimenti</td>
+</tr>
+<tr class="even">
+<td>Filosofia e religioni</td>
+<td>Pensatori, correnti, concetti</td>
+</tr>
+<tr class="odd">
+<td>Sport</td>
+<td>Discipline, atleti, competizioni, storia</td>
+</tr>
+<tr class="even">
+<td>Cinema e musica</td>
+<td>Registi, interpreti, opere, generi, periodi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Priorità determinate da lacune, utilità e interessi, non da un
+programma scolastico obbligatorio.</p>
+<h5 id="52-selezione-dei-quiz">5.2. Selezione dei quiz</h5>
+<p>Preferire informazioni significative, verificabili, difficoltà
+adeguata e argomenti delimitati. Quiz principale: misurare e
+consolidare; complementare: approfondire; inverso: recuperare da indizi
+diversi; trasversale: verificare in un contesto nuovo. Esempio: Paesi
+del mondo → continenti, localizzazione, capitali, bandiere → conoscenza
+geografica integrata.</p>
+<h5 id="53-ciclo-di-apprendimento">5.3. Ciclo di apprendimento</h5>
+<ol type="1">
+<li>Verifica senza fonti esterne.</li>
+<li>Individuazione delle lacune, distinguendo informazioni sconosciute e
+dimenticate.</li>
+<li>Approfondimento circoscritto.</li>
+<li>Associazione con conoscenze disponibili.</li>
+<li>Recupero attivo senza appunti.</li>
+<li>Verifica differita.</li>
+</ol>
+<p>Evitare ripetizioni immediate finalizzate esclusivamente al
+punteggio.</p>
+<h5 id="54-classificazione-degli-errori">5.4. Classificazione degli
+errori</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Errore</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Informazione sconosciuta</td>
+<td>Acquisizione</td>
+</tr>
+<tr class="even">
+<td>Informazione dimenticata</td>
+<td>Ripasso dilazionato</td>
+</tr>
+<tr class="odd">
+<td>Confusione</td>
+<td>Confronto diretto</td>
+</tr>
+<tr class="even">
+<td>Recupero del nome</td>
+<td>Associazione</td>
+</tr>
+<tr class="odd">
+<td>Ortografia</td>
+<td>Verifica grafia</td>
+</tr>
+<tr class="even">
+<td>Tempo insufficiente</td>
+<td>Recupero progressivo</td>
+</tr>
+<tr class="odd">
+<td>Domanda ambigua</td>
+<td>Verifica formulazione e fonti</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="55-associazioni">5.5. Associazioni</h5>
+<p>Esempio Camerun: Françoise Mbango Etone (oro olimpico nel triplo 2004
+e 2008); Samuel Eto’o (Barcellona e Inter); Italia 1990 (prima nazionale
+africana ai quarti di un Mondiale). Complementi: Africa centrale,
+Yaoundé, francese e inglese. Adattare il modello ad altri ambiti,
+collegando storia a film, artisti a periodi, scoperte ad applicazioni.
+Non inventare associazioni fattuali.</p>
+<h5 id="56-consolidamento">5.6. Consolidamento</h5>
+<p>Ripassi indicativi ai giorni 0, 1, 3, 7, 14, 30. Ridurre l’intervallo
+dopo errori, aumentarlo dopo recuperi corretti ripetuti. Utilizzare
+sessioni esistenti senza creare appuntamenti automatici.</p>
+<h5 id="57-completamento">5.7. Completamento</h5>
+<p>Criterio indicativo: 95% in due verifiche distanziate almeno sette
+giorni e recupero con domande diverse. Non imporre il 100%.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 3 minuti recupero, 8 quiz, 10 approfondimento e
+associazioni, 4 consolidamento. Possibili sessioni prevalentemente di
+quiz o studio.</p>
+<p>Ridotta: 5 minuti recupero, 4 approfondimento di una lacuna, 1
+prossima verifica. Nessun debito da recuperare.</p>
+<h5 id="61-programmazione-effettiva">6.1. Programmazione effettiva</h5>
+<p>42 sessioni, 17 ore e 20 minuti; dal 4 dicembre 35 sessioni, 14 ore e
+25 minuti. Le sessioni precedenti non sono necessariamente svolte.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th style="text-align: right;">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>27/11/2026</td>
+<td>11:30–11:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>28/11/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>29/11/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>30/11/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>01/12/2026</td>
+<td>17:40–18:05</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>02/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>03/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>04/12/2026</td>
+<td>11:30–11:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>05/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>06/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>07/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>08/12/2026</td>
+<td>17:40–18:05</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>09/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>10/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>11/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>12/12/2026</td>
+<td>17:40–18:05</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>13/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>14/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>15/12/2026</td>
+<td>11:40–12:05</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>16/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>17/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>18/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>19/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>20/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>21/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>22/12/2026</td>
+<td>11:30–11:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>23/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>24/12/2026</td>
+<td>11:50–12:05</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr class="odd">
+<td>25/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>26/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>27/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>28/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>29/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>30/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>31/12/2026</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>01/01/2027</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>02/01/2027</td>
+<td>10:40–11:05</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>03/01/2027</td>
+<td>11:30–11:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>04/01/2027</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>05/01/2027</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td>06/01/2027</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>07/01/2027</td>
+<td>17:30–17:55</td>
+<td style="text-align: right;">25</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="62-distribuzione-indicativa">6.2. Distribuzione indicativa</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Periodo</th>
+<th style="text-align: right;">Sessioni</th>
+<th>Obiettivo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>4–10 dicembre</td>
+<td style="text-align: right;">7</td>
+<td>Paesi mancanti</td>
+</tr>
+<tr class="even">
+<td>11–17 dicembre</td>
+<td style="text-align: right;">7</td>
+<td>Verifiche e localizzazione</td>
+</tr>
+<tr class="odd">
+<td>18–24 dicembre</td>
+<td style="text-align: right;">7</td>
+<td>Estensione o lacune persistenti</td>
+</tr>
+<tr class="even">
+<td>25–31 dicembre</td>
+<td style="text-align: right;">7</td>
+<td>Secondo ambito</td>
+</tr>
+<tr class="odd">
+<td>1–7 gennaio</td>
+<td style="text-align: right;">7</td>
+<td>Consolidamento e ciclo successivo</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="63-prima-sessione-utile">6.3. Prima sessione utile</h5>
+<p>0–3 recupero; 3–5 scelta di cinque Paesi; 5–17 associazioni
+verificate; 17–23 recupero senza appunti; 23–25 lacune e ripasso.</p>
+<h4 class="mp-section" id="7-applicazione-pratica">7. Applicazione pratica</h4>
+<p>Trasferire le conoscenze a notizie, conversazioni, lavoro
+giornalistico, film, serie e documentari.</p>
+<h5 id="71-registro-dei-percorsi">7.1. Registro dei percorsi</h5>
+<p>Campi: nome, area, URL, risultato iniziale, attuale, totale, lacune
+persistenti, prossima verifica. Funzioni previste: aggiunta,
+eliminazione, aggiornamento risultato/lacune/data, copia registro.
+Validare risultati tra zero e totale positivo. Registro temporaneo, da
+copiare nell’archivio personale.</p>
+<div class="mp-tool" data-b6="12-0" id="mp-b6-12-0"><h5>Registro dei percorsi</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="72-generatore-di-approfondimenti-e-associazioni">7.2. Generatore
+di approfondimenti e associazioni</h5>
+<p>Campi: argomento, interessi (calcio, cinema, personaggi famosi,
+storia), modalità. Prompt base: «Argomento: [argomento]. Interessi da
+utilizzare come riferimenti: [interessi]. [istruzione]. Distingui fatti
+verificati e ipotesi. Indica fonti consultabili. Evita dettagli
+marginali e invenzioni.»</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Modalità</th>
+<th>Istruzione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Associazioni</td>
+<td>Costruisci associazioni mnemoniche accurate. Per ogni Paese, se
+pertinente, indica una personalità femminile, un calciatore degli anni
+Duemila e un episodio significativo.</td>
+</tr>
+<tr class="even">
+<td>Confronto</td>
+<td>Confronta gli elementi simili, evidenziando le differenze che
+permettono di distinguerli.</td>
+</tr>
+<tr class="odd">
+<td>Approfondimento</td>
+<td>Spiega contesto, informazioni essenziali e collegamenti.</td>
+</tr>
+<tr class="even">
+<td>Verifica</td>
+<td>Prepara dieci domande di recupero attivo, una alla volta, senza
+anticipare le risposte.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Funzioni: copia ed esecuzione del prompt.</p>
+<div class="mp-tool" data-b6="12-1" id="mp-b6-12-1"><h5>Generatore di approfondimenti</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="73-pianificatore-del-ripasso">7.3. Pianificatore del
+ripasso</h5>
+<p>Campi: argomento, data iniziale. Calcolare date aggiungendo 0, 1, 3,
+7, 14, 30 giorni. Copia piano; nessuna modifica automatica del
+calendario.</p>
+<div class="mp-tool" data-b6="12-2" id="mp-b6-12-2"><h5>Pianificatore del ripasso</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="74-analisi-dei-risultati">7.4. Analisi dei risultati</h5>
+<p>Campi: corrette C, totale T, precedenti P. Validazione T &gt; 0, C e
+P tra 0 e T. Accuratezza = 100 × C/T; mancanti = T − C; variazione = C −
+P; punti percentuali = 100 × (C − P)/T. Confrontare quiz equivalenti con
+lo stesso totale.</p>
+<div class="mp-tool" data-b6="12-3" id="mp-b6-12-3"><h5>Analisi dei risultati</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="75-mappa-delle-conoscenze">7.5. Mappa delle conoscenze</h5>
+<p>Per ciascuna delle dieci aree: non valutata, 0 assente, 1 elementare,
+2 di base, 3 consolidata, 4 articolata. Mostrare aree valutate su dieci
+e consentire copia. Scala personale non standardizzata.</p>
+<div class="mp-tool" data-b6="12-4" id="mp-b6-12-4"><h5>Mappa delle conoscenze</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Link e risultato iniziale all’avvio; risultati successivi
+significativi; lacune persistenti; associazioni utili; schede
+comparative risolutive; fonti riutilizzabili; prossima verifica quando
+necessaria. Non archiviare ogni tentativo.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell’efficacia</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Indicatore</th>
+<th>Criterio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ampiezza</td>
+<td>Estensione degli argomenti</td>
+</tr>
+<tr class="even">
+<td>Accuratezza</td>
+<td>Riduzione errori</td>
+</tr>
+<tr class="odd">
+<td>Stabilità</td>
+<td>Recupero differito</td>
+</tr>
+<tr class="even">
+<td>Flessibilità</td>
+<td>Domande diverse</td>
+</tr>
+<tr class="odd">
+<td>Comprensione</td>
+<td>Spiegazione e collegamento</td>
+</tr>
+<tr class="even">
+<td>Trasferimento</td>
+<td>Uso in altri contesti</td>
+</tr>
+</tbody>
+</table></div>
+<p>Il punteggio non è sufficiente: evitare conoscenze recuperabili solo
+nella sequenza abituale.</p>
+<h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Difficoltà</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Errori ripetuti</td>
+<td>Cambiare associazione o confronto</td>
+</tr>
+<tr class="even">
+<td>Paesi vicini</td>
+<td>Posizione, confini, differenze</td>
+</tr>
+<tr class="odd">
+<td>Blocco sui nomi</td>
+<td>Indizi progressivamente ridotti</td>
+</tr>
+<tr class="even">
+<td>Punteggio stagnante</td>
+<td>Classificare errori</td>
+</tr>
+<tr class="odd">
+<td>Dimenticanza</td>
+<td>Ridurre intervalli</td>
+</tr>
+<tr class="even">
+<td>Quiz semplice</td>
+<td>Aumentare complessità</td>
+</tr>
+<tr class="odd">
+<td>Quiz difficile</td>
+<td>Suddividere argomento</td>
+</tr>
+<tr class="even">
+<td>Noia</td>
+<td>Alternare modalità e argomenti</td>
+</tr>
+<tr class="odd">
+<td>Approfondimento eccessivo</td>
+<td>Protocollo 18</td>
+</tr>
+<tr class="even">
+<td>Sessione saltata</td>
+<td>Riprendere senza recuperi automatici</td>
+</tr>
+<tr class="odd">
+<td>Accumulo appunti</td>
+<td>Conservare solo materiale riutilizzabile</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Ogni due settimane verificare stabilità, qualità dei quiz ed
+efficacia delle associazioni in una sessione esistente. Al 7 gennaio
+rivedere percorsi, conoscenze e lacune; scegliere priorità senza
+aumentare automaticamente il tempo.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Protocollo</th>
+<th>Confine e collegamento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>11 Formazione professionale</td>
+<td>Competenze lavorative</td>
+</tr>
+<tr class="even">
+<td>18 Ampliamento conoscenze</td>
+<td>Comprensione organica</td>
+</tr>
+<tr class="odd">
+<td>19 Imparare a studiare</td>
+<td>Metodi di apprendimento</td>
+</tr>
+<tr class="even">
+<td>21 Pensiero critico</td>
+<td>Affermazioni ed evidenze</td>
+</tr>
+<tr class="odd">
+<td>32 Metodi di ricerca e archiviazione</td>
+<td>Reperimento, verifica, organizzazione</td>
+</tr>
+<tr class="even">
+<td>36 Lettura</td>
+<td>Conoscenze attraverso testi</td>
+</tr>
+<tr class="odd">
+<td>51 Metodi operativi</td>
+<td>Ottimizzazione procedure</td>
+</tr>
+<tr class="even">
+<td>60 Esplorazione interessi</td>
+<td>Scoperta libera</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Non imparare per completare un quiz. Utilizzare il quiz per
+imparare.</strong></p>
+<p>Nota di elaborazione: calendario verificato sul backup 53,
+limitatamente al ciclo 27 novembre–7 gennaio. Risorse esterne non
+verificate online. Intervalli, soglie, scale e fasi sono proposte
+operative. Il Markdown conserva i contenuti e le specifiche dei cinque
+strumenti in forma statica, con formulazioni sintetizzate rispetto alla
+presentazione in chat. HTML invariati.</p>
 </details><details class="mp-protocol" id="mp-protocol-13"><summary>13 · Inglese</summary><p><strong>Versione 1.0 · Approvato, da sperimentare</strong></p>
 <div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
 <p><strong>Obiettivo:</strong> raggiungere una padronanza funzionale dell'inglese per sostenere conversazioni, affrontare colloqui, consultare fonti internazionali e collaborare con committenti stranieri.</p>
@@ -8159,6 +8923,330 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 <p>Collegamenti: 11 – Formazione professionale (spendibilità); 19 – Imparare a studiare (consolidamento); 23 – Gestione progetti (pianificazione); 25 – Sicurezza digitale (protezione); 32 – Metodi di ricerca e archiviazione (ricerca e fonti); 33 – Analisi dati (interpretazione); 50 – Organizzazione digitale (ordine); 51 – Metodi operativi (ottimizzazione); 05 – Nuove entrate autonome (validazione economica).</p>
 <p>La misura del progresso è la capacità di comprendere, modificare e verificare una soluzione, non il numero di strumenti conosciuti.</p>
 <p>Nota di elaborazione: legenda consultata nell'HTML del quarto blocco; appuntamenti ricavati dal backup 51. Fonti ufficiali reperite tramite ricerca. Livelli iniziali non accertati; priorità JavaScript, progetto dimostrativo, durate e scale sono proposte operative. Non è stato eseguito alcun intervento su GitHub, Supabase o calendario. I modelli sono statici e destinati alla successiva integrazione HTML previa approvazione.</p>
+</details><details class="mp-protocol" id="mp-protocol-18"><summary>18 ·
+Ampliamento conoscenze</summary>
+<p>Versione 1.0 · Approvato, da sperimentare</p>
+<h4 class="mp-section" id="sintesi-per-lapprovazione">Sintesi per l'approvazione</h4>
+<p>Obiettivo: comprendere organicamente fenomeni, sistemi e avvenimenti.
+Metodo: domanda circoscritta, fonti attendibili, elaborazione personale,
+collegamenti e verifica. Due sessioni settimanali da 30 minuti.
+Principio: conoscere significa sapere che cosa accade; comprendere
+significa sapere anche come e perché.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>18</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Lunedì e sabato</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>15 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Quindicinale</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Sviluppare identificazione, comprensione del funzionamento,
+spiegazione delle cause, contestualizzazione e trasferimento. Costruire
+una base culturale articolata, non una specializzazione universale.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Distinguere cultura attraverso quiz (12), comprensione organica (18),
+metodo di studio (19), valutazione delle evidenze (21) e ricerca delle
+fonti (32). Le lacune individuali non sono ancora mappate. Esempio:
+conoscere la capitale della Nigeria è diverso dal comprendere perché sia
+stata trasferita da Lagos ad Abuja.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li><a href="https://www.treccani.it/enciclopedia/">Treccani</a>, <a href="https://it.wikipedia.org/">Wikipedia</a>, <a href="https://www.raicultura.it/">Rai Cultura</a>: orientamento e
+approfondimento.</li>
+<li><a href="https://it.khanacademy.org/">Khan Academy</a>, <a href="https://www.open.edu/openlearn/">OpenLearn</a>, <a href="https://ocw.mit.edu/">MIT OCW</a>: materiali formativi.</li>
+<li><a href="https://scholar.google.com/">Google Scholar</a>, <a href="https://chatgpt.com/">ChatGPT</a>: pubblicazioni, spiegazioni e
+verifiche.</li>
+<li><a href="https://www.raicultura.it/storia/">Rai Storia</a>, <a href="https://www.ispionline.it/it">ISPI</a>, <a href="https://european-union.europa.eu/index_it">UE</a>, <a href="https://economiapertutti.bancaditalia.it/">Banca d'Italia</a>, <a href="https://www.istat.it/">ISTAT</a>, <a href="https://ourworldindata.org/">Our World in Data</a>, <a href="https://www.inaf.it/">INAF</a>, <a href="https://www.ingv.it/">INGV</a>, <a href="https://artsandculture.google.com/">Google Arts &amp; Culture</a>,
+<a href="https://plato.stanford.edu/">Stanford Encyclopedia of
+Philosophy</a>, <a href="https://liberliber.it/">Liber Liber</a>.
+Preferire materiali gratuiti; tradurre le risorse inglesi quando
+necessario.</li>
+</ul>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Archivio 18: argomenti da approfondire, percorsi attivi, conoscenze
+consolidate, schemi e collegamenti, fonti e materiali, mappa delle
+conoscenze.md. Raccogliere lacune, trasformarle in domande circoscritte
+e scegliere un percorso. Creare cartelle solo quando utili.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-aree">5.1 Aree</h5>
+<p>Storia, geopolitica, economia, politica e istituzioni, scienze
+naturali, fisica e astronomia, tecnologia, psicologia e società,
+filosofia e religioni, arte e letteratura, antropologia, storia delle
+innovazioni.</p>
+<h5 id="52-domande">5.2 Domande</h5>
+<p>Trasformare temi ampi in domande: perché il dollaro è centrale negli
+scambi? Perché la Germania fu divisa? Come si forma un buco nero
+stellare? Come viene addestrato un modello linguistico? Perché Hormuz è
+strategico? Quali innovazioni introdusse l'Impressionismo? Perché il
+Giappone divenne una potenza automobilistica?</p>
+<h5 id="53-priorità">5.3 Priorità</h5>
+<p>Lacuna, utilità, trasversalità, interesse. Valutare solo quando
+occorre scegliere.</p>
+<h5 id="54-ciclo">5.4 Ciclo</h5>
+<p>Domanda → orientamento → studio → elaborazione → collegamento →
+verifica senza appunti → consolidamento.</p>
+<h5 id="55-modello">5.5 Modello</h5>
+<p>Definizione, origine, funzionamento, conseguenze, collegamenti,
+limiti e dubbi. Escludere dimensioni non pertinenti.</p>
+<h5 id="56-esempio">5.6 Esempio</h5>
+<p>Crisi petrolifere 1973 e 1979 → prezzi e approvvigionamento →
+attenzione ai consumi → attrattiva delle auto compatte efficienti →
+opportunità per i costruttori giapponesi. Schema semplificato:
+considerare anche qualità, affidabilità, strategie e
+regolamentazione.</p>
+<h5 id="57-elaborazione">5.7 Elaborazione</h5>
+<p>Spiegare senza fonti: definizione, meccanismo, cause, conseguenze,
+esempio, questioni aperte. Non copiare passaggi.</p>
+<h5 id="58-percorsi-multisessione">5.8 Percorsi multisessione</h5>
+<p>Prima sessione orientamento e prerequisiti; seconda meccanismi; terza
+collegamenti e verifica; ulteriori sessioni per lacune. Conservare il
+punto di ripresa.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 3 minuti recupero e domanda, 15 studio, 7 elaborazione, 5
+verifica. Ridotta: 2 recupero, 8 studio, 4 elaborazione, 1 prossima
+operazione.</p>
+<h5 id="61-programmazione-effettiva">6.1 Programmazione effettiva</h5>
+<p>Backup 53: 12 sessioni, 5h55; dal 4 dicembre 10 sessioni, 5h.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th style="text-align: right;">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>28/11</td>
+<td>18:00–18:25</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td>30/11</td>
+<td>15:55–16:25</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>05/12</td>
+<td>13:55–14:25</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>07/12</td>
+<td>15:55–16:25</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>12/12</td>
+<td>15:00–15:30</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>14/12</td>
+<td>16:05–16:35</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>19/12</td>
+<td>15:20–15:50</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>21/12</td>
+<td>15:55–16:25</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>26/12</td>
+<td>12:15–12:45</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>28/12</td>
+<td>16:20–16:50</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>02/01</td>
+<td>18:20–18:50</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>04/01</td>
+<td>16:20–16:50</td>
+<td style="text-align: right;">30</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="62-distribuzione">6.2 Distribuzione</h5>
+<p>5–7 dicembre: priorità e primo percorso; 12–14: completamento e
+verifica; 19–21: secondo percorso; 26–28: terzo o prosecuzione; 2–4
+gennaio: consolidamento e revisione. Preferire due o tre argomenti
+significativi.</p>
+<h5 id="63-prima-sessione">6.3 Prima sessione</h5>
+<p>0–5 cinque spunti; 5–8 selezione; 8–10 domanda; 10–22 risorsa
+introduttiva; 22–27 elaborazione; 27–30 punto di ripresa.</p>
+<h4 class="mp-section" id="7-applicazione-pratica-strumenti-da-integrare">7. Applicazione
+pratica: strumenti da integrare</h4>
+<h5 id="71-repertorio">7.1 Repertorio</h5>
+<p>Campi: argomento, area, domanda, stato (da approfondire, in corso, da
+verificare, consolidato, sospeso). Aggiunta, eliminazione, modifica
+stato, copia del registro.</p>
+<div class="mp-tool" data-b6="18-0" id="mp-b6-18-0"><h5>Repertorio</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="72-calcolatore-priorità">7.2 Calcolatore priorità</h5>
+<p>Due argomenti; per ciascuno lacuna, utilità, trasversalità, interesse
+da 1 a 5. Somma /20, pesi equivalenti, confronto e copia. Scala
+orientativa.</p>
+<div class="mp-tool" data-b6="18-1" id="mp-b6-18-1"><h5>Calcolatore priorità</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="73-generatore-di-percorsi">7.3 Generatore di percorsi</h5>
+<p>Campi: argomento, conoscenze iniziali, obiettivo, numero sessioni
+1–4. Prompt: «Voglio approfondire [argomento]. Conoscenze iniziali:
+[livello]. Obiettivo: [obiettivo]. Tempo: [n] sessioni da 30 minuti.
+Costruisci un percorso progressivo. Individua prerequisiti, concetti
+essenziali, meccanismi, cause, conseguenze e collegamenti pertinenti.
+Suggerisci risorse gratuite, preferibilmente in italiano, con
+collegamenti diretti verificabili. Distingui fatti, interpretazioni e
+questioni controverse. Per ogni sessione indica cosa studiare, come
+elaborarlo e come verificare la comprensione. Non anticipare le risposte
+agli esercizi.» Copia prompt.</p>
+<div class="mp-tool" data-b6="18-2" id="mp-b6-18-2"><h5>Generatore di percorsi</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="74-scheda-di-comprensione">7.4 Scheda di comprensione</h5>
+<p>Argomento; definizione; origine e cause; funzionamento; conseguenze;
+esempio concreto; collegamenti; limiti e questioni aperte; fonti. Copia
+Markdown. Compilare solo campi pertinenti.</p>
+<div class="mp-tool" data-b6="18-3" id="mp-b6-18-3"><h5>Scheda di comprensione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="75-verifica">7.5 Verifica</h5>
+<ul class="task-list">
+<li><label><input type="checkbox"/>So definire l'argomento con parole
+mie.</label></li>
+<li><label><input type="checkbox"/>So spiegare il meccanismo
+fondamentale.</label></li>
+<li><label><input type="checkbox"/>So individuare le cause
+principali.</label></li>
+<li><label><input type="checkbox"/>So riconoscere le
+conseguenze.</label></li>
+<li><label><input type="checkbox"/>So formulare un esempio
+concreto.</label></li>
+<li><label><input type="checkbox"/>So collegarlo ad altre
+conoscenze.</label></li>
+<li><label><input type="checkbox"/>So distinguere ciò che conosco da
+ciò che rimane incerto. Campi: argomento, lacune. Punteggio orientativo:
+dimensioni soddisfatte / pertinenti. Copia verifica. Prompt guidato:
+«Verifica la mia comprensione di [argomento]. Ponimi domande aperte una
+alla volta su cause, meccanismi, conseguenze ed esempi. Non anticipare
+le risposte. Correggi inesattezze e individua lacune
+effettive.»</label></li>
+</ul>
+<div class="mp-tool" data-b6="18-4" id="mp-b6-18-4"><h5>Verifica</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Repertorio, domanda iniziale, fonti selezionate, scheda personale,
+schemi causali, verifica, questioni aperte. Per temi semplici basta
+domanda, risposta e fonte.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>0 sconosciuto; 1 riconosciuto; 2 compreso; 3 contestualizzato; 4
+trasferibile. Concludere un percorso introduttivo a livello 2–3 secondo
+l'obiettivo. Verificare a distanza di una o due settimane.</p>
+<h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Difficoltà</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tema ampio</td>
+<td>Domanda circoscritta</td>
+</tr>
+<tr class="even">
+<td>Prerequisiti mancanti</td>
+<td>Studiare concetti indispensabili</td>
+</tr>
+<tr class="odd">
+<td>Fonte tecnica o superficiale</td>
+<td>Adattare il livello</td>
+</tr>
+<tr class="even">
+<td>Fonti discordanti</td>
+<td>Distinguere fatti, interpretazioni e incertezze</td>
+</tr>
+<tr class="odd">
+<td>Lettura passiva</td>
+<td>Spiegazione personale</td>
+</tr>
+<tr class="even">
+<td>Dimenticanza</td>
+<td>Recupero attivo</td>
+</tr>
+<tr class="odd">
+<td>Comprensione apparente</td>
+<td>Esempio nuovo</td>
+</tr>
+<tr class="even">
+<td>Accumulo</td>
+<td>Limitare percorsi attivi</td>
+</tr>
+<tr class="odd">
+<td>Perdita di interesse</td>
+<td>Cambiare approccio o sospendere</td>
+</tr>
+<tr class="even">
+<td>Troppi appunti</td>
+<td>Conservare essenziale</td>
+</tr>
+<tr class="odd">
+<td>Interruzione</td>
+<td>Registrare punto di ripresa</td>
+</tr>
+<tr class="even">
+<td>Sessione saltata</td>
+<td>Nessun recupero automatico</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Ogni due settimane verificare comprensione, lacune, risorse,
+collegamenti e percorsi da proseguire o sospendere. Revisione finale 4
+gennaio. Collegamenti: 11 competenze professionali; 12 quiz; 16 finanza;
+17 tecnologie; 19 metodo; 21 evidenze; 31 creatività; 32 ricerca; 33
+dati; 36 lettura; 60 interessi.</p>
+<p><strong>Il valore di una conoscenza non dipende soltanto da quanto si
+ricorda, ma da quanto permette di comprendere.</strong></p>
+<p>Nota: calendario ricostruito dal backup 53. Risorse non verificate
+online; legenda originale non recuperata nella ricerca effettuata.
+Durate interne, scale, esempi e strumenti sono proposte. Markdown
+sintetizzato con modelli statici; HTML invariati.</p>
 </details><details class="mp-protocol" id="mp-protocol-19"><summary>19 · Imparare a studiare</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Acquisire un metodo di studio personale. Recupero attivo, ripetizione dilazionata, auto-spiegazione e applicazione. Prima sessione: tecniche; seconda: metodo. Verifica indicativa dopo due settimane. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>19</td></tr><tr><td>Attività</td><td>Imparare a studiare</td></tr><tr><td>Categoria</td><td>Formazione</td></tr><tr><td>Tipologia</td><td>Formativa e sperimentale</td></tr><tr><td>Durata</td><td>2 sessioni da 30 minuti</td></tr><tr><td>Livello</td><td>Completo</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr><tr><td>Applicazione</td><td>Tutte le attività formative di My Day</td></tr></tbody></table></div><h4 class="mp-section">1. Risultato atteso</h4>
 <p>Acquisire un metodo di apprendimento efficace, sostenibile e verificabile, applicabile autonomamente a contenuti di diversa natura.</p>
 <p>Il metodo dovrà consentire di:</p>
@@ -8254,7 +9342,1458 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 <p>Dopo un primo periodo indicativo di due settimane, valutare:</p>
 <ul><li>Quantità e qualità delle conoscenze conservate.</li><li>Capacità di applicazione autonoma.</li><li>Tempo necessario per apprendere.</li><li>Difficoltà attentive riscontrate.</li><li>Sostenibilità del metodo.</li><li>Utilità degli strumenti adottati.</li></ul>
 <p>Le eventuali modifiche saranno elaborate nell&#x27;attività 51 – Metodi operativi, mentre il 10 – Bilancio settimanale consentirà di individuare le criticità generali.</p>
-<p>Non introdurre nuove tecniche soltanto perché teoricamente promettenti. Ogni modifica dovrà rispondere a una difficoltà concreta.</p></details><h3>Salute e sport</h3><details class="mp-protocol" id="mp-protocol-37"><summary>37 · Allenamento</summary><p class="mp-note">Approvato · Versione 1.0, da sperimentare.</p><p><strong>Versione 1.0</strong></p>
+<p>Non introdurre nuove tecniche soltanto perché teoricamente promettenti. Ogni modifica dovrà rispondere a una difficoltà concreta.</p></details><details class="mp-protocol" id="mp-protocol-21"><summary>21 · Pensiero
+critico</summary>
+<p>Versione 1.0 · Approvato, da sperimentare</p>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l'approvazione</h4>
+<p><strong>Obiettivo:</strong> valutare informazioni, argomentazioni e
+convinzioni in proporzione alle evidenze. <strong>Metodo:</strong> casi
+reali, analisi delle premesse, prove, fallacie, ipotesi alternative e
+revisione. <strong>Priorità:</strong> giornalismo, decisioni quotidiane,
+opportunità professionali. <strong>Risultato:</strong> autonomia di
+giudizio. <strong>Principio:</strong> sottoporre le proprie convinzioni
+allo stesso scrutinio riservato a quelle altrui.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>21</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa e sperimentale</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti ordinari</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Variabile secondo calendario</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Quindicinale</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Sviluppare analisi delle premesse, valutazione delle evidenze,
+distinzione tra osservazioni e inferenze, ragionamento probabilistico,
+autocorrezione e decisione in condizioni di incertezza. Il pensiero
+critico non consiste nel contestare sistematicamente ogni
+affermazione.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>L'attività giornalistica offre occasioni di verifica delle fonti e
+interpretazione delle dichiarazioni. Estendere il metodo a economia,
+apprendimento, vita quotidiana e informazione pubblica. Non è
+disponibile una valutazione sistematica delle capacità iniziali.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li><a href="https://philosophy.hku.hk/think/">Critical Thinking
+Web</a>: logica e ragionamento.</li>
+<li><a href="https://callingbullshit.org/">Calling Bullshit</a>:
+distorsioni informative e quantitative.</li>
+<li><a href="https://yourlogicalfallacyis.com/">Your Logical Fallacy
+Is</a>: fallacie.</li>
+<li><a href="https://yourbias.is/">Your Bias Is</a>: bias.</li>
+<li><a href="https://pagellapolitica.it/">Pagella Politica</a>, <a href="https://facta.news/">Facta</a>: casi di verifica.</li>
+<li><a href="https://www.cochrane.org/">Cochrane</a>: valutazione
+sistematica delle evidenze sanitarie.</li>
+<li><a href="https://ourworldindata.org/">Our World in Data</a>:
+dati.</li>
+<li><a href="https://chatgpt.com/">ChatGPT</a>: simulazioni e
+controargomentazioni. I repertori sono introduttivi, non autorità
+definitive.</li>
+</ul>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Archivio 21: Concetti e metodi; Casi da analizzare; Analisi
+completate; Previsioni e verifiche; Risorse formative; Repertorio degli
+errori di ragionamento.md. Raccogliere una notizia, una promessa
+commerciale e una conclusione quotidiana. Riutilizzare i casi.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-anatomia-del-ragionamento">5.1 Anatomia del ragionamento</h5>
+<p>Premesse → inferenza → conclusione. Verificare attendibilità delle
+premesse e validità del passaggio logico separatamente.</p>
+<h5 id="52-fatti-inferenze-e-giudizi">5.2 Fatti, inferenze e
+giudizi</h5>
+<p>Esempio: 30.000 visualizzazioni (osservazione); interesse del
+pubblico (inferenza); contributo del titolo (ipotesi causale); titolo
+migliore (giudizio); funziona sempre (generalizzazione); risultato
+analogo futuro (previsione). Individuare le informazioni necessarie per
+sostenere ogni conclusione.</p>
+<h5 id="53-evidenze">5.3 Evidenze</h5>
+<p>Valutare provenienza, pertinenza, qualità, indipendenza,
+rappresentatività, completezza, attualità e coerenza. La qualità dipende
+dalla domanda: una testimonianza può documentare un'esperienza ma non
+dimostrare un'efficacia generale.</p>
+<h5 id="54-fallacie">5.4 Fallacie</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Fallacia</th>
+<th>Meccanismo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Ad hominem</td>
+<td>Attacco alla persona</td>
+</tr>
+<tr class="even">
+<td>Uomo di paglia</td>
+<td>Alterazione della tesi altrui</td>
+</tr>
+<tr class="odd">
+<td>Falso dilemma</td>
+<td>Alternative artificialmente limitate</td>
+</tr>
+<tr class="even">
+<td>Generalizzazione affrettata</td>
+<td>Conclusione oltre le prove</td>
+</tr>
+<tr class="odd">
+<td>Falsa causa</td>
+<td>Causalità non dimostrata</td>
+</tr>
+<tr class="even">
+<td>Appello all'autorità</td>
+<td>Prestigio considerato prova sufficiente</td>
+</tr>
+<tr class="odd">
+<td>Appello alla maggioranza</td>
+<td>Diffusione confusa con correttezza</td>
+</tr>
+<tr class="even">
+<td>Ragionamento circolare</td>
+<td>Conclusione usata come premessa</td>
+</tr>
+<tr class="odd">
+<td>Appello all'ignoranza</td>
+<td>Mancata confutazione scambiata per prova</td>
+</tr>
+<tr class="even">
+<td>Selezione opportunistica</td>
+<td>Considerazione delle sole prove favorevoli</td>
+</tr>
+</tbody>
+</table></div>
+<p>Costruire esempi e dimostrare l'insufficienza logica.</p>
+<h5 id="55-bias">5.5 Bias</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Bias</th>
+<th>Contromisura</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conferma</td>
+<td>Cercare prove contrarie</td>
+</tr>
+<tr class="even">
+<td>Disponibilità</td>
+<td>Consultare dati rappresentativi</td>
+</tr>
+<tr class="odd">
+<td>Ancoraggio</td>
+<td>Formulare stime indipendenti</td>
+</tr>
+<tr class="even">
+<td>Sopravvivenza</td>
+<td>Esaminare gli insuccessi</td>
+</tr>
+<tr class="odd">
+<td>Costo sommerso</td>
+<td>Valutare costi e benefici futuri</td>
+</tr>
+<tr class="even">
+<td>Senno di poi</td>
+<td>Registrare previsioni prima dell'esito</td>
+</tr>
+<tr class="odd">
+<td>Eccesso di sicurezza</td>
+<td>Esplicitare incertezza</td>
+</tr>
+<tr class="even">
+<td>Effetto alone</td>
+<td>Valutare dimensioni separatamente</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="56-correlazione-e-causalità">5.6 Correlazione e causalità</h5>
+<p>A può causare B, B può causare A, C può influenzare entrambi;
+possibili anche coincidenze, relazioni reciproche e distorsioni.
+Valutare successione temporale, meccanismi, alternative e prove.</p>
+<h5 id="57-ipotesi-alternative">5.7 Ipotesi alternative</h5>
+<p>Candidatura senza risposta: requisiti non corrispondenti,
+presentazione debole, concorrenza, selezione sospesa, mancata
+visualizzazione, processo in corso. Verificare rispettivamente
+requisiti, curriculum, informazioni sui candidati, stato annuncio,
+ricezione e tempistiche. L'osservazione non dimostra una singola
+spiegazione.</p>
+<h5 id="58-calibrazione">5.8 Calibrazione</h5>
+<p>50%: esiti equiprobabili; 60–70%: prevalenza moderata; 80–90%: forte
+sostegno; 95%: incertezza limitata; 100%: certezza assoluta raramente
+giustificata. Percentuali soggettive non sono dati oggettivi.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 5 min recupero e caso, 8 studio, 12 applicazione, 5
+revisione. Ridotta: 2 min affermazione, 6 analisi, 2 conclusione. Per
+appuntamenti da 20 minuti: adattare proporzionalmente.</p>
+<h5 id="programmazione-effettiva-backup-53">Programmazione effettiva
+(backup 53)</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th style="text-align: right;">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>03/12/2026</td>
+<td>10:45–11:05</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="even">
+<td>09/12/2026</td>
+<td>14:15–14:45</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>16/12/2026</td>
+<td>14:40–15:10</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>17/12/2026</td>
+<td>15:05–15:35</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>23/12/2026</td>
+<td>14:25–14:55</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td>31/12/2026</td>
+<td>16:55–17:25</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td>07/01/2027</td>
+<td>10:45–11:05</td>
+<td style="text-align: right;">20</td>
+</tr>
+</tbody>
+</table></div>
+<p>Totale 7 sessioni, 190 minuti. Dal 4 dicembre: 6 sessioni, 170
+minuti.</p>
+<h5 id="percorso-indicativo">Percorso indicativo</h5>
+<p>9/12 fatti e inferenze; 16/12 evidenze; 17/12 fallacie; 23/12 bias e
+alternative; 31/12 causalità e probabilità; 7/1 caso integrato. Prima
+sessione: 5 min selezione, 5 distinzione, 8 premesse e prove, 7
+alternative, 5 conclusione.</p>
+<h4 class="mp-section" id="7-applicazione-pratica">7. Applicazione pratica</h4>
+<h5 id="71-analizzatore-delle-argomentazioni">7.1 Analizzatore delle
+argomentazioni</h5>
+<p>Campi: affermazione, premesse esplicite, presupposti impliciti,
+evidenze favorevoli, contrarie, informazioni mancanti, conclusione
+provvisoria. Copia Markdown. Prompt: esamina premesse non dimostrate,
+inferenze deboli, controargomentazioni e informazioni mancanti; non
+presumere che la conclusione sia errata.</p>
+<div class="mp-tool" data-b6="21-0" id="mp-b6-21-0"><h5>Analizzatore delle argomentazioni</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="72-matrice-delle-evidenze">7.2 Matrice delle evidenze</h5>
+<p>Tesi; righe con evidenza, fonte, direzione
+(favorevole/contraria/ambigua), qualità (da
+verificare/debole/moderata/forte). Aggiunta, eliminazione, conteggi per
+direzione, copia. Il conteggio non determina la solidità della tesi.</p>
+<div class="mp-tool" data-b6="21-1" id="mp-b6-21-1"><h5>Matrice delle evidenze</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="73-generatore-di-esercizi">7.3 Generatore di esercizi</h5>
+<p>Campi: competenza (fallacie, bias, evidenze, causalità,
+fatti/inferenze, alternative, probabilità, integrato); contesto
+(giornalismo, economia, quotidianità, scienza, sport, decisioni, misto);
+difficoltà base/intermedia/avanzata. Prompt: presenta un caso realistico
+e una domanda alla volta; non anticipare la soluzione; valuta il
+procedimento, spiega alternative e proponi un nuovo caso; includi
+ragionamenti corretti. Copia e avvio.</p>
+<div class="mp-tool" data-b6="21-2" id="mp-b6-21-2"><h5>Generatore di esercizi</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="74-laboratorio-delle-ipotesi">7.4 Laboratorio delle ipotesi</h5>
+<p>Osservazione iniziale; almeno due ipotesi con spiegazione, elementi
+favorevoli, contrari e informazioni necessarie per verificarla.
+Aggiunta/eliminazione e copia confronto.</p>
+<div class="mp-tool" data-b6="21-3" id="mp-b6-21-3"><h5>Laboratorio delle ipotesi</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="75-registro-delle-previsioni">7.5 Registro delle previsioni</h5>
+<p>Evento verificabile, probabilità iniziale 0–100%, scadenza, esito in
+attesa/1/0. Non modificare retroattivamente la probabilità. Brier =
+media di (p-o)^2, p in [0,1], o=1 se evento verificato, 0 altrimenti.
+Escludere previsioni irrisolte. 80% con esito positivo: 0,04; negativo:
+0,64. Mostrare numero di previsioni risolte e punteggio, copia registro.
+Campioni piccoli non consentono conclusioni robuste sulla
+calibrazione.</p>
+<div class="mp-tool" data-b6="21-4" id="mp-b6-21-4"><h5>Registro delle previsioni</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Repertori di fallacie e bias, casi significativi, matrici, ipotesi
+alternative, previsioni, conclusioni revisionate. Non conservare ogni
+esercizio.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>Valutare distinzione fatti/inferenze, analisi delle argomentazioni,
+evidenze, alternative, distorsioni, incertezza, revisione. Scala: non
+valutata; 0 assente; 1 guidata; 2 parziale; 3 autonoma; 4 trasferibile.
+Modello interattivo con sette selettori e copia valutazione. Scala
+personale non standardizzata, basata su prove effettive.</p>
+<div class="mp-tool" data-b6="21-5" id="mp-b6-21-5"><h5>Valutazione delle competenze</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Difficoltà</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Scetticismo indiscriminato</td>
+<td>Valutare prove favorevoli</td>
+</tr>
+<tr class="even">
+<td>Ricerca obbligata di fallacie</td>
+<td>Ammettere ragionamenti corretti</td>
+</tr>
+<tr class="odd">
+<td>Etichette senza dimostrazione</td>
+<td>Spiegare il passaggio problematico</td>
+</tr>
+<tr class="even">
+<td>Difesa della conclusione</td>
+<td>Definire condizioni di revisione</td>
+</tr>
+<tr class="odd">
+<td>Ipotesi considerate equivalenti</td>
+<td>Valutare sostegno empirico</td>
+</tr>
+<tr class="even">
+<td>Testimonianza sovrastimata</td>
+<td>Verificare rappresentatività</td>
+</tr>
+<tr class="odd">
+<td>Correlazione confusa con causa</td>
+<td>Cercare meccanismi e alternative</td>
+</tr>
+<tr class="even">
+<td>Analisi indefinita</td>
+<td>Definire limite temporale</td>
+</tr>
+<tr class="odd">
+<td>Incertezza</td>
+<td>Esplicitarla</td>
+</tr>
+<tr class="even">
+<td>Delega all'IA</td>
+<td>Verificare autonomamente</td>
+</tr>
+<tr class="odd">
+<td>Ruminazione</td>
+<td>Limitare ai fatti, ipotesi verificabili e azioni</td>
+</tr>
+<tr class="even">
+<td>Sessione saltata</td>
+<td>Nessun recupero automatico</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Ogni due settimane verificare applicazioni, errori ricorrenti e
+capacità da esercitare. Il 7 gennaio svolgere un caso integrato.
+Collegamenti: 01 applicazione giornalistica; 05 opportunità economiche;
+11 competenze professionali; 12 recupero conoscenze; 18 comprensione
+fenomeni; 19 apprendimento; 28 mercato; 30 rischi; 31 alternative
+creative; 32 ricerca e fonti; 33 dati; 48 regolazione emotiva. Non
+sostituisce competenze specialistiche, indagine documentale o
+terapia.</p>
+<p><strong>La solidità del giudizio non si misura nella capacità di
+difendere una conclusione, ma nella capacità di riconoscere quando
+occorre modificarla.</strong></p>
+<p>Nota: calendario ricostruito dal backup 53. Legenda originale non
+consultata; link non verificati online. Esempi, scale, strumenti e
+distribuzione sono proposte operative. Modelli statici, nessuna modifica
+agli HTML. Versione Markdown sintetizzata rispetto alla presentazione in
+chat.</p>
+</details><details class="mp-protocol" id="mp-protocol-31"><summary>31 · Creatività
+applicata</summary>
+<p>Versione 1.0 · Approvato, da sperimentare</p>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l'approvazione</h4>
+<p><strong>Obiettivo:</strong> generare idee originali, combinare
+conoscenze e trovare soluzioni alternative a problemi concreti.
+<strong>Metodo:</strong> pensiero divergente e convergente, tecniche
+creative, selezione e sperimentazione. <strong>Priorità:</strong>
+lavoro, nuove entrate, organizzazione e quotidianità.
+<strong>Risultato:</strong> repertorio di idee e metodi trasferibili.
+<strong>Principio:</strong> riconoscere possibilità escluse dagli
+approcci convenzionali.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>31</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Sperimentale</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Variabile</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Fine ciclo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Sviluppare fluidità, flessibilità, originalità, elaborazione e
+applicabilità. La creatività è una competenza trasversale, non
+esclusivamente commerciale.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Esempi già emersi: recupero di merce inutilizzata, memorabilia
+sportive, ricerche per creator, valorizzazione di materiali trascurati.
+Rendere ripetibile il procedimento di individuazione del valore e di
+collegamento tra soggetti.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li><a href="https://www.designkit.org/methods">IDEO Design Kit</a></li>
+<li><a href="https://dschool.stanford.edu/resources">Stanford
+d.school</a></li>
+<li><a href="https://www.designcouncil.org.uk/our-resources/the-double-diamond/">Design
+Council: Double Diamond</a></li>
+<li><a href="https://toolbox.hyperisland.com/">Hyper Island
+Toolbox</a></li>
+<li><a href="https://www.liberatingstructures.com/">Liberating
+Structures</a></li>
+<li><a href="https://excalidraw.com/">Excalidraw</a></li>
+<li><a href="https://app.diagrams.net/">diagrams.net</a></li>
+<li><a href="https://chatgpt.com/">ChatGPT</a> e My Day. Preferire
+risorse gratuite; generare autonomamente le prime alternative.</li>
+</ul>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Archivio: 01 Problemi e sfide; 02 Tecniche creative; 03 Idee grezze;
+04 Idee elaborate; 05 Esperimenti e risultati; 06 Combinazioni e
+analogie; Repertorio delle idee.md. Raccogliere problemi reali di
+lavoro, economia, organizzazione, apprendimento, quotidianità e svago.
+Creare cartelle solo quando utili.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-divergenza-e-convergenza">5.1 Divergenza e convergenza</h5>
+<p>Esplorare, definire, elaborare, selezionare (Double Diamond).
+Sospendere la valutazione durante la generazione; verificare vincoli e
+fattibilità durante la selezione.</p>
+<h5 id="52-riformulazione">5.2 Riformulazione</h5>
+<p>Trasformare «come trovare lavoro?» in «quali problemi posso risolvere
+per qualcuno disposto a pagarmi?». Chiedere in quali altri modi
+affrontare la sfida.</p>
+<h5 id="53-brainstorming">5.3 Brainstorming</h5>
+<p>Definire una sfida, generare indicativamente dieci alternative in
+cinque minuti, raggrupparle per categorie, esplorarne tre ulteriori,
+selezionare. Quantità non equivale a qualità.</p>
+<h5 id="54-scamper">5.4 SCAMPER</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Operazione</th>
+<th>Domanda</th>
+<th>Esempio ricerca documentale</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Substitute</td>
+<td>Sostituire?</td>
+<td>Creator anziché redazioni</td>
+</tr>
+<tr class="even">
+<td>Combine</td>
+<td>Combinare?</td>
+<td>Ricerca, verifica, fonti</td>
+</tr>
+<tr class="odd">
+<td>Adapt</td>
+<td>Adattare?</td>
+<td>Metodi giornalistici alla genealogia</td>
+</tr>
+<tr class="even">
+<td>Modify</td>
+<td>Modificare?</td>
+<td>Dossier circoscritti</td>
+</tr>
+<tr class="odd">
+<td>Put to another use</td>
+<td>Riutilizzare?</td>
+<td>Materiali autorizzati in prodotti informativi</td>
+</tr>
+<tr class="even">
+<td>Eliminate</td>
+<td>Eliminare?</td>
+<td>Attività accessorie</td>
+</tr>
+<tr class="odd">
+<td>Reverse/Rearrange</td>
+<td>Invertire?</td>
+<td>Proporre storie preventivamente</td>
+</tr>
+</tbody>
+</table></div>
+<h5 id="55-associazioni-forzate">5.5 Associazioni forzate</h5>
+<p>Combinare elementi distanti. Giornalismo + genealogia: archivi,
+fonti, verifica e narrazione possono generare un servizio di
+ricostruzione familiare.</p>
+<h5 id="56-analogie">5.6 Analogie</h5>
+<p>Identificare il principio trasferibile: biblioteche/catalogazione,
+logistica/riduzione passaggi, sport/progressione, investigazione/indizi,
+commercio/scarsità, industria/standardizzazione.</p>
+<h5 id="57-inversione">5.7 Inversione</h5>
+<p>Chiedersi come peggiorare il processo, quindi invertire le risposte:
+cercare ripetutamente le fonti → repertorio; interruzioni → ridurle;
+operazioni manuali → standardizzare; errori ricorrenti → controlli
+mirati.</p>
+<h5 id="58-matrice-combinatoria">5.8 Matrice combinatoria</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Destinatario</th>
+<th>Risorsa</th>
+<th>Servizio</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Creator</td>
+<td>Archivi digitali</td>
+<td>Ricerca documentale</td>
+</tr>
+<tr class="even">
+<td>Piccole aziende</td>
+<td>Merce inutilizzata</td>
+<td>Intermediazione</td>
+</tr>
+<tr class="odd">
+<td>Collezionisti</td>
+<td>Contatti professionali</td>
+<td>Reperimento</td>
+</tr>
+<tr class="even">
+<td>Famiglie</td>
+<td>Fonti storiche</td>
+<td>Ricostruzione narrativa</td>
+</tr>
+<tr class="odd">
+<td>Editori</td>
+<td>Dati pubblici</td>
+<td>Elaborazione informativa</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ricombinare liberamente le colonne: 125 combinazioni teoriche.</p>
+<h5 id="59-selezione">5.9 Selezione</h5>
+<p>Valutare originalità, utilità, fattibilità, sperimentabilità,
+trasferibilità. Conservare anche idee non immediatamente
+realizzabili.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 4 min definizione, 6 tecnica, 10 generazione, 7 selezione,
+3 conservazione. Ridotta: 1+6+2+1 minuti.</p>
+<h5 id="61-programmazione-effettiva-backup-53">6.1 Programmazione
+effettiva (backup 53)</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>16/12/2026</td>
+<td>16:20–16:50</td>
+<td>30 min</td>
+</tr>
+<tr class="even">
+<td>29/12/2026</td>
+<td>12:15–12:45</td>
+<td>30 min</td>
+</tr>
+<tr class="odd">
+<td>05/01/2027</td>
+<td>12:15–12:45</td>
+<td>30 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tre appuntamenti non ricorrenti, 90 minuti complessivi, tutti
+futuri.</p>
+<h5 id="62-percorso">6.2 Percorso</h5>
+<p>16 dicembre: riformulazione e brainstorming. 29 dicembre: SCAMPER e
+associazioni. 5 gennaio: matrice combinatoria, selezione e
+revisione.</p>
+<h5 id="63-prima-sessione">6.3 Prima sessione</h5>
+<p>0–4 selezionare problema; 4–8 riformulare tre volte; 8–18 generare
+autonomamente; 18–23 esplorare categorie con IA; 23–27 selezionare;
+27–30 conservare.</p>
+<h4 class="mp-section" id="7-applicazione-pratica-specifiche-degli-strumenti">7.
+Applicazione pratica: specifiche degli strumenti</h4>
+<h5 id="71-laboratorio-scamper">7.1 Laboratorio SCAMPER</h5>
+<p>Input: elemento e sette risposte, una per operazione. Contatore
+risposte compilate. Esportazione Markdown. Prompt: applica SCAMPER
+all'elemento e alle elaborazioni inserite; proponi trasformazioni
+ulteriori senza duplicati, distinguendo intuizione e fattibilità.</p>
+<div class="mp-tool" data-b6="31-0" id="mp-b6-31-0"><h5>Laboratorio SCAMPER</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="72-associazioni-forzate">7.2 Associazioni forzate</h5>
+<p>Input elemento A, elemento B selezionabile o personalizzato,
+caratteristiche trasferibili, idea risultante. Repertorio: biblioteca,
+mercatino, museo, archivio, cinema, logistica, calcio, genealogia,
+turismo, assicurazioni, riparazioni, giornalismo, agricoltura,
+videogiochi, collezionismo, istruzione, trasporti, restauro,
+artigianato, fotografia. Pulsante elemento successivo, copia,
+approfondimento IA.</p>
+<div class="mp-tool" data-b6="31-1" id="mp-b6-31-1"><h5>Associazioni forzate</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="73-matrice-combinatoria">7.3 Matrice combinatoria</h5>
+<p>Tre liste modificabili, un elemento per riga; numero combinazioni =
+prodotto delle lunghezze. Enumerazione delle combinazioni, pulsanti
+successiva e salta, conserva senza duplicati, elimina, copia. Default:
+tabella 5.8.</p>
+<div class="mp-tool" data-b6="31-2" id="mp-b6-31-2"><h5>Matrice combinatoria</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="74-generatore-di-sfide">7.4 Generatore di sfide</h5>
+<p>Campi: sfida, tecnica, vincoli, numero alternative (5/10/15/20).
+Prompt: guidami nella generazione autonoma delle alternative usando la
+tecnica scelta e rispettando i vincoli. Inizia con stimoli senza
+anticipare tutte le soluzioni; poi esplora categorie trascurate. Separa
+generazione, elaborazione e fattibilità. Copia e avvio IA.</p>
+<div class="mp-tool" data-b6="31-3" id="mp-b6-31-3"><h5>Generatore di sfide</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="75-matrice-di-valutazione">7.5 Matrice di valutazione</h5>
+<p>Due idee, cinque criteri della sezione 5.9, scala 1–5, somma 5–25 per
+idea, confronto e copia. Pesi equivalenti; vincoli inderogabili non
+compensabili.</p>
+<div class="mp-tool" data-b6="31-4" id="mp-b6-31-4"><h5>Matrice di valutazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="76-scheda-esperimento">7.6 Scheda esperimento</h5>
+<ul>
+<li>Idea:</li>
+<li>Problema affrontato:</li>
+<li>Destinatario o contesto:</li>
+<li>Meccanismo:</li>
+<li>Ipotesi da verificare:</li>
+<li>Esperimento minimo:</li>
+<li>Risorse:</li>
+<li>Criterio di riuscita:</li>
+<li>Esito e prossima operazione: Esportazione Markdown. Trasferire la
+realizzazione all'attività competente.</li>
+</ul>
+<div class="mp-tool" data-b6="31-5" id="mp-b6-31-5"><h5>Scheda esperimento</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Sfide, idee grezze significative, combinazioni, idee elaborate,
+tecniche efficaci, schede esperimenti e risultati. Stati: grezza, da
+elaborare, da sperimentare, archiviata. Non archiviare
+indiscriminatamente.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>Strumento 7: valutazione di fluidità, varietà, originalità,
+riformulazione, elaborazione e applicabilità. Scala: non valutata, 0
+assente, 1 guidata, 2 parziale, 3 autonoma, 4 trasferibile. Copia
+valutazione. Scala non standardizzata. Primo ciclo utile se individua
+una tecnica efficace, alternative di categorie diverse e almeno una
+proposta verificabile.</p>
+<div class="mp-tool" data-b6="31-6" id="mp-b6-31-6"><h5>Valutazione creativa</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Difficoltà</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mancanza di idee</td>
+<td>Stimoli e associazioni</td>
+</tr>
+<tr class="even">
+<td>Idee simili</td>
+<td>Cambiare categoria</td>
+</tr>
+<tr class="odd">
+<td>Valutazione prematura</td>
+<td>Separare le fasi</td>
+</tr>
+<tr class="even">
+<td>Idee astratte</td>
+<td>Definire problema e destinatario</td>
+</tr>
+<tr class="odd">
+<td>Vincoli rigidi</td>
+<td>Sospenderli durante esplorazione</td>
+</tr>
+<tr class="even">
+<td>Idee irrealizzabili</td>
+<td>Test minimo</td>
+</tr>
+<tr class="odd">
+<td>Accumulo</td>
+<td>Selezionare</td>
+</tr>
+<tr class="even">
+<td>Dipendenza IA</td>
+<td>Generare autonomamente</td>
+</tr>
+<tr class="odd">
+<td>Originalità fine a se stessa</td>
+<td>Valutare utilità</td>
+</tr>
+<tr class="even">
+<td>Ripetitività</td>
+<td>Alternare tecniche</td>
+</tr>
+<tr class="odd">
+<td>Nessun risultato immediato</td>
+<td>Conservare spunti</td>
+</tr>
+<tr class="even">
+<td>Sessione saltata</td>
+<td>Nessun recupero automatico</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Il 5 gennaio valutare tecniche, difficoltà e proposte trasferibili.
+Nel ciclo successivo privilegiare i metodi efficaci e sperimentarne
+altri. Collegamenti: 02 e 03 applicazioni editoriali; 05 validazione
+economica; 18 conoscenze; 21 valutazione critica; 23 realizzazione
+progetti; 28 mercato; 34 comunicazione persuasiva; 35 narrativa; 51
+procedure; 52 possibilità personali; 60 esplorazione libera. Il
+protocollo 31 allena il procedimento creativo, senza duplicare le
+applicazioni.</p>
+<p><strong>Non attendere che arrivi un'idea. Costruire le condizioni
+affinché possano emergere alternative.</strong></p>
+<p>Nota: calendario verificato sul backup 53. Risorse non verificate
+online; legenda originale non consultata. Strumenti descritti
+staticamente, campi temporanei da esportare. App e archivio HTML
+invariati. Versione sintetizzata del protocollo presentato in chat.</p>
+</details><details class="mp-protocol" id="mp-protocol-32"><summary>32
+· Metodi di ricerca e archiviazione</summary>
+<p>Versione 1.0 · Approvato, da sperimentare</p>
+<h4 class="mp-section" id="sintesi-estrema">Sintesi estrema</h4>
+<p>Obiettivo: reperire, verificare, organizzare, conservare e recuperare
+informazioni. Metodo: definire la domanda, costruire interrogazioni,
+selezionare e verificare fonti, classificare materiali e verificarne la
+recuperabilità. Priorità: giornalismo, genealogia, documentazione
+professionale, conoscenze e opportunità economiche. Principio: una
+ricerca termina quando l'informazione è verificabile, recuperabile e
+riutilizzabile.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>32</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa con applicazione pratica</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Quindicinale</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Fine ciclo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Sviluppare autonomia nell'intero ciclo informativo: domanda,
+individuazione delle fonti, reperimento, verifica, classificazione,
+conservazione, recupero. Migliorare precisione, profondità, selezione,
+tracciabilità, riproducibilità e recuperabilità.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Trasferire le capacità di ricerca giornalistica (comunicati,
+fotografie ufficiali, interviste, storia e specifiche tecniche) a
+genealogia, economia, collezionismo, apprendimento e quotidianità. Non è
+disponibile una misurazione iniziale sistematica dei tempi.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li><a href="https://www.google.com/">Google</a>, <a href="https://www.google.com/advanced_search">Ricerca avanzata</a>, <a href="https://www.bing.com/">Bing</a>: ricerca generalista.</li>
+<li><a href="https://scholar.google.com/">Google Scholar</a>, <a href="https://openalex.org/">OpenAlex</a>, <a href="https://search.crossref.org/">Crossref</a>: letteratura e
+riferimenti.</li>
+<li><a href="https://archive.org/">Internet Archive</a>, <a href="https://web.archive.org/">Wayback Machine</a>: materiali e pagine
+storiche.</li>
+<li><a href="https://lens.google/">Google Lens</a>, <a href="https://tineye.com/">TinEye</a>: ricerca visiva e inversa.</li>
+<li><a href="https://antenati.cultura.gov.it/">Antenati</a>, <a href="https://www.familysearch.org/">FamilySearch</a>: genealogia.</li>
+<li><a href="https://www.europeana.eu/it">Europeana</a>, <a href="https://www.internetculturale.it/">Internet Culturale</a>, <a href="https://opac.sbn.it/">OPAC SBN</a>: patrimonio culturale e
+bibliografico.</li>
+<li><a href="https://www.normattiva.it/">Normattiva</a>, <a href="https://eur-lex.europa.eu/">EUR-Lex</a>: legislazione.</li>
+<li><a href="https://www.istat.it/">ISTAT</a>, <a href="https://ec.europa.eu/eurostat/">Eurostat</a>, <a href="https://www.dati.gov.it/">Dati.gov.it</a>: dati pubblici.</li>
+<li><a href="https://www.zotero.org/">Zotero</a>, <a href="https://www.zotero.org/download/">Connector</a>, <a href="https://obsidian.md/">Obsidian</a>, <a href="https://drive.google.com/">Drive</a>, <a href="https://sheets.google.com/">Fogli</a>, <a href="https://chatgpt.com/">ChatGPT</a>: organizzazione ed elaborazione.
+Scegliere un sistema principale; evitare duplicazioni e acquisti non
+necessari.</li>
+</ul>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 32: 01 Metodi e procedure; 02 Repertorio delle fonti; 03
+Ricerche in corso; 04 Ricerche completate; 05 Modelli riutilizzabili; 06
+Esercizi e verifiche; Indice delle risorse documentali.md. Gli archivi
+specialistici rimangono nelle collocazioni originali.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-domanda">5.1 Domanda</h5>
+<p>Definire obiettivo, perimetro, evidenza richiesta, vincoli, risultato
+e criterio di arresto. Circoscrivere persone, luoghi, periodi e
+documenti.</p>
+<h5 id="52-operatori">5.2 Operatori</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Operatore</th>
+<th>Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Virgolette</td>
+<td>Espressione esatta</td>
+</tr>
+<tr class="even">
+<td>site:</td>
+<td>Dominio</td>
+</tr>
+<tr class="odd">
+<td>filetype:</td>
+<td>Formato</td>
+</tr>
+<tr class="even">
+<td>-</td>
+<td>Esclusione</td>
+</tr>
+<tr class="odd">
+<td>OR</td>
+<td>Alternative</td>
+</tr>
+<tr class="even">
+<td>intitle:</td>
+<td>Termine nel titolo</td>
+</tr>
+<tr class="odd">
+<td>before:</td>
+<td>Limite temporale superiore</td>
+</tr>
+<tr class="even">
+<td>after:</td>
+<td>Limite temporale inferiore</td>
+</tr>
+</tbody>
+</table></div>
+<p>Combinare gli operatori, tenendo conto dei limiti del motore.</p>
+<h5 id="53-espansione">5.3 Espansione</h5>
+<p>Sinonimi, altre lingue, nomi alternativi, date, archivi storici,
+domini specifici. Utilizzare la lingua locale.</p>
+<h5 id="54-fonte-originaria">5.4 Fonte originaria</h5>
+<p>Primaria: documento originale; secondaria: analisi e ricostruzione;
+terziaria: repertorio. Una fonte primaria non è necessariamente
+attendibile. Più articoli derivati dalla stessa fonte non costituiscono
+conferme indipendenti.</p>
+<h5 id="55-tecniche">5.5 Tecniche</h5>
+<p>Ricerca retrospettiva e prospettica delle citazioni; per entità;
+cronologica; multilingue; per dominio; inversa; archivistica. Combinare
+tecniche quando la ricerca generalista non basta.</p>
+<h5 id="56-immagini">5.6 Immagini</h5>
+<p>Verificare soggetto, provenienza, data, contesto e diritti. La
+pubblicazione online non autorizza il riutilizzo. Registrare crediti e
+restrizioni.</p>
+<h5 id="57-conservazione">5.7 Conservazione</h5>
+<p>Registrare titolo, autore, data, URL, consultazione, estratto,
+localizzatore, attendibilità e diritti. Conservare copie solo quando
+consentito.</p>
+<h5 id="58-nomenclatura">5.8 Nomenclatura</h5>
+<p><code>AAAA-MM-GG_argomento_tipo_fonte_v01.ext</code>. Usare la data
+del documento o indicare nei metadati che si tratta della data di
+acquisizione. Esempio:
+<code>2026-11-25_ferrari-296_comunicato_ferrari.pdf</code>.</p>
+<h5 id="59-classificazione">5.9 Classificazione</h5>
+<p>Cartella principale per progetto, metadati per provenienza e data,
+tag trasversali. Evitare gerarchie inutilmente profonde.</p>
+<h5 id="510-arresto">5.10 Arresto</h5>
+<p>Interrompere quando le evidenze sono sufficienti, le nuove ricerche
+non aggiungono elementi o il costo supera il beneficio. Esiti:
+confermato, parzialmente confermato, non verificato, contraddetto.
+L'assenza di risultati non dimostra inesistenza.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 4 min domanda, 6 tecnica, 12 applicazione, 5 verifica e
+archivio, 3 revisione. Ridotta: 1 domanda, 5 ricerca, 3 verifica e
+conservazione, 1 prossima operazione.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th style="text-align: right;">Durata</th>
+<th>Percorso indicativo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>09/12/2026</td>
+<td>12:15–12:45</td>
+<td style="text-align: right;">30</td>
+<td>Ricerca avanzata</td>
+</tr>
+<tr class="even">
+<td>23/12/2026</td>
+<td>12:15–12:45</td>
+<td style="text-align: right;">30</td>
+<td>Fonti originarie e archivi</td>
+</tr>
+<tr class="odd">
+<td>06/01/2027</td>
+<td>12:15–12:45</td>
+<td style="text-align: right;">30</td>
+<td>Classificazione e recupero</td>
+</tr>
+</tbody>
+</table></div>
+<p>Totale 90 minuti, tutti futuri al 3 dicembre. Backup 53, appuntamenti
+individuali. Prima sessione: 0–4 documento difficile; 4–10
+interrogazioni alternative; 10–22 sperimentazione; 22–27 verifica; 27–30
+conservazione della strategia.</p>
+<h4 class="mp-section" id="7-applicazione-pratica--specifiche-dei-moduli">7. Applicazione
+pratica — specifiche dei moduli</h4>
+<h5 id="71-generatore-interrogazioni">7.1 Generatore interrogazioni</h5>
+<p>Campi: parole chiave, frase esatta, dominio, formato, esclusioni
+separate da virgole, date after/before. Comporre query con operatori,
+copia e apertura Google con query URL-encoded.</p>
+<div class="mp-tool" data-b6="32-0" id="mp-b6-32-0"><h5>Generatore interrogazioni</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="72-repertorio-fonti">7.2 Repertorio fonti</h5>
+<p>Campi: titolo, autore/ente, URL, data pubblicazione, consultazione,
+informazione rilevante, localizzatore, diritti, tipologia
+primaria/secondaria/terziaria, stato verifica. Aggiunta, rimozione,
+apertura URL HTTP(S), esportazione testuale. Stato temporaneo.</p>
+<div class="mp-tool" data-b6="32-1" id="mp-b6-32-1"><h5>Repertorio fonti</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="73-generatore-strategie">7.3 Generatore strategie</h5>
+<p>Campi: obiettivo, tipologia (giornalistica, genealogica, storica,
+scientifica, commerciale, normativa, iconografica, generale), perimetro,
+informazioni disponibili, minuti (10/30/60/120). Prompt: Progetta una
+strategia documentale per [obiettivo], tipologia [tipo], perimetro
+[perimetro], informazioni [note], tempo [minuti]. Individua fonti
+primarie, archivi specialistici, interrogazioni avanzate multilingue e
+alternative. Ordina per efficacia attesa. Distingui risorse verificate
+da piste ipotetiche. Non inventare documenti, citazioni o collegamenti.
+Indica documentazione e criterio di arresto. Copia e apertura
+ChatGPT.</p>
+<div class="mp-tool" data-b6="32-2" id="mp-b6-32-2"><h5>Generatore strategie</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="74-nomenclatura">7.4 Nomenclatura</h5>
+<p>Campi data, argomento, tipo, fonte, versione facoltativa, estensione.
+Normalizzare in minuscolo, rimuovere diacritici, sostituire separatori
+con trattini, unire campi non vuoti con underscore, aggiungere
+estensione. Copia nome; nessuna rinomina automatica.</p>
+<div class="mp-tool" data-b6="32-3" id="mp-b6-32-3"><h5>Nomenclatura</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="75-registro-interrogazioni">7.5 Registro interrogazioni</h5>
+<p>Campi interrogazione, motore/archivio, esito utile/parziale/inutile,
+risultato o prossima pista. Aggiunta, rimozione, conteggi per esito,
+esportazione.</p>
+<div class="mp-tool" data-b6="32-4" id="mp-b6-32-4"><h5>Registro interrogazioni</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="76-provenienza">7.6 Provenienza</h5>
+<p>Documento; otto controlli: fonte originaria, autore, data, contesto,
+integrità, conferme indipendenti, riferimento preciso, condizioni d'uso.
+Stati da verificare/verificato/non applicabile. Conteggio verificati su
+applicabili, copia. Non certifica autenticità.</p>
+<div class="mp-tool" data-b6="32-5" id="mp-b6-32-5"><h5>Provenienza</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="77-tempo-di-recupero">7.7 Tempo di recupero</h5>
+<p>Input: minuti prima A, dopo B, recuperi settimanali F, configurazione
+C; tutti non negativi. Risparmio settimanale=(A-B)<em>F; ore
+annualizzate=risparmio</em>52/60; riduzione percentuale=(A-B)/A*100 se
+A&gt;0; recupero configurazione=C/risparmio se positivo. Esempio A=8 B=2
+F=10 C=60: 60 min/settimana, 52 ore/anno, 75%, 1 settimana. Non
+comprende manutenzione.</p>
+<div class="mp-tool" data-b6="32-6" id="mp-b6-32-6"><h5>Tempo di recupero</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Repertorio fonti, strategie efficaci, interrogazioni significative,
+schede, nomenclatura, indici, tag, documenti consentiti e verifiche. Non
+conservare indiscriminatamente.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>Precisione, profondità, tracciabilità, riproducibilità,
+recuperabilità e sostenibilità. Modulo 8: test di recupero di cinque
+documenti; per ciascuno stato recuperato/non recuperato e secondi
+impiegati; conteggio recuperati e media dei tempi validi dei recuperati;
+copia. Ripetere con documenti comparabili.</p>
+<div class="mp-tool" data-b6="32-7" id="mp-b6-32-7"><h5>Test di recupero</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Difficoltà</th>
+<th>Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Nessun risultato</td>
+<td>Cambiare termini, lingua, dominio</td>
+</tr>
+<tr class="even">
+<td>Troppi risultati</td>
+<td>Circoscrivere</td>
+</tr>
+<tr class="odd">
+<td>Fonte irreperibile</td>
+<td>Citazioni e archivi</td>
+</tr>
+<tr class="even">
+<td>Pagina rimossa</td>
+<td>Versioni archiviate</td>
+</tr>
+<tr class="odd">
+<td>Paywall</td>
+<td>Accesso aperto o biblioteche</td>
+</tr>
+<tr class="even">
+<td>Discordanze</td>
+<td>Origine e cronologia</td>
+</tr>
+<tr class="odd">
+<td>Foto senza attribuzione</td>
+<td>Ricerca inversa</td>
+</tr>
+<tr class="even">
+<td>Diritti incerti</td>
+<td>Non presumere autorizzazione</td>
+</tr>
+<tr class="odd">
+<td>Duplicati</td>
+<td>Copia principale</td>
+</tr>
+<tr class="even">
+<td>Classificazione complessa</td>
+<td>Ridurre categorie</td>
+</tr>
+<tr class="odd">
+<td>Recupero difficile</td>
+<td>Nomi e metadati</td>
+</tr>
+<tr class="even">
+<td>Accumulo</td>
+<td>Selezionare materiali</td>
+</tr>
+<tr class="odd">
+<td>Dati riservati</td>
+<td>Limitare accessi e condivisione</td>
+</tr>
+<tr class="even">
+<td>IA inventa risultati</td>
+<td>Aprire e verificare fonti</td>
+</tr>
+<tr class="odd">
+<td>Sessione saltata</td>
+<td>Nessun recupero automatico</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non inserire dati personali, credenziali o documenti riservati
+nell'HTML pubblico.</p>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Il 6 gennaio verificare tecniche, archivi e tempi di recupero. Nel
+prossimo ciclo valutare banche dati, OCR, bibliografia avanzata,
+automazione e metadati in base alle esigenze. Collegamenti: 01
+giornalismo; 02 VIP; 03 fotonotizie; 05 entrate e genealogia; 17
+strumenti digitali; 18 elaborazione conoscenze; 21 evidenze; 25
+sicurezza; 28 mercato; 33 dati; 50 organizzazione digitale; 51
+procedure; 57 memoria autobiografica; 58 documenti personali. Il 32
+insegna il metodo, 50 e 58 intervengono sui materiali posseduti.</p>
+<p><strong>Un'informazione irreperibile quando serve perde gran parte
+del suo valore operativo.</strong></p>
+<p>Nota: calendario verificato sul backup 53; legenda originale non
+consultata; link non verificati online; modelli statici sintetizzati,
+moduli da integrare dopo approvazione del blocco. Nessuna modifica agli
+HTML.</p>
+</details><details class="mp-protocol" id="mp-protocol-33"><summary>33 · Analisi dei
+dati</summary>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l'approvazione</h4>
+<p><strong>Obiettivo:</strong> raccogliere, organizzare, elaborare e
+interpretare informazioni quantitative per produrre conoscenze e
+decisioni motivate.</p>
+<p><strong>Metodo:</strong> statistica descrittiva, fogli di calcolo,
+visualizzazione e analisi di dataset reali.</p>
+<p><strong>Priorità:</strong> prestazioni professionali, opportunità
+economiche, statistiche pubbliche e attività personali.</p>
+<p><strong>Strumenti:</strong> Google Fogli, Excel, Calc, banche dati,
+formule, tabelle pivot, grafici e IA.</p>
+<p><strong>Risultato:</strong> autonomia nell'elaborazione quantitativa
+e nella costruzione di report.</p>
+<p><strong>Principio fondamentale:</strong> il valore dell'analisi
+dipende dalla domanda, dalla qualità dei dati e dalla correttezza delle
+conclusioni.</p>
+<h4 class="mp-section" id="protocollo-integrale">Protocollo integrale</h4>
+<p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>33</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Apprendimento</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Formativa con applicazione pratica</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Settimanale dal 23 dicembre</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="odd">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Al termine del ciclo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="1-risultato-atteso">1. Risultato atteso</h4>
+<p>Domanda → acquisizione → pulizia → elaborazione → visualizzazione →
+interpretazione → decisione. Sviluppare preparazione dei dati, calcolo,
+confronto, visualizzazione, interpretazione e comunicazione. L'obiettivo
+iniziale è una competenza quantitativa trasversale, non la
+specializzazione professionale.</p>
+<h4 class="mp-section" id="2-condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Contesti applicativi: rendimento editoriale, candidature e risposte,
+vendite e margini, opportunità economiche, finanze, distribuzione
+temporale di My Day, quiz e statistiche pubbliche. Partire da
+informazioni familiari. Competenze iniziali non ancora valutate
+sistematicamente.</p>
+<h4 class="mp-section" id="3-strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li><a href="https://sheets.google.com/">Google Fogli</a>, <a href="https://www.microsoft365.com/">Excel per il web</a>, <a href="https://www.libreoffice.org/discover/calc/">LibreOffice Calc</a>:
+elaborazione.</li>
+<li><a href="https://www.datawrapper.de/">Datawrapper</a>, <a href="https://flourish.studio/">Flourish</a>: visualizzazione.</li>
+<li><a href="https://colab.research.google.com/">Google Colab</a>, <a href="https://chatgpt.com/">ChatGPT</a>: programmazione e supporto.</li>
+<li><a href="https://www.khanacademy.org/math/statistics-probability">Khan
+Academy</a>, <a href="https://support.google.com/docs/topic/9054603?hl=it">Guida Google
+Fogli</a>, <a href="https://support.microsoft.com/it-it/excel">Guida
+Excel</a>, <a href="https://seeing-theory.brown.edu/">Seeing Theory</a>,
+<a href="https://www.kaggle.com/learn">Kaggle Learn</a>, <a href="https://datacarpentry.org/lessons/">Data Carpentry</a>:
+formazione.</li>
+<li><a href="https://www.istat.it/">ISTAT</a>, <a href="https://ec.europa.eu/eurostat/">Eurostat</a>, <a href="https://ourworldindata.org/">Our World in Data</a>, <a href="https://data.worldbank.org/">World Bank Open Data</a>, <a href="https://www.dati.gov.it/">Dati.gov.it</a>, <a href="https://opendata.aci.it/">ACI Open Data</a>, backup My Day:
+dataset.</li>
+</ul>
+<p>Iniziare dai fogli di calcolo. Introdurre Python quando utile. Non
+pubblicare dati riservati; verificare condizioni di trattamento e
+condivisione.</p>
+<h4 class="mp-section" id="4-preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartelle: 01 Statistica e concetti; 02 Dataset originali; 03 Dataset
+elaborati; 04 Esercizi e analisi; 05 Grafici e report; 06 Formule e
+modelli riutilizzabili; Dizionario dei dati.md.</p>
+<p>Foglio iniziale: Dati originali, Dati elaborati, Analisi, Report.
+Conservare separatamente gli originali.</p>
+<h4 class="mp-section" id="5-percorso-operativo">5. Percorso operativo</h4>
+<h5 id="51-domanda-quantitativa">5.1 Domanda quantitativa</h5>
+<p>Definire unità di osservazione, periodo, variabili e risultato.
+Esempi: mediana delle views per categoria; margine netto medio per
+vendita; tasso di risposta alle candidature; quota del tempo programmato
+per apprendimento; accuratezza dei quiz a difficoltà comparabile.</p>
+<h5 id="52-strutturazione">5.2 Strutturazione</h5>
+<p>Una riga per osservazione, una colonna per variabile, un valore per
+cella.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>ID</th>
+<th>Categoria</th>
+<th style="text-align: right;">Views</th>
+<th style="text-align: right;">Compenso EUR</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A01</td>
+<td>News</td>
+<td style="text-align: right;">12000</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td>A02</td>
+<td>Auto dei VIP</td>
+<td style="text-align: right;">35000</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td>A03</td>
+<td>Fotonotizia</td>
+<td style="text-align: right;">24000</td>
+<td style="text-align: right;">22</td>
+</tr>
+<tr class="even">
+<td>A04</td>
+<td>News</td>
+<td style="text-align: right;">8000</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="odd">
+<td>A05</td>
+<td>Auto dei VIP</td>
+<td style="text-align: right;">42000</td>
+<td style="text-align: right;">10</td>
+</tr>
+</tbody>
+</table></div>
+<p>Dataset inventato a scopo didattico.</p>
+<h5 id="53-variabili">5.3 Variabili</h5>
+<p>Nominali (categoria), ordinali (soddisfazione), discrete (vendite),
+continue (tempo), temporali (data), binarie (risposta sì/no).</p>
+<h5 id="54-pulizia">5.4 Pulizia</h5>
+<p>Controllare duplicati, identificativi, valori mancanti, formati,
+unità, categorie, anomalie e trascrizioni. Mancante non significa zero;
+anomalo non significa errato. Documentare le trasformazioni.</p>
+<h5 id="55-statistica-descrittiva">5.5 Statistica descrittiva</h5>
+<p>Somma, media, mediana, moda, minimo, massimo, intervallo, quartili,
+deviazione standard. Esempio: 8000, 10000, 12000, 14000, 156000; media
+40000, mediana 12000. Scegliere l'indicatore secondo la domanda.</p>
+<h5 id="56-percentuali">5.6 Percentuali</h5>
+<p>Incidenza = parte/totale × 100. Variazione relativa = (finale −
+iniziale)/iniziale × 100, se la base è appropriata e non nulla.
+Differenza in punti percentuali = percentuale finale − iniziale. Dal 10%
+al 15%: +5 punti, +50% relativo.</p>
+<h5 id="57-formule">5.7 Formule</h5>
+<p>SUM, AVERAGE, MEDIAN, COUNT, COUNTA, COUNTIF, SUMIF, AVERAGEIF, MIN,
+MAX, IF, IFERROR, FILTER, SORT, STDEV.S, CORREL. Nomi e separatori
+dipendono dalla lingua del programma.</p>
+<h5 id="58-tabelle-pivot">5.8 Tabelle pivot</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Categoria</th>
+<th style="text-align: right;">Articoli</th>
+<th style="text-align: right;">Views totali</th>
+<th style="text-align: right;">Views medie</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>News</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">20000</td>
+<td style="text-align: right;">10000</td>
+</tr>
+<tr class="even">
+<td>Auto dei VIP</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">77000</td>
+<td style="text-align: right;">38500</td>
+</tr>
+<tr class="odd">
+<td>Fotonotizia</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">24000</td>
+<td style="text-align: right;">24000</td>
+</tr>
+<tr class="even">
+<td>Totale</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">121000</td>
+<td style="text-align: right;">24200</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cinque osservazioni non consentono generalizzazioni robuste.</p>
+<h5 id="59-grafici">5.9 Grafici</h5>
+<p>Barre per categorie, linee per evoluzione temporale, istogrammi per
+distribuzioni, dispersione per relazioni quantitative. Evitare scale
+ingannevoli e decorazioni tridimensionali.</p>
+<h5 id="510-correlazione-e-rappresentatività">5.10 Correlazione e
+rappresentatività</h5>
+<p>Pearson varia da −1 a +1; correlazione non implica causalità e zero
+non esclude relazioni non lineari. Verificare campione, selezione,
+periodo, distorsioni e variabili omesse.</p>
+<h5 id="511-conclusioni">5.11 Conclusioni</h5>
+<p>Domanda, dataset, metodo, risultato, interpretazione, limiti,
+applicazione. Non attribuire ai dati precisione superiore alla loro
+qualità.</p>
+<h4 class="mp-section" id="6-struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: domanda 4 min, studio 8, elaborazione 12, interpretazione
+4, conservazione 2. Ridotta: domanda 1, elaborazione 6, interpretazione
+2, conservazione 1.</p>
+<h5 id="programmazione-effettiva-backup-53">Programmazione effettiva
+(backup 53)</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th style="text-align: right;">Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>23/12/2026</td>
+<td>10:35–11:05</td>
+<td style="text-align: right;">30 min</td>
+</tr>
+<tr class="even">
+<td>30/12/2026</td>
+<td>10:35–11:05</td>
+<td style="text-align: right;">30 min</td>
+</tr>
+<tr class="odd">
+<td>06/01/2027</td>
+<td>10:35–11:05</td>
+<td style="text-align: right;">30 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tre sessioni, 90 minuti, tutte future al 3 dicembre. Ricorrenza
+settimanale dal 23 dicembre al 6 gennaio, senza esclusioni. Prima
+sessione: strutturazione e pulizia; seconda: statistica e confronti;
+terza: grafici e report. Prima sessione dettagliata: 0–4 dataset, 4–8
+struttura, 8–15 controlli, 15–24 formule, 24–28 interpretazione, 28–30
+conservazione. Nel backup distinguere record e occorrenze.</p>
+<h4 class="mp-section" id="7-applicazione-pratica-specifiche-dei-moduli">7. Applicazione
+pratica: specifiche dei moduli</h4>
+<h5 id="71-statistica-descrittiva">7.1 Statistica descrittiva</h5>
+<p>Input numerici uno per riga, decimali con punto o virgola, nessun
+separatore delle migliaia. Validare tutti i valori. Output: n, somma,
+media, mediana, minimo, massimo, intervallo, deviazione standard
+campionaria (N/D per n&lt;2), grafico ordinato, copia risultati. Esempio
+iniziale 8000, 10000, 12000, 14000, 156000. Per valori negativi usare
+asse zero e scala coerente.</p>
+<div class="mp-tool" data-b6="33-0" id="mp-b6-33-0"><h5>Statistica descrittiva</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="72-variazioni-percentuali">7.2 Variazioni percentuali</h5>
+<p>Input iniziale e finale, modalità valori o percentuali (0–100).
+Output differenza assoluta o punti percentuali e variazione relativa per
+base positiva; altrimenti N/D. Grafico comparativo con segni espliciti.
+Esempi 10000→15000 e 10→15%.</p>
+<div class="mp-tool" data-b6="33-1" id="mp-b6-33-1"><h5>Variazioni percentuali</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="73-indicatori-professionali">7.3 Indicatori professionali</h5>
+<p>Input articoli, views, compensi, ore. Output views/articolo,
+compenso/articolo, compenso/ora, views/ora, articoli/ora, compenso per
+1000 views. Gestire denominatori nulli e valori non validi. Copia
+indicatori. Esempio 156 articoli, 3100000 views, 1560 EUR, 100 ore:
+ultimi due valori ipotetici, non dati accertati. Per HTML pubblico
+preferire valori interamente sintetici. Rapporto compenso/views non
+equivale a tariffa contrattuale.</p>
+<div class="mp-tool" data-b6="33-2" id="mp-b6-33-2"><h5>Indicatori professionali</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="74-correlazione">7.4 Correlazione</h5>
+<p>Input coppie X;Y una per riga, validare almeno due coppie. Grafico a
+dispersione con assi numerici. Pearson = somma dei prodotti degli scarti
+/ radice del prodotto delle somme degli scarti quadratici; N/D per
+varianza nulla. Output n, r e scala −1/+1. Esempio 1;12, 2;19, 3;17,
+4;29, 5;25, 6;38, 7;35, 8;42. Non inferire causalità o
+significatività.</p>
+<div class="mp-tool" data-b6="33-3" id="mp-b6-33-3"><h5>Correlazione</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="75-generatore-strategie">7.5 Generatore strategie</h5>
+<p>Campi dataset, domanda, variabili, strumento (Fogli, Excel, Calc,
+Python, SQL), livello. Prompt: progettare controlli qualità, formule,
+indicatori, aggregazioni e grafici; spiegare operazioni e verifiche; non
+inventare dati; distinguere risultati, ipotesi causali e limiti;
+proporre esercizio autonomo. Copia prompt e apertura ChatGPT.</p>
+<div class="mp-tool" data-b6="33-4" id="mp-b6-33-4"><h5>Generatore strategie</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="76-controllo-qualità">7.6 Controllo qualità</h5>
+<p>Stati da verificare/verificato/non applicabile per unità,
+provenienza, periodo, duplicati, mancanti, formati/unità, anomalie,
+trasformazioni, originale, riservatezza/diritti. Conteggio verificati su
+applicabili, copia.</p>
+<div class="mp-tool" data-b6="33-5" id="mp-b6-33-5"><h5>Controllo qualità</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h5 id="77-report">7.7 Report</h5>
+<p>Campi titolo, domanda, provenienza/perimetro, metodo, indicatori,
+risultati, interpretazione, limiti, decisione. Copia Markdown.
+Compilazione proporzionata alla complessità.</p>
+<div class="mp-tool" data-b6="33-6" id="mp-b6-33-6"><h5>Report</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h4 class="mp-section" id="8-materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Dataset originali ed elaborati, dizionario variabili, formule,
+tabelle, grafici significativi, report e note metodologiche. Evitare
+accumulo indiscriminato.</p>
+<h4 class="mp-section" id="9-verifica-dellefficacia">9. Verifica dell'efficacia</h4>
+<p>Modulo 8: autovalutazione di strutturazione, pulizia, formule,
+aggregazioni, visualizzazione, interpretazione, riproducibilità. Scala
+non valutata / 0 assente / 1 guidata / 2 parziale / 3 autonoma / 4
+trasferibile; copia risultati. Scala non standardizzata. Primo ciclo
+utile se produce un dataset organizzato, indicatori autonomi e una
+rappresentazione con conclusione motivata.</p>
+<div class="mp-tool" data-b6="33-7" id="mp-b6-33-7"><h5>Valutazione delle competenze</h5><p class="mp-note">Campi temporanei: copia i risultati prima di chiudere la pagina.</p><div data-b6-fields=""></div><div class="mp-actions" data-b6-actions=""></div><pre aria-live="polite" data-b6-output="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><div data-b6-rows=""></div><span data-b6-status="" role="status"></span></div><h4 class="mp-section" id="10-gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<p>Dataset complesso: ridurre variabili. Formule: scomporre. Errori:
+verifica manuale. Mancanti: non inventare. Duplicati: verificare unità.
+Anomalie: controllare fonte. Campione insufficiente: limitare
+conclusioni. Grafici: semplificare. Media/mediana: confrontare
+distribuzione. Causalità: cercare alternative. IA: ricostruire
+operazioni. Troppi indicatori: selezionare. Privacy: minimizzare.
+Sessione saltata: nessun recupero automatico. Non trasformare My Day in
+misurazione permanente della quotidianità.</p>
+<h4 class="mp-section" id="11-revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Revisione il 6 gennaio. Livelli successivi: fondamenti; analisi
+intermedia (pivot, segmentazione, serie temporali); statistica applicata
+(campionamento, inferenza, regressione); automazione (SQL, Python,
+report riproducibili). Introdurre strumenti quando risolvono esigenze
+concrete.</p>
+<p>Collegamenti: 01 giornalismo; 04 ricerca lavoro; 05 nuove entrate; 06
+mercatino; 07 finanze; 10 bilancio; 16 educazione finanziaria; 17
+competenze digitali; 18 conoscenze; 21 pensiero critico; 28 mercato; 30
+rischi; 32 ricerca e archiviazione; 51 metodi operativi. Il protocollo
+33 sviluppa il metodo quantitativo generale, le altre attività lo
+applicano.</p>
+<p><strong>Non cercare nei dati la conferma di una conclusione già
+formulata. Utilizzarli per scoprire se quella conclusione è
+sostenibile.</strong></p>
+<p>Nota: calendario verificato sul backup 53. Legenda originale e
+risorse esterne non verificate. Esempi, durate e moduli proposti.
+Versione Markdown sintetizzata con specifiche statiche; HTML non ancora
+aggiornati.</p>
+</details><h3>Salute e sport</h3><details class="mp-protocol" id="mp-protocol-37"><summary>37 · Allenamento</summary><p class="mp-note">Approvato · Versione 1.0, da sperimentare.</p><p><strong>Versione 1.0</strong></p>
 <div class="mp-table"><table>
 <thead>
 <tr>
@@ -11564,4 +14103,15 @@ if(btn.hasAttribute('data-mp5-clear')){qa(b,'[data-mp-field],textarea[data-mp5-i
 if(btn.hasAttribute('data-mp5-nexttopic')){topicIndex=(topicIndex+1)%topics.length;q(b,'[data-mp5-topic]').textContent=topics[topicIndex];}
 if(btn.hasAttribute('data-mp5-copytext')){const t=q(b,'textarea[data-mp5-in=text]'),s=q(b,'.mp-status');try{await navigator.clipboard.writeText(t.value);s.textContent='Copiato.';}catch{t.focus();t.select();s.textContent='Copia automatica non disponibile: copia il testo selezionato.';}}});
 qa(root,'[data-mp5-calc]').forEach(refresh);
-})();</script></html>
+})();</script><script>(()=>{const root=document.getElementById('mydayProtocols');if(!root)return;const configs={"12-0": {"title": "Registro dei percorsi", "fields": ["Nome", "Area", "URL", "Risultato iniziale", "Risultato attuale", "Totale", "Lacune", "Prossima verifica"], "op": "quizreg", "instruction": ""}, "12-1": {"title": "Generatore di approfondimenti", "fields": ["Argomento", "Interessi", "Modalità:Associazioni,Confronto,Approfondimento,Verifica"], "op": "prompt", "instruction": "Costruisci associazioni accurate, confronti o domande di recupero attivo secondo la modalità. Indica fonti e distingui fatti e ipotesi."}, "12-2": {"title": "Pianificatore del ripasso", "fields": ["Argomento", "Data iniziale@date"], "op": "dates", "instruction": ""}, "12-3": {"title": "Analisi dei risultati", "fields": ["Corrette@number", "Totale@number", "Precedenti@number"], "op": "quiz", "instruction": ""}, "12-4": {"title": "Mappa delle conoscenze", "fields": ["Geografia", "Storia", "Politica e istituzioni", "Economia", "Scienze", "Arte", "Letteratura", "Filosofia e religione", "Sport", "Cinema e musica"], "op": "scale", "instruction": ""}, "18-0": {"title": "Repertorio", "fields": ["Argomento", "Area", "Domanda", "Stato:Da approfondire,In corso,Da verificare,Consolidato,Sospeso"], "op": "register", "instruction": ""}, "18-1": {"title": "Calcolatore priorità", "fields": ["Argomento A", "Lacuna A@number", "Utilità A@number", "Trasversalità A@number", "Interesse A@number", "Argomento B", "Lacuna B@number", "Utilità B@number", "Trasversalità B@number", "Interesse B@number"], "op": "compare4", "instruction": ""}, "18-2": {"title": "Generatore di percorsi", "fields": ["Argomento", "Conoscenze iniziali", "Obiettivo", "Sessioni:1,2,3,4"], "op": "prompt", "instruction": "Costruisci un percorso progressivo di sessioni da 30 minuti con prerequisiti, concetti, cause, conseguenze, risorse gratuite verificabili ed esercizi senza anticipare risposte."}, "18-3": {"title": "Scheda di comprensione", "fields": ["Argomento", "Definizione", "Origine e cause", "Funzionamento", "Conseguenze", "Esempio", "Collegamenti", "Limiti", "Fonti"], "op": "copy", "instruction": ""}, "18-4": {"title": "Verifica", "fields": ["Argomento", "Definire", "Spiegare il meccanismo", "Cause", "Conseguenze", "Esempio", "Collegamenti", "Incertezze", "Lacune"], "op": "checktopic", "instruction": "Verifica la comprensione con domande aperte una alla volta, senza anticipare le risposte."}, "21-0": {"title": "Analizzatore delle argomentazioni", "fields": ["Affermazione", "Premesse esplicite", "Presupposti impliciti", "Evidenze favorevoli", "Evidenze contrarie", "Informazioni mancanti", "Conclusione provvisoria"], "op": "prompt", "instruction": "Esamina premesse non dimostrate, inferenze deboli e controargomentazioni; non presumere che la conclusione sia errata."}, "21-1": {"title": "Matrice delle evidenze", "fields": ["Tesi", "Evidenza", "Fonte", "Direzione:Favorevole,Contraria,Ambigua", "Qualità:Da verificare,Debole,Moderata,Forte"], "op": "register", "instruction": ""}, "21-2": {"title": "Generatore di esercizi", "fields": ["Competenza:Fallacie,Bias,Evidenze,Causalità,Fatti e inferenze,Alternative,Probabilità,Integrato", "Contesto:Giornalismo,Economia,Quotidianità,Scienza,Sport,Decisioni,Misto", "Difficoltà:Base,Intermedia,Avanzata"], "op": "prompt", "instruction": "Presenta un caso realistico e una domanda alla volta. Non anticipare la soluzione. Valuta il procedimento e includi ragionamenti corretti."}, "21-3": {"title": "Laboratorio delle ipotesi", "fields": ["Osservazione", "Ipotesi", "Spiegazione", "Elementi favorevoli", "Elementi contrari", "Informazioni necessarie"], "op": "register", "instruction": ""}, "21-4": {"title": "Registro delle previsioni", "fields": ["Evento", "Probabilità@number", "Scadenza@date", "Esito:In attesa,1,0"], "op": "brier", "instruction": ""}, "21-5": {"title": "Valutazione delle competenze", "fields": ["Fatti e inferenze", "Argomentazioni", "Evidenze", "Alternative", "Distorsioni", "Incertezza", "Revisione"], "op": "scale", "instruction": ""}, "31-0": {"title": "Laboratorio SCAMPER", "fields": ["Elemento", "Sostituire", "Combinare", "Adattare", "Modificare", "Altri usi", "Eliminare", "Invertire"], "op": "prompt", "instruction": "Applica SCAMPER, proponi trasformazioni ulteriori senza duplicati e distingui intuizione e fattibilità."}, "31-1": {"title": "Associazioni forzate", "fields": ["Elemento A", "Elemento B", "Caratteristiche trasferibili", "Idea"], "op": "association", "instruction": "Approfondisci il trasferimento di caratteristiche e la fattibilità."}, "31-2": {"title": "Matrice combinatoria", "fields": ["Lista A", "Lista B", "Lista C"], "op": "combine", "instruction": ""}, "31-3": {"title": "Generatore di sfide", "fields": ["Sfida", "Tecnica", "Vincoli", "Alternative:5,10,15,20"], "op": "prompt", "instruction": "Guida la generazione autonoma di alternative; separa generazione, elaborazione e fattibilità."}, "31-4": {"title": "Matrice di valutazione", "fields": ["Idea A", "Pertinenza A@number", "Originalità A@number", "Fattibilità A@number", "Utilità A@number", "Verificabilità A@number", "Idea B", "Pertinenza B@number", "Originalità B@number", "Fattibilità B@number", "Utilità B@number", "Verificabilità B@number"], "op": "compare5", "instruction": ""}, "31-5": {"title": "Scheda esperimento", "fields": ["Idea", "Problema", "Destinatario", "Meccanismo", "Ipotesi", "Esperimento minimo", "Risorse", "Criterio di riuscita", "Esito e prossima operazione"], "op": "copy", "instruction": ""}, "31-6": {"title": "Valutazione creativa", "fields": ["Fluidità", "Varietà", "Originalità", "Riformulazione", "Elaborazione", "Applicabilità"], "op": "scale", "instruction": ""}, "32-0": {"title": "Generatore interrogazioni", "fields": ["Parole chiave", "Frase esatta", "Dominio", "Formato", "Esclusioni", "After@date", "Before@date"], "op": "query", "instruction": ""}, "32-1": {"title": "Repertorio fonti", "fields": ["Titolo", "Autore o ente", "URL", "Pubblicazione@date", "Consultazione@date", "Informazione", "Localizzatore", "Diritti", "Tipologia:Primaria,Secondaria,Terziaria", "Stato verifica"], "op": "register", "instruction": ""}, "32-2": {"title": "Generatore strategie", "fields": ["Obiettivo", "Tipologia:Giornalistica,Genealogica,Storica,Scientifica,Commerciale,Normativa,Iconografica,Generale", "Perimetro", "Informazioni disponibili", "Minuti:10,30,60,120"], "op": "prompt", "instruction": "Progetta una strategia documentale con fonti primarie, archivi, interrogazioni multilingue e alternative. Distingui risorse verificate da piste ipotetiche. Non inventare documenti o link. Indica criterio di arresto."}, "32-3": {"title": "Nomenclatura", "fields": ["Data@date", "Argomento", "Tipo", "Fonte", "Versione", "Estensione"], "op": "filename", "instruction": ""}, "32-4": {"title": "Registro interrogazioni", "fields": ["Interrogazione", "Motore o archivio", "Esito:Utile,Parziale,Inutile", "Risultato o prossima pista"], "op": "register", "instruction": ""}, "32-5": {"title": "Provenienza", "fields": ["Documento", "Fonte originaria", "Autore", "Data", "Contesto", "Integrità", "Conferme indipendenti", "Riferimento preciso", "Condizioni d’uso"], "op": "checktopic", "instruction": ""}, "32-6": {"title": "Tempo di recupero", "fields": ["Minuti prima@number", "Minuti dopo@number", "Recuperi settimanali@number", "Configurazione in minuti@number"], "op": "saving", "instruction": ""}, "32-7": {"title": "Test di recupero", "fields": ["Documento 1", "Stato 1:Non recuperato,Recuperato", "Secondi 1@number", "Documento 2", "Stato 2:Non recuperato,Recuperato", "Secondi 2@number", "Documento 3", "Stato 3:Non recuperato,Recuperato", "Secondi 3@number", "Documento 4", "Stato 4:Non recuperato,Recuperato", "Secondi 4@number", "Documento 5", "Stato 5:Non recuperato,Recuperato", "Secondi 5@number"], "op": "retrieval", "instruction": ""}, "33-0": {"title": "Statistica descrittiva", "fields": ["Valori"], "op": "stats", "instruction": ""}, "33-1": {"title": "Variazioni percentuali", "fields": ["Modalità:Valori,Percentuali", "Iniziale@number", "Finale@number"], "op": "variation", "instruction": ""}, "33-2": {"title": "Indicatori professionali", "fields": ["Articoli@number", "Views@number", "Compensi@number", "Ore@number"], "op": "kpi", "instruction": ""}, "33-3": {"title": "Correlazione", "fields": ["Coppie X;Y"], "op": "correlation", "instruction": ""}, "33-4": {"title": "Generatore strategie", "fields": ["Dataset", "Domanda", "Variabili", "Strumento:Fogli,Excel,Calc,Python,SQL", "Livello:Base,Intermedio,Avanzato"], "op": "prompt", "instruction": "Progetta controlli qualità, formule, aggregazioni e grafici. Spiega verifiche, non inventare dati e distingui risultati, ipotesi causali e limiti."}, "33-5": {"title": "Controllo qualità", "fields": ["Unità", "Provenienza", "Periodo", "Duplicati", "Mancanti", "Formati e unità", "Anomalie", "Trasformazioni", "Originale", "Riservatezza e diritti"], "op": "check", "instruction": ""}, "33-6": {"title": "Report", "fields": ["Titolo", "Domanda", "Provenienza e perimetro", "Metodo", "Indicatori", "Risultati", "Interpretazione", "Limiti", "Decisione"], "op": "copy", "instruction": ""}, "33-7": {"title": "Valutazione delle competenze", "fields": ["Strutturazione", "Pulizia", "Formule", "Aggregazioni", "Visualizzazione", "Interpretazione", "Riproducibilità"], "op": "scale", "instruction": ""}};const fmt=x=>Number.isFinite(x)?x.toLocaleString('it-IT',{maximumFractionDigits:3}):'N/D';const num=x=>String(x).trim()===''?NaN:Number(String(x).replace(',','.'));const el=(tag,text)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e};const topics='biblioteca,mercatino,museo,archivio,cinema,logistica,calcio,genealogia,turismo,assicurazioni,riparazioni,giornalismo,agricoltura,videogiochi,collezionismo,istruzione,trasporti,restauro,artigianato,fotografia'.split(',');
+for(const b of root.querySelectorAll('[data-b6]')){const c=configs[b.dataset.b6],op=c.op,fields=b.querySelector('[data-b6-fields]'),actions=b.querySelector('[data-b6-actions]'),out=b.querySelector('[data-b6-output]'),rowsbox=b.querySelector('[data-b6-rows]'),status=b.querySelector('[data-b6-status]');let rows=[],idx=0,ti=0;const labels=[],inputs=[];const scale=['Non valutata','0 · Assente','1 · Guidata','2 · Parziale','3 · Autonoma','4 · Trasferibile'];const checks=['Da verificare','Verificato','Non applicabile'];
+c.fields.forEach((spec,i)=>{let [label,opts]=spec.split(':'),[name,type]=label.split('@');let options=opts?.split(',');if(op==='scale')options=scale;if(op==='check'||op==='checktopic'&&i>0&&name!=='Lacune')options=checks;if(op.startsWith('compare')&&type==='number')options=['','1','2','3','4','5'];const l=el('label',name);l.style.display='block';let e=el(options?'select':type?'input':'textarea');if(options)options.forEach(v=>{const o=el('option',v);o.value=v;e.append(o)});else if(type){e.type=type;if(type==='number')e.step='any'}else e.rows=2;e.style.width='100%';e.setAttribute('aria-label',name);l.append(e);fields.append(l);labels.push(name);inputs.push(e);});
+if(op==='stats')inputs[0].value='8000\n10000\n12000\n14000\n156000';if(op==='correlation')inputs[0].value='1;12\n2;19\n3;17\n4;29\n5;25\n6;38\n7;35\n8;42';if(op==='combine'){inputs[0].value='Ricerca\nScrittura\nArchiviazione';inputs[1].value='Creator\nAziende\nPrivati';inputs[2].value='Report\nServizio\nGuida'}if(op==='association')inputs[1].value=topics[0];
+const values=()=>inputs.map(e=>e.value), record=v=>labels.map((l,i)=>l+': '+v[i]).join('\n');const btn=(name,fn)=>{const e=el('button',name);e.type='button';e.addEventListener('click',fn);actions.append(e);return e};const isreg=['register','quizreg','brier'].includes(op);const lines=x=>x.split(/\n/).map(s=>s.trim()).filter(Boolean);let plot=null;function chart(points,scatter=false){if(plot)plot.remove();if(!points.length)return;const ns='http://www.w3.org/2000/svg';plot=document.createElementNS(ns,'svg');plot.setAttribute('viewBox','0 0 360 160');plot.style.width='100%';const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]),lo=Math.min(...ys,scatter?Infinity:0),hi=Math.max(...ys,scatter?-Infinity:0),xmin=Math.min(...xs),xmax=Math.max(...xs);const X=x=>30+310*(x-xmin)/(xmax-xmin||1),Y=y=>135-115*(y-lo)/(hi-lo||1);function shape(t,a){const e=document.createElementNS(ns,t);Object.entries(a).forEach(([k,v])=>e.setAttribute(k,v));plot.append(e);return e}shape('path',{d:`M30 15 V135 H345 M30 ${Y(Math.max(lo,Math.min(hi,0)))} H345`,stroke:'currentColor',fill:'none'});points.forEach(([x,y],i)=>{if(scatter)shape('circle',{cx:X(x),cy:Y(y),r:4,fill:'#547ca5'});else{const w=310/points.length;shape('rect',{x:30+i*w,y:Math.min(Y(y),Y(0)),width:Math.max(1,w-2),height:Math.abs(Y(y)-Y(0)),fill:'#547ca5'})}});for(const [x,y,t] of [[2,20,fmt(hi)],[2,135,fmt(lo)],[30,155,scatter?fmt(xmin):'Valori ordinati'],[310,155,scatter?fmt(xmax):'']])shape('text',{x,y,'font-size':9,fill:'currentColor'}).textContent=t;out.after(plot)}
+function refresh(){const v=values(),a=v.map(num),div=(x,y)=>y>0?x/y:NaN;let s=record(v);if(plot){plot.remove();plot=null}switch(op){case 'prompt':case 'association':s+='\n\n'+c.instruction;break;case 'scale':s+='\nValutate: '+v.filter(x=>x!==scale[0]).length+'/'+v.length;break;case 'check':case 'checktopic':{const z=v.filter(x=>checks.includes(x));s+='\nVerificati: '+z.filter(x=>x===checks[1]).length+'/'+z.filter(x=>x!==checks[2]).length;if(c.instruction)s+='\n'+c.instruction;break}case 'dates':{const d=new Date(v[1]+'T12:00:00Z');s=Number.isFinite(+d)?v[0]+'\n'+[0,1,3,7,14,30].map(k=>{const t=new Date(+d+k*86400000);return '+'+k+' giorni: '+t.toISOString().slice(0,10)}).join('\n'):'Inserire una data valida.';break}case 'quiz':{const [x,t,p]=a;s=t>0&&[x,p].every(z=>Number.isInteger(z)&&z>=0&&z<=t)&&Number.isInteger(t)?`Accuratezza: ${fmt(100*x/t)}%\nMancanti: ${t-x}\nVariazione: ${x-p}\nPunti percentuali: ${fmt(100*(x-p)/t)}`:'Inserire conteggi validi.';break}case 'compare4':case 'compare5':{const k=op==='compare4'?4:5;const z=[a.slice(1,k+1),a.slice(k+2)];s=z.map((p,i)=>`${v[i*(k+1)]||'Idea '+(i+1)}: ${p.every(x=>x>=1&&x<=5)?p.reduce((x,y)=>x+y,0):'N/D'}/${k*5}`).join('\n')+'\nPesi equivalenti; vincoli inderogabili non compensabili.';break}case 'query':s=[v[0],v[1]&&'"'+v[1].replaceAll('"','')+'"',v[2]&&'site:'+v[2],v[3]&&'filetype:'+v[3],...v[4].split(',').map(x=>x.trim()).filter(Boolean).map(x=>'-"'+x.replaceAll('"','')+'"'),v[5]&&'after:'+v[5],v[6]&&'before:'+v[6]].filter(Boolean).join(' ');break;case 'filename':{const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');s=v.slice(0,5).map(norm).filter(Boolean).join('_')+(norm(v[5])?'.'+norm(v[5]):'');break}case 'saving':{const [x,y,f,k]=a,g=(x-y)*f;s=a.every(z=>Number.isFinite(z)&&z>=0)?`Risparmio settimanale: ${fmt(g)} min\nOre annualizzate: ${fmt(g*52/60)}\nRiduzione: ${fmt(div(x-y,x)*100)}%\nRecupero configurazione: ${fmt(div(k,g))} settimane`:'Inserire valori non negativi.';break}case 'retrieval':{const z=[];let count=0;for(let i=0;i<5;i++)if(v[3*i+1]==='Recuperato'){count++;if(a[3*i+2]>=0)z.push(a[3*i+2])}s+=`\nRecuperati: ${count}/5\nTempo medio: ${fmt(div(z.reduce((x,y)=>x+y,0),z.length))} s`;break}case 'stats':{const z=lines(v[0]).map(num).sort((x,y)=>x-y),n=z.length;if(!n||!z.every(Number.isFinite)){s='Inserire numeri validi, uno per riga.';break}const sum=z.reduce((x,y)=>x+y,0),m=sum/n,med=(z[Math.floor((n-1)/2)]+z[Math.floor(n/2)])/2;s=`n: ${n}\nSomma: ${fmt(sum)}\nMedia: ${fmt(m)}\nMediana: ${fmt(med)}\nMinimo: ${fmt(z[0])}\nMassimo: ${fmt(z[n-1])}\nIntervallo: ${fmt(z[n-1]-z[0])}\nDeviazione standard campionaria: ${fmt(n>1?Math.sqrt(z.reduce((t,x)=>t+(x-m)**2,0)/(n-1)):NaN)}`;chart(z.map((y,i)=>[i,y]));break}case 'variation':{const x=a[1],y=a[2];s=Number.isFinite(x)&&Number.isFinite(y)&&(v[0]!=='Percentuali'||[x,y].every(z=>z>=0&&z<=100))?`Differenza: ${fmt(y-x)}${v[0]==='Percentuali'?' pp':''}\nVariazione relativa: ${fmt(div(y-x,x)*100)}%`:'Valori non validi.';if(s!=='Valori non validi.')chart([[0,x],[1,y]]);break}case 'kpi':{const [n,w,e,h]=a;s=a.every(x=>Number.isFinite(x)&&x>=0)?`Views/articolo: ${fmt(div(w,n))}\nCompenso/articolo: ${fmt(div(e,n))} €\nCompenso/ora: ${fmt(div(e,h))} €\nViews/ora: ${fmt(div(w,h))}\nArticoli/ora: ${fmt(div(n,h))}\nCompenso/1000 views: ${fmt(div(e*1000,w))} €`:'Inserire valori non negativi.';break}case 'correlation':{const z=lines(v[0]).map(x=>x.split(';').map(num)),n=z.length;if(n<2||!z.every(p=>p.length===2&&p.every(Number.isFinite))){s='Inserire almeno due coppie X;Y valide.';break}const mx=z.reduce((t,p)=>t+p[0],0)/n,my=z.reduce((t,p)=>t+p[1],0)/n,dx=z.reduce((t,p)=>t+(p[0]-mx)**2,0),dy=z.reduce((t,p)=>t+(p[1]-my)**2,0);s=`n: ${n}\nPearson r: ${fmt(div(z.reduce((t,p)=>t+(p[0]-mx)*(p[1]-my),0),Math.sqrt(dx*dy)))}\nCorrelazione non equivale a causalità.`;chart(z,true);break}case 'combine':{const z=v.map(lines),n=z.reduce((t,p)=>t*p.length,1);idx=n?idx%n:0;s=n?`Combinazione ${idx+1}/${n}: ${z[0][Math.floor(idx/(z[1].length*z[2].length))]} · ${z[1][Math.floor(idx/z[2].length)%z[1].length]} · ${z[2][idx%z[2].length]}`:'Compilare tutte le liste.';break}}
+if(isreg){s=rows.map((r,i)=>`${i+1}. ${record(r)}`).join('\n\n');if(op==='brier'){const z=rows.filter(r=>r[3]!=='In attesa');s+=`\nRisolte: ${z.length}\nBrier: ${fmt(div(z.reduce((t,r)=>t+(num(r[1])/100-num(r[3]))**2,0),z.length))}`}else{const counts={};for(const r of rows)for(let i=0;i<r.length;i++)if(c.fields[i].startsWith('Direzione:')||c.fields[i].startsWith('Esito:'))counts[r[i]]=(counts[r[i]]||0)+1;s+='\n'+Object.entries(counts).map(([k,n])=>k+': '+n).join(' · ')}}
+if(op==='combine'&&rows.length)s+='\nConservate:\n'+rows.join('\n');out.textContent=s;}
+function renderRows(){rowsbox.replaceChildren();rows.forEach((r,i)=>{const d=el('div');d.style.margin='8px 0';d.append(el('span',typeof r==='string'?r:r[0]||'Voce '+(i+1)));if(op==='brier'){const e=el('select');['In attesa','1','0'].forEach(x=>{const o=el('option',x);o.value=x;e.append(o)});e.value=r[3];e.onchange=()=>{r[3]=e.value;refresh()};d.append(e)}else if(isreg){const e=el('button','Modifica');e.type='button';e.onclick=()=>{r.forEach((x,j)=>inputs[j].value=x);rows.splice(i,1);renderRows();refresh()};d.append(e)}if(Array.isArray(r)){const u=r[labels.indexOf('URL')];if(u&&/^https?:\/\//i.test(u)){const a=el('a',' Apri fonte ');a.href=u;a.target='_blank';a.rel='noopener noreferrer';d.append(a)}}const del=el('button','Elimina');del.type='button';del.onclick=()=>{rows.splice(i,1);renderRows();refresh()};d.append(del);rowsbox.append(d)})}
+if(isreg)btn('Aggiungi',()=>{const v=values();if(!v[0].trim())return;if(op==='brier'&&(!(num(v[1])>=0&&num(v[1])<=100)||!v[2])){status.textContent='Probabilità o scadenza non valida.';return}if(op==='quizreg'){const [a,b,t]=v.slice(3,6).map(num);if(!(Number.isInteger(t)&&t>0&&[a,b].every(x=>Number.isInteger(x)&&x>=0&&x<=t))){status.textContent='Risultati non validi.';return}}rows.push(v);renderRows();refresh()});if(op==='combine'){btn('Successiva / salta',()=>{idx++;refresh()});btn('Conserva',()=>{const s=out.textContent.split('\n')[0];if(s.startsWith('Combinazione')&&!rows.includes(s)){rows.push(s);renderRows();refresh()}})}if(op==='association')btn('Elemento successivo',()=>{inputs[1].value=topics[++ti%topics.length];refresh()});if(op==='query')btn('Cerca su Google',()=>window.open('https://www.google.com/search?q='+encodeURIComponent(out.textContent),'_blank','noopener'));if(c.instruction)btn('Apri ChatGPT',()=>window.open('https://chatgpt.com/?q='+encodeURIComponent(out.textContent),'_blank','noopener'));btn('Copia',async()=>{try{await navigator.clipboard.writeText(out.textContent);status.textContent='Copiato.'}catch{const t=el('textarea');t.value=out.textContent;b.append(t);t.select();status.textContent='Copia manualmente il testo selezionato.'}});btn('Azzera',()=>{inputs.forEach(e=>{if(e.tagName==='SELECT')e.selectedIndex=0;else e.value=''});rows=[];idx=0;renderRows();refresh()});fields.addEventListener('input',refresh);fields.addEventListener('change',refresh);refresh();}
+})();
+</script></html>
