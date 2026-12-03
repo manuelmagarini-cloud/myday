@@ -35,7 +35,1153 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 #mydayProtocols{width:min(900px,96vw);max-height:90dvh;overflow:auto;padding:20px 24px;color:#17283a;background:#fff;border:0;border-radius:18px;box-shadow:0 12px 50px #10203033;line-height:1.55}
 #mydayProtocols::backdrop{background:#15253688}#mydayProtocols .mp-top{position:sticky;top:0;z-index:3;display:flex;justify-content:flex-end;background:#fff;padding:6px 0;border-bottom:1px solid #e3e9f0}#mydayProtocols h2{margin:12px 0 8px;font-size:25px}#mydayProtocols h3{margin:25px 0 8px;font-size:17px;color:#52637b}#mydayProtocols h4{font-size:18px;margin:26px 0 10px;padding-top:12px;border-top:1px solid #e3e9f0}#mydayProtocols h5{font-size:15px;margin:18px 0 8px}#mydayProtocols p{margin:8px 0;line-height:1.55}#mydayProtocols ul{padding-left:22px;margin:8px 0}#mydayProtocols li{margin:3px 0}#mydayProtocols .mp-protocol{border:1px solid #dce4ec;border-radius:12px;padding:12px 15px;margin:8px 0}#mydayProtocols summary{font-weight:700;cursor:pointer;font-size:16px}#mydayProtocols .mp-summary{background:#f1f5f9;border-left:3px solid #467daa;padding:12px;margin:14px 0;border-radius:5px}#mydayProtocols .mp-table{overflow-x:auto;margin:12px 0}#mydayProtocols table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45;text-align:left}#mydayProtocols td,#mydayProtocols th{border-bottom:1px solid #e3e9f0;padding:9px 10px;vertical-align:top;min-width:85px}#mydayProtocols th{background:#edf2f7;font-weight:650}#mydayProtocols td:first-child{font-weight:550}#mydayProtocols a{color:#235e9d;overflow-wrap:anywhere}#mydayProtocols .mp-tool{padding:14px;background:#f8fafc;border:1px solid #dce4ec;border-radius:12px;margin:14px 0}#mydayProtocols .mp-tool h5{margin:0 0 8px}#mydayProtocols .mp-note{font-size:12px;color:#52637b}#mydayProtocols .mp-field{display:flex;flex-direction:column;gap:4px;align-items:stretch;margin:8px 0;white-space:normal;font-size:14px;font-weight:550}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{width:100%;min-width:0;padding:9px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#17283a;font:inherit;box-sizing:border-box}#mydayProtocols textarea{resize:vertical;min-height:60px}#mydayProtocols .mp-fields3,#mydayProtocols .mp-fields2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#mydayProtocols .mp-fields2{grid-template-columns:repeat(2,minmax(0,1fr))}#mydayProtocols .mp-metric{background:white;border:1px solid #e3e9f0;padding:10px;border-radius:8px;font-size:12px;color:#52637b;overflow-wrap:anywhere}#mydayProtocols .mp-metric strong{display:block;color:#17283a;font-size:17px;margin-top:3px}#mydayProtocols .mp-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}#mydayProtocols button{cursor:pointer;font:inherit;font-size:13px;border:1px solid #cbd5e1;background:white;color:#17283a;padding:8px 12px;border-radius:8px;max-width:100%}#mydayProtocols button[aria-pressed=true]{background:#356e9f;color:white;border-color:#356e9f}#mydayProtocols .mp-check{display:flex;gap:10px;align-items:flex-start;margin:8px 0;white-space:normal}#mydayProtocols .mp-check input{width:18px;height:18px;min-width:18px;margin-top:3px;accent-color:#356e9f}#mydayProtocols .mp-check input:checked+span{text-decoration:line-through;color:#68758a}#mydayProtocols .mp-count,#mydayProtocols .mp-status{font-size:12px;color:#52637b}#mydayProtocols .mp-flow{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:14px 0}#mydayProtocols .mp-flow div{background:#edf2f7;border:1px solid #dce4ec;padding:9px 11px;border-radius:8px;font-size:13px}#mydayProtocols .mp-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:12px 0}#mydayProtocols .mp-days button{padding:7px 2px;min-height:60px;white-space:normal}#mydayProtocols .mp-days small{display:block;font-size:10px;line-height:1.15;overflow-wrap:anywhere}#mydayProtocols .mp-days [data-state="1"]{background:#e2f5e8;border-color:#76b98b}#mydayProtocols .mp-days [data-state="2"]{background:#fff0d9;border-color:#d6a25c}#mydayProtocols .mp-days [data-state="3"]{background:#e5e9ef;color:#52637b}#mydayProtocols .mp-scale-labels{display:flex;justify-content:space-between;font-size:12px}#mp-mobile-links{display:none}
 @media(max-width:850px),(hover:none) and (pointer:coarse){#mp-mobile-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}#mp-mobile-links button{font-size:13px;padding:7px 10px}#mydayProtocols{width:96vw;padding:12px;max-height:92dvh}#mydayProtocols .mp-protocol{padding:10px}#mydayProtocols .mp-fields3{grid-template-columns:1fr}#mydayProtocols .mp-days{grid-template-columns:repeat(4,minmax(0,1fr))}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{font-size:16px}}
-</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi due blocchi: 12 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Economia</h3><details class="mp-protocol" id="mp-protocol-04"><summary>04 · Ricerca lavoro</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi tre blocchi: 15 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Lavoro</h3><details class="mp-protocol" id="mp-protocol-01"><summary>01 · Turno Virgilio Motori</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> migliorare il rapporto tra tempo investito, qualità editoriale, risultati e compensi.</p>
+<p><strong>Metodo:</strong> organizzare il turno attraverso procedure differenziate per news, articoli SEO, fotonotizie, Auto dei VIP e Storie di auto, dalla selezione degli argomenti alla consegna.</p>
+<p><strong>Durata:</strong> 5 ore per turno, secondo la programmazione.</p>
+<p><strong>Strumenti:</strong> fonti giornalistiche, radar automobilistici, press media, archivi editoriali, ChatGPT e modelli riutilizzabili.</p>
+<p><strong>Verifica:</strong> articoli consegnati, accuratezza, rendimento economico orario, risultati editoriali disponibili e sostenibilità del carico.</p>
+<p><strong>Principio fondamentale:</strong> migliorare il rendimento senza compromettere l'accuratezza giornalistica e senza investire sistematicamente più tempo di quanto giustifichi il compenso.</p>
+</div><h4 class="mp-section">Parametri</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>01</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Lavoro</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>5 ore per turno</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Secondo i turni concordati</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Intermedio</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Garantire la continuità del reddito derivante dalla collaborazione con Virgilio Motori, mantenendo la qualità della produzione editoriale. Ridurre i tempi improduttivi di ricerca, stesura, revisione e preparazione dei contenuti, senza sacrificare la verifica delle informazioni.</p>
+<p>Il risultato del turno è la consegna o pubblicazione dei contenuti richiesti, secondo le modalità della redazione. Il numero di articoli dipende dagli incarichi, dalla complessità delle notizie e dalle risorse disponibili: non stabilire una quota arbitraria.</p>
+<h4 class="mp-section">2. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Indicazioni della redazione e CMS</td>
+<td>Incarichi, scadenze, consegna e pubblicazione</td>
+</tr>
+<tr>
+<td>Radar attualità automobilistica e Radar automobilistico internazionale</td>
+<td>Individuazione preliminare delle notizie</td>
+</tr>
+<tr>
+<td>Comunicati ufficiali, fonti istituzionali e stampa specializzata</td>
+<td>Ricerca e verifica fattuale</td>
+</tr>
+<tr>
+<td>Press media e Getty Images</td>
+<td>Ricerca fotografica secondo i diritti effettivamente disponibili</td>
+</tr>
+<tr>
+<td>Archivio degli articoli e delle proposte</td>
+<td>Controllo delle sovrapposizioni</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Ricerca assistita, strutturazione, controllo linguistico e metadati</td>
+</tr>
+<tr>
+<td>Foglio di lavoro o registro esistente</td>
+<td>Monitoraggio dei contenuti, compensi e criticità</td>
+</tr>
+<tr>
+<td>My Day</td>
+<td>Delimitazione del turno</td>
+</tr>
+</tbody>
+</table></div>
+<p>Utilizzare gli strumenti già disponibili. I radar sono punti di partenza, non fonti da citare senza risalire ai documenti originali. Se un servizio non è accessibile o una licenza non è accertata, cercare un'alternativa autorizzata. Non duplicare il registro dei crediti previsto dal protocollo 07.</p>
+<h4 class="mp-section">3. Sequenza operativa</h4>
+<h5>3.1 – Avvio del turno</h5>
+<p>Consultare gli incarichi, le scadenze, le eventuali comunicazioni della redazione e gli articoli rimasti in sospeso. Stabilire l'ordine di lavorazione in base a urgenza, attualità, fattibilità e disponibilità delle fonti. Utilizzare i radar quotidiani quando pertinenti, senza obbligo di consultare integralmente ogni segnalazione.</p>
+<h5>3.2 – Selezione e verifica preliminare</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Criterio</th>
+<th scope="col">Domanda</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attualità</td>
+<td>Perché pubblicare la notizia oggi?</td>
+</tr>
+<tr>
+<td>Interesse</td>
+<td>Quale informazione rilevante offre al lettore?</td>
+</tr>
+<tr>
+<td>Attendibilità</td>
+<td>Esistono fonti identificabili e sufficienti?</td>
+</tr>
+<tr>
+<td>Originalità editoriale</td>
+<td>L'argomento è già stato trattato? Esiste un nuovo angolo?</td>
+</tr>
+<tr>
+<td>Fattibilità</td>
+<td>Sono disponibili dati, immagini e tempo adeguati?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Quando una notizia non è sufficientemente documentata, sospenderla, circoscriverla ai fatti accertati oppure proporre un'alternativa. Non trasformare una ricerca senza esito in una perdita di tempo indefinita. Se l'incarico è assegnato, concordare con la redazione eventuali cambiamenti sostanziali.</p>
+<h5>3.3 – Procedura comune per ogni articolo</h5>
+<div class="mp-tool" data-mp-checklist="" id="mp-check01"><h5>Sequenza di produzione editoriale</h5><p aria-live="polite" class="mp-count">0/8</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Definire l'angolo editoriale e il risultato richiesto.</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Aprire e leggere le fonti effettive; distinguere fatti, dichiarazioni, indiscrezioni e interpretazioni.</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Estrarre informazioni pertinenti e verificare date, nomi, cifre, unità di misura e attribuzioni.</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Organizzare la struttura, evitando ripetizioni e informazioni marginali.</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Scrivere il testo con una voce giornalistica naturale, rispettando lunghezza e consegne.</span></label><label class="mp-check"><input data-mp-field="5" type="checkbox"/><span>Controllare accuratezza, grammatica, refusi, coerenza e passaggi poco chiari. Evitare riscritture stilistiche non necessarie.</span></label><label class="mp-check"><input data-mp-field="6" type="checkbox"/><span>Preparare titoli, metadati e materiale fotografico richiesti.</span></label><label class="mp-check"><input data-mp-field="7" type="checkbox"/><span>Verificare anteprima, didascalie, collegamenti ed eventuali embed; consegnare o pubblicare secondo le indicazioni ricevute.</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div>
+<p>La ricerca assistita dall'IA non sostituisce la lettura delle fonti. Non utilizzare citazioni, link, dati tecnici o dichiarazioni generati senza riscontro. Non aggirare controlli editoriali o vincoli sui diritti delle immagini.</p>
+<h5>3.4 – Procedure specifiche per formato</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Formato</th>
+<th scope="col">Passaggi distintivi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>News</td>
+<td>Individuare il fatto nuovo; verificare data, luogo, soggetti, conseguenze e stato della vicenda. Separare fatti confermati da ipotesi.</td>
+</tr>
+<tr>
+<td>Articolo SEO</td>
+<td>Identificare l'intento di ricerca; rispondere al quesito con informazioni corrette e utili, senza ripetizioni artificiose.</td>
+</tr>
+<tr>
+<td>Auto dei VIP</td>
+<td>Verificare il rapporto del personaggio con il veicolo: possesso, utilizzo, prestito o sponsorizzazione non sono equivalenti. Conservare il gancio senza svelare inutilmente il modello nel titolo, quando richiesto.</td>
+</tr>
+<tr>
+<td>Storie di auto</td>
+<td>Ricostruire un episodio autonomo e documentato, esplicitare l'aggancio attuale, evitare sovrapposizioni con Auto dei VIP.</td>
+</tr>
+<tr>
+<td>Fotonotizia</td>
+<td>Verificare il modello e la versione, selezionare immagini autorizzate e pertinenti, organizzare la sequenza fotografica e controllare la corrispondenza tra testo e immagini.</td>
+</tr>
+</tbody>
+</table></div>
+<p>La ricerca anticipata delle proposte VIP e fotonotizie appartiene ai protocolli 02 e 03. Il turno riguarda la produzione dei contenuti, non la duplicazione della pianificazione settimanale.</p>
+<h5>3.5 – Modello editoriale riutilizzabile</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Elemento</th>
+<th scope="col">Indicazione operativa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Titolo SEO</td>
+<td>Angolo chiaro, pertinente e coerente con il testo</td>
+</tr>
+<tr>
+<td>Sottotitolo</td>
+<td>151–159 caratteri, quando richiesto</td>
+</tr>
+<tr>
+<td>Riassunto</td>
+<td>141–149 caratteri, quando richiesto</td>
+</tr>
+<tr>
+<td>Meta description</td>
+<td>Massimo 141 caratteri, quando richiesto</td>
+</tr>
+<tr>
+<td>Slug</td>
+<td>Breve, descrittivo, senza elementi superflui</td>
+</tr>
+<tr>
+<td>Titolo Facebook</td>
+<td>51–59 caratteri; versione breve di massimo 32, quando richiesta</td>
+</tr>
+<tr>
+<td>Immagini</td>
+<td>Modello, versione, diritti, crediti e didascalie verificati</td>
+</tr>
+</tbody>
+</table></div>
+<p>Contare i caratteri effettivi, spazi compresi, e rispettare eventuali indicazioni specifiche della redazione. Il titolo può creare curiosità, ma non deve promettere fatti che l'articolo non documenta. Conservare le preferenze editoriali già definite in un modello aggiornabile, senza irrigidirle in divieti universali.</p>
+<div class="mp-tool" id="mp-meta01"><h5>Contatore dei caratteri</h5><label class="mp-field"><span>Sottotitolo <small aria-live="polite" data-mp3-count="0">0 / 151–159</small></span><textarea data-label="Sottotitolo" data-max="159" data-min="151" data-mp3-meta="0" rows="2"></textarea></label><label class="mp-field"><span>Riassunto <small aria-live="polite" data-mp3-count="1">0 / 141–149</small></span><textarea data-label="Riassunto" data-max="149" data-min="141" data-mp3-meta="1" rows="2"></textarea></label><label class="mp-field"><span>Meta description <small aria-live="polite" data-mp3-count="2">0 / 141</small></span><textarea data-label="Meta description" data-max="141" data-min="1" data-mp3-meta="2" rows="2"></textarea></label><label class="mp-field"><span>Titolo Facebook <small aria-live="polite" data-mp3-count="3">0 / 51–59</small></span><textarea data-label="Titolo Facebook" data-max="59" data-min="51" data-mp3-meta="3" rows="2"></textarea></label><label class="mp-field"><span>Titolo Facebook breve <small aria-live="polite" data-mp3-count="4">0 / 32</small></span><textarea data-label="Titolo Facebook breve" data-max="32" data-min="1" data-mp3-meta="4" rows="2"></textarea></label><div class="mp-actions"><button data-mp3-copy="" type="button">Copia elementi</button><button data-mp3-clear="" type="button">Azzera</button><span class="mp-status" role="status"></span></div></div><h5>3.6 – Struttura del turno</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Fase</th>
+<th scope="col" style="text-align:right">Durata indicativa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Avvio e definizione delle priorità</td>
+<td style="text-align:right">10 min</td>
+</tr>
+<tr>
+<td>Produzione dei contenuti, ricerca e verifiche comprese</td>
+<td style="text-align:right">270 min</td>
+</tr>
+<tr>
+<td>Chiusura, consegne e registrazione essenziale</td>
+<td style="text-align:right">20 min</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">300 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>La ripartizione è orientativa. Le verifiche e le consegne avvengono anche durante la produzione, secondo le scadenze. Le pause necessarie rientrano nella gestione del turno, compatibilmente con gli accordi di lavoro; non aggiungerle automaticamente alle cinque ore. Se arrivano incarichi urgenti, aggiornare le priorità senza ricostruire tutto il programma.</p>
+<h5>3.7 – Chiusura e ripresa</h5>
+<p>Verificare lo stato degli articoli, le consegne e gli eventuali problemi rimasti aperti. Per un contenuto incompleto annotare titolo provvisorio, fonte principale, ultimo passaggio concluso, prossima azione e scadenza. Registrare i compensi maturati nel sistema già utilizzato per le finanze personali. Segnalare le criticità ricorrenti al protocollo 51 – Metodi operativi.</p>
+<h5>3.8 – Gestione delle difficoltà</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Difficoltà</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fonte insufficiente</td>
+<td>Cercare riscontro o limitarsi ai fatti verificati</td>
+</tr>
+<tr>
+<td>Ricerca troppo lunga</td>
+<td>Stabilire un punto di arresto e valutare un'alternativa</td>
+</tr>
+<tr>
+<td>Immagini non disponibili</td>
+<td>Cercare materiale autorizzato o concordare un altro contenuto</td>
+</tr>
+<tr>
+<td>Riscritture ripetute</td>
+<td>Intervenire sulle criticità effettive, non sulla sola variazione stilistica</td>
+</tr>
+<tr>
+<td>Interruzioni</td>
+<td>Utilizzare il segnalibro operativo del protocollo 43</td>
+</tr>
+<tr>
+<td>Urgenza redazionale</td>
+<td>Riorganizzare le priorità secondo il protocollo 47</td>
+</tr>
+<tr>
+<td>Stanchezza significativa</td>
+<td>Semplificare l'organizzazione e concordare eventuali rinvii, senza ridurre le verifiche essenziali</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non è prevista una modalità ridotta che modifichi unilateralmente il turno concordato. La riduzione riguarda i passaggi organizzativi non essenziali, non gli obblighi editoriali.</p>
+<h4 class="mp-section">4. Verifica dei risultati</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Contenuti consegnati per formato</td>
+<td>Misurare il volume effettivo</td>
+</tr>
+<tr>
+<td>Compensi maturati</td>
+<td>Misurare il valore economico lordo del lavoro</td>
+</tr>
+<tr>
+<td>Compenso orario lordo</td>
+<td>Compensi maturati / ore effettivamente lavorate</td>
+</tr>
+<tr>
+<td>Correzioni sostanziali richieste</td>
+<td>Individuare criticità di accuratezza o aderenza alle consegne</td>
+</tr>
+<tr>
+<td>Visualizzazioni per articolo, quando disponibili</td>
+<td>Valutare l'interesse editoriale su finestre temporali comparabili</td>
+</tr>
+<tr>
+<td>Tempo per formato, su un campione</td>
+<td>Individuare operazioni sproporzionatamente onerose</td>
+</tr>
+<tr>
+<td>Sostenibilità</td>
+<td>Verificare sforzo, prolungamenti e interferenze con altri impegni</td>
+</tr>
+</tbody>
+</table></div>
+<p>Esempio puramente illustrativo, usando le tariffe note per news da 500 parole (10 euro) e fotonotizie (22 euro), da aggiornare se cambiano gli accordi: cinque news e due fotonotizie in cinque ore producono 94 euro lordi, pari a 18,80 euro lordi/ora. Non è un obiettivo di produzione. Il compenso orario lordo non equivale al reddito netto; registrare anche l'eventuale lavoro svolto oltre il turno.</p>
+<p>Le visualizzazioni dipendono anche da distribuzione, argomento, data e promozione. Non attribuirle integralmente alla qualità del singolo autore. Se non sono disponibili, non inventare valori né considerare il dato mancante una prestazione negativa.</p>
+<div class="mp-tool" data-mp3-calc="" id="mp-calc01"><h5>Calcolatore del rendimento del turno</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>News da 500 parole</span><input data-mp3-in="news" min="0" step="any" type="number" value="5"/></label><label class="mp-field"><span>Tariffa news (€)</span><input data-mp3-in="newsrate" min="0" step="any" type="number" value="10"/></label><label class="mp-field"><span>Auto dei VIP</span><input data-mp3-in="vip" min="0" step="any" type="number" value="0"/></label><label class="mp-field"><span>Tariffa VIP (€)</span><input data-mp3-in="viprate" min="0" step="any" type="number" value="10"/></label><label class="mp-field"><span>Fotonotizie</span><input data-mp3-in="photo" min="0" step="any" type="number" value="2"/></label><label class="mp-field"><span>Tariffa fotonotizie (€)</span><input data-mp3-in="photorate" min="0" step="any" type="number" value="22"/></label><label class="mp-field"><span>Altri compensi (€)</span><input data-mp3-in="other" min="0" step="any" type="number" value="0"/></label><label class="mp-field"><span>Ore effettive</span><input data-mp3-in="hours" min="0" step="any" type="number" value="5"/></label></div><div class="mp-fields2"><div class="mp-metric">Compenso maturato<strong data-mp3-out="total">—</strong></div><div class="mp-metric">Compenso orario lordo<strong data-mp3-out="hour">—</strong></div></div><p class="mp-note">Prima di imposte, contributi e costi professionali. Le tariffe sono modificabili; le quantità sono illustrative.</p></div><h5>Modello di riepilogo del turno</h5>
+<ul>
+<li>Data e ore effettive:</li>
+<li>Contenuti consegnati, distinti per formato:</li>
+<li>Compensi maturati:</li>
+<li>Contenuti in sospeso e prossima azione:</li>
+<li>Criticità operative rilevanti:</li>
+</ul>
+<p>La compilazione deve essere rapida; riutilizzare i dati già presenti nei registri.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form01"><h5>Registro del turno</h5><label class="mp-field"><span>Data e ore effettive</span><textarea data-mp-field="Data e ore effettive" rows="2"></textarea></label><label class="mp-field"><span>Contenuti consegnati, distinti per formato</span><textarea data-mp-field="Contenuti consegnati, distinti per formato" rows="2"></textarea></label><label class="mp-field"><span>Compensi maturati</span><textarea data-mp-field="Compensi maturati" rows="2"></textarea></label><label class="mp-field"><span>Contenuti in sospeso e prossima azione</span><textarea data-mp-field="Contenuti in sospeso e prossima azione" rows="2"></textarea></label><label class="mp-field"><span>Criticità operative rilevanti</span><textarea data-mp-field="Criticità operative rilevanti" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><span class="mp-status" role="status"></span></div></div><h4 class="mp-section">5. Aggiornamento ed evoluzione</h4>
+<p>Durante il Bilancio settimanale valutare continuità del lavoro, compensi maturati, difficoltà ricorrenti e sostenibilità. Demandare a Metodi operativi la creazione o revisione dei modelli, l'ottimizzazione delle ricerche, le procedure fotografiche e le automazioni utili.</p>
+<p>Confrontare i risultati di turni e formati comparabili. Non modificare la procedura sulla base di un singolo turno anomalo. Conservare le soluzioni che riducono il tempo senza compromettere la qualità.</p>
+<p>La collaborazione attuale è una fonte di reddito da preservare; le attività 04, 05, 08 e 09 perseguono la diversificazione e lo sviluppo professionale. Non assorbire sistematicamente il tempo destinato a queste attività con prolungamenti del turno, salvo necessità concordate.</p>
+<h4 class="mp-section">Note di elaborazione</h4>
+<p>Legenda e backup 51 consultati: il prossimo turno risulta venerdì 4 dicembre 2026, 14:00–19:00. Le ripartizioni temporali, il riepilogo e gli indicatori sono proposte da sperimentare. Tariffe e vincoli editoriali derivano dalle indicazioni precedenti, non da una verifica contrattuale attuale. Non sono stati consultati il CMS, i dati di traffico o le consegne della redazione. Non sono stati modificati il calendario e l'HTML.</p>
+</details><details class="mp-protocol" id="mp-protocol-02"><summary>02 · Spunti auto dei VIP</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> garantire un flusso continuativo di proposte editoriali per Auto dei VIP e Storie di auto, anticipando gli appuntamenti della settimana successiva.</p>
+<p><strong>Metodo:</strong> individuare personaggi di attualità, verificare il loro legame con il mondo automobilistico, controllare le fonti e la disponibilità fotografica, distinguere le due rubriche e costruire un calendario di proposte.</p>
+<p><strong>Sessione:</strong> domenica, 45 minuti.</p>
+<p><strong>Strumenti:</strong> palinsesti televisivi, calendari degli eventi, stampa italiana e internazionale, interviste, social, archivi editoriali e fotografici.</p>
+<p><strong>Risultato:</strong> una selezione di proposte documentate, pronta da sottoporre alla redazione.</p>
+<p><strong>Principio fondamentale:</strong> partire dall'attualità del personaggio e dalla solidità della storia, non semplicemente dalla sua notorietà.</p>
+</div><h4 class="mp-section">Parametri</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>02</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Lavoro</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>45 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Domenica</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Intermedio</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Garantire un flusso costante di proposte per Virgilio Motori, anticipando le opportunità legate all'attualità e valorizzando la capacità di iniziativa giornalistica.</p>
+<p>Predisporre un calendario per i sette giorni successivi con proposte pertinenti, fonti consultabili, agganci temporali e indicazioni sulla fattibilità fotografica. Conservare separatamente gli spunti validi che non hanno ancora un aggancio attuale.</p>
+<p>Puntare indicativamente a cinque proposte complessive, se sostenute dalle fonti e compatibili con le esigenze della redazione. Non imporre una quota per ciascuna rubrica. Una selezione più breve e documentata è preferibile a una lista completata artificialmente.</p>
+<p>La ricerca e la selezione degli spunti appartengono a questa attività; la stesura e la pubblicazione rientrano nel protocollo 01 – Turno Virgilio Motori.</p>
+<h4 class="mp-section">2. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Risorsa</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rai, Mediaset, TV8, La7 e altri palinsesti ufficiali</td>
+<td>Programmi, ospiti, date e orari</td>
+</tr>
+<tr>
+<td>Siti di distributori, cinema e piattaforme streaming</td>
+<td>Uscite cinematografiche e televisive</td>
+</tr>
+<tr>
+<td>Siti ufficiali di eventi, federazioni e organizzatori</td>
+<td>Appuntamenti sportivi, musicali e culturali</td>
+</tr>
+<tr>
+<td>Calendari biografici e archivi</td>
+<td>Compleanni e anniversari da verificare</td>
+</tr>
+<tr>
+<td>Stampa generalista, sportiva, di spettacolo e automobilistica</td>
+<td>Interviste, dichiarazioni ed episodi</td>
+</tr>
+<tr>
+<td>Profili social ufficiali e interviste video</td>
+<td>Materiali originali e riscontri</td>
+</tr>
+<tr>
+<td>Archivi della testata</td>
+<td>Controllo degli articoli precedenti</td>
+</tr>
+<tr>
+<td>Press media, Getty Images e materiali autorizzati</td>
+<td>Fattibilità fotografica</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Ricerca assistita, selezione, controllo e organizzazione</td>
+</tr>
+<tr>
+<td>Excel o Google Sheets</td>
+<td>Registro unico degli spunti</td>
+</tr>
+</tbody>
+</table></div>
+<p>Consultare fonti primarie quando disponibili. Non utilizzare siti di presunti patrimoni o collezioni di celebrità come unica prova. Non confondere l'accessibilità pubblica di un'immagine con il diritto di pubblicarla.</p>
+<h4 class="mp-section">3. Sequenza operativa</h4>
+<h5>3.1 – Preparazione dell'archivio</h5>
+<p>Recuperare le proposte già inviate, gli articoli pubblicati e gli spunti accantonati. Predisporre un registro unico per entrambe le rubriche.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo</th>
+<th scope="col">Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Personaggio</td>
+<td>Nome e ambito di notorietà</td>
+</tr>
+<tr>
+<td>Rubrica</td>
+<td>Auto dei VIP oppure Storie di auto</td>
+</tr>
+<tr>
+<td>Nucleo editoriale</td>
+<td>Veicolo personale o episodio autonomo</td>
+</tr>
+<tr>
+<td>Aggancio</td>
+<td>Evento, data, fonte e motivo della rilevanza attuale</td>
+</tr>
+<tr>
+<td>Fonti</td>
+<td>Link, data e fatto sostenuto</td>
+</tr>
+<tr>
+<td>Rapporto con il mezzo</td>
+<td>Proprietà, utilizzo, prestito, sponsorizzazione, guida sul set ecc.</td>
+</tr>
+<tr>
+<td>Immagini</td>
+<td>Fonte, pertinenza e disponibilità da verificare o confermata</td>
+</tr>
+<tr>
+<td>Precedenti</td>
+<td>Articoli e proposte già trattati</td>
+</tr>
+<tr>
+<td>Stato</td>
+<td>Da verificare, pronto, proposto, approvato, pubblicato, in archivio, scartato</td>
+</tr>
+<tr>
+<td>Prossima occasione</td>
+<td>Eventuale data o condizione di recupero</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non ricostruire tutta la storia editoriale prima di iniziare. Aggiornare il registro durante il lavoro e controllare i precedenti ogni volta che emerge un candidato.</p>
+<h5>3.2 – Individuazione degli agganci attuali</h5>
+<p>Esaminare la settimana da lunedì a domenica: ospiti televisivi, nuove uscite, eventi sportivi, spettacoli, anniversari, compleanni significativi, dichiarazioni recenti e altri avvenimenti verificabili.</p>
+<p>Partire dall'evento e risalire al personaggio, oppure partire da uno spunto già documentato e cercare una nuova occasione pertinente. Per gli anniversari verificare data e rilevanza; per la TV verificare la partecipazione effettivamente annunciata, non la sola presenza del programma nel palinsesto.</p>
+<p>Non considerare una presenza televisiva ricorrente automaticamente un buon aggancio. La notorietà, da sola, non basta. Non trasformare ogni ricorrenza in una proposta obbligatoria.</p>
+<h5>3.3 – Distinzione delle rubriche</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Criterio</th>
+<th scope="col">Auto dei VIP</th>
+<th scope="col">Storie di auto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nucleo</td>
+<td>Veicoli personali documentati</td>
+<td>Episodio automobilistico significativo e autonomo</td>
+</tr>
+<tr>
+<td>Domanda</td>
+<td>Quale auto o moto possiede o utilizza personalmente?</td>
+<td>Che cosa è accaduto e perché merita di essere raccontato?</td>
+</tr>
+<tr>
+<td>Prova</td>
+<td>Riscontro del rapporto effettivo con il mezzo</td>
+<td>Riscontro dell'episodio e del contesto</td>
+</tr>
+<tr>
+<td>Possibili casi</td>
+<td>Acquisto, collezione, auto personale, utilizzo documentato</td>
+<td>Veicolo sul set, incidente, viaggio, ricordo, scelta insolita, episodio storico</td>
+</tr>
+<tr>
+<td>Aggancio</td>
+<td>Attualità del personaggio o notizia automobilistica recente</td>
+<td>Rivelazione recente oppure attualità verificata del personaggio</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un'auto guidata sul set non dimostra che appartenga all'attore. Un'auto concessa da uno sponsor non va presentata come acquistata. Se la fonte documenta soltanto l'utilizzo, descriverlo come tale. Se un episodio significativo riguarda un'auto personale, scegliere la rubrica in base al nucleo narrativo, non alla sola presenza del veicolo.</p>
+<p>Per Storie di auto, quando l'episodio o la dichiarazione risalgono a tempo addietro, esplicitare perché se ne parla oggi. La data di ripubblicazione di una vecchia intervista non costituisce da sola una nuova rivelazione.</p>
+<h5>3.4 – Ricerca e verifica delle fonti</h5>
+<p>Cercare il nome del personaggio insieme a parole chiave in italiano e inglese, adattando la lingua al caso: auto, moto, garage, intervista, incidente, viaggio, set, car, motorcycle, collection, interview, bought, drove.</p>
+<p>Aprire le fonti e verificare che sostengano effettivamente l'affermazione. Registrare separatamente la fonte dell'aggancio attuale e quella della storia automobilistica. Se un'unica fonte sostiene entrambe, è sufficiente indicarlo.</p>
+<p>Distinguere dichiarazioni dirette, testimonianze, immagini, ricostruzioni giornalistiche e indiscrezioni. Cercare riscontri indipendenti quando il fatto è controverso o ambiguo. Più siti che riprendono la stessa notizia non costituiscono necessariamente più fonti indipendenti.</p>
+<p>Una fotografia può documentare la presenza accanto a un veicolo, ma non necessariamente la proprietà. Evitare identificazioni di modello o versione basate soltanto su immagini poco chiare.</p>
+<p>Se dopo circa cinque minuti di ricerca mirata non emerge un riscontro utile, accantonare provvisoriamente il candidato. Il limite è sperimentale: prolungare la ricerca soltanto se il potenziale editoriale lo giustifica.</p>
+<div class="mp-tool" id="mp-search02"><h5>Generatore di ricerche</h5><label class="mp-field"><span>Personaggio</span><input data-mp3-field="person" placeholder="Nome e cognome" type="text"/></label><label class="mp-field"><span>Rubrica</span><select data-mp3-field="rubric"><option value="vip">Auto dei VIP</option><option value="storie">Storie di auto</option></select></label><label class="mp-field"><span>Lingua</span><select data-mp3-field="lang"><option value="it">Italiano</option><option value="en">Inglese</option></select></label><div data-mp3-links=""></div></div><h5>3.5 – Controllo incrociato delle sovrapposizioni</h5>
+<p>Verificare il nome del personaggio nell'archivio interno e, se necessario, con ricerche mirate sul sito Virgilio Motori. Controllare anche le proposte non ancora pubblicate.</p>
+<p>Distinguere quattro situazioni:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Situazione</th>
+<th scope="col">Decisione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stesso personaggio, stesso veicolo o episodio, stesso angolo</td>
+<td>Non riproporre</td>
+</tr>
+<tr>
+<td>Stesso personaggio, fatto realmente nuovo</td>
+<td>Valutare la novità e il precedente</td>
+</tr>
+<tr>
+<td>Episodio autonomo e veicoli personali distinti</td>
+<td>Separare i due nuclei e preservare il materiale per occasioni differenti</td>
+</tr>
+<tr>
+<td>Sovrapposizione incerta</td>
+<td>Verificare prima di inviare</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non esaurire inutilmente tutto il materiale su un personaggio in un unico articolo. Non programmare due contenuti simili nella stessa settimana solo per aumentare il numero di proposte. Non introdurre un periodo di esclusione fisso: conta la novità effettiva.</p>
+<div class="mp-tool" id="mp-archive02"><h5>Ricerca dei precedenti editoriali</h5><label class="mp-field"><span>Nome del personaggio</span><input data-mp3-field="query" placeholder="Nome del personaggio" type="text"/></label><div class="mp-actions"><button data-mp3-search="" type="button">Cerca su Virgilio Motori</button></div><p class="mp-note">La ricerca Google integra il controllo dell’archivio, ma non garantisce un elenco esaustivo.</p></div><h5>3.6 – Fattibilità fotografica</h5>
+<p>Prima di inserire una proposta nella selezione definitiva, individuare almeno un percorso realistico per la copertina e le eventuali immagini interne.</p>
+<p>Verificare la disponibilità di fotografie del personaggio, del veicolo o dell'episodio, la corrispondenza del modello e della generazione, la fonte, le condizioni d'uso e i crediti. Un embed social può essere valutato secondo le regole editoriali e della piattaforma; non equivale a una licenza di riutilizzo della fotografia.</p>
+<p>Se manca un'immagine specifica, indicare un'alternativa pertinente e dichiararne il carattere illustrativo, quando appropriato. Non rappresentare un esemplare generico come quello posseduto dal personaggio.</p>
+<p>Contrassegnare le proposte con materiale non ancora verificato come condizionate, non come pronte.</p>
+<h5>3.7 – Selezione finale e calendario</h5>
+<p>Checklist per una proposta pronta:</p>
+<div class="mp-tool" data-mp-checklist="" id="mp-check02"><h5>Checklist della proposta</h5><p aria-live="polite" class="mp-count">0/7</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Aggancio attuale verificato, con data e fonte.</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Nucleo automobilistico documentato.</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Rubrica correttamente individuata.</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Rapporto con il veicolo descritto con precisione.</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Precedenti e sovrapposizioni controllati.</span></label><label class="mp-check"><input data-mp-field="5" type="checkbox"/><span>Percorso fotografico realistico, con verifiche residue esplicitate.</span></label><label class="mp-check"><input data-mp-field="6" type="checkbox"/><span>Sintesi breve, comprensibile e link effettivamente pertinenti.</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div>
+<p>Ordinare le proposte per data dell'aggancio, urgenza e interesse editoriale. Diversificare personaggi, ambiti e tipi di storia quando possibile. Non forzare l'equilibrio se mancano fonti adeguate.</p>
+<h5>3.8 – Modello di invio alla redazione</h5>
+<p>Ciao Laura, ciao Stefano,</p>
+<p>vi giro le proposte per Auto dei VIP e Storie di auto della prossima settimana:</p>
+<p><strong>[Giorno e data]</strong></p>
+<p>[Rubrica]: [personaggio] ([aggancio attuale e relativo appuntamento]) – [nucleo automobilistico in poche parole].</p>
+<p>[Fonte dell'aggancio]</p>
+<p>[Fonte o fonti della storia]</p>
+<p>[Eventuale nota sulla disponibilità fotografica]</p>
+<p>Ripetere il blocco per ogni proposta. Chiudere con un saluto. Inserire solo informazioni pertinenti alla valutazione redazionale; non scrivere l'articolo in anticipo. Il modello è adattabile alle abitudini di comunicazione già concordate.</p>
+<div class="mp-tool" id="mp-composer02"><h5>Compositore delle proposte settimanali</h5><div class="mp-actions"><button aria-pressed="true" data-mp3-tab="0" type="button">1</button><button aria-pressed="false" data-mp3-tab="1" type="button">2</button><button aria-pressed="false" data-mp3-tab="2" type="button">3</button><button aria-pressed="false" data-mp3-tab="3" type="button">4</button><button aria-pressed="false" data-mp3-tab="4" type="button">5</button></div><div data-mp3-panel="0"><label class="mp-field"><span>Giorno e data</span><input data-mp3-field="day" placeholder="Lunedì 7 dicembre" type="text"/></label><label class="mp-field"><span>Rubrica</span><select data-mp3-field="rubric"><option value="Auto dei VIP">Auto dei VIP</option><option value="Storie di auto">Storie di auto</option></select></label><label class="mp-field"><span>Personaggio</span><input data-mp3-field="person" placeholder="" type="text"/></label><label class="mp-field"><span>Aggancio attuale</span><textarea data-mp3-field="hook" placeholder="Programma, evento, anniversario..." rows="2"></textarea></label><label class="mp-field"><span>Nucleo automobilistico</span><textarea data-mp3-field="story" placeholder="La storia in poche parole" rows="2"></textarea></label><label class="mp-field"><span>Fonti</span><textarea data-mp3-field="sources" placeholder="Link alle fonti dell’aggancio e della storia" rows="2"></textarea></label><label class="mp-field"><span>Eventuale nota fotografica</span><textarea data-mp3-field="photo" placeholder="" rows="2"></textarea></label></div><div data-mp3-panel="1" hidden=""><label class="mp-field"><span>Giorno e data</span><input data-mp3-field="day" placeholder="Lunedì 7 dicembre" type="text"/></label><label class="mp-field"><span>Rubrica</span><select data-mp3-field="rubric"><option value="Auto dei VIP">Auto dei VIP</option><option value="Storie di auto">Storie di auto</option></select></label><label class="mp-field"><span>Personaggio</span><input data-mp3-field="person" placeholder="" type="text"/></label><label class="mp-field"><span>Aggancio attuale</span><textarea data-mp3-field="hook" placeholder="Programma, evento, anniversario..." rows="2"></textarea></label><label class="mp-field"><span>Nucleo automobilistico</span><textarea data-mp3-field="story" placeholder="La storia in poche parole" rows="2"></textarea></label><label class="mp-field"><span>Fonti</span><textarea data-mp3-field="sources" placeholder="Link alle fonti dell’aggancio e della storia" rows="2"></textarea></label><label class="mp-field"><span>Eventuale nota fotografica</span><textarea data-mp3-field="photo" placeholder="" rows="2"></textarea></label></div><div data-mp3-panel="2" hidden=""><label class="mp-field"><span>Giorno e data</span><input data-mp3-field="day" placeholder="Lunedì 7 dicembre" type="text"/></label><label class="mp-field"><span>Rubrica</span><select data-mp3-field="rubric"><option value="Auto dei VIP">Auto dei VIP</option><option value="Storie di auto">Storie di auto</option></select></label><label class="mp-field"><span>Personaggio</span><input data-mp3-field="person" placeholder="" type="text"/></label><label class="mp-field"><span>Aggancio attuale</span><textarea data-mp3-field="hook" placeholder="Programma, evento, anniversario..." rows="2"></textarea></label><label class="mp-field"><span>Nucleo automobilistico</span><textarea data-mp3-field="story" placeholder="La storia in poche parole" rows="2"></textarea></label><label class="mp-field"><span>Fonti</span><textarea data-mp3-field="sources" placeholder="Link alle fonti dell’aggancio e della storia" rows="2"></textarea></label><label class="mp-field"><span>Eventuale nota fotografica</span><textarea data-mp3-field="photo" placeholder="" rows="2"></textarea></label></div><div data-mp3-panel="3" hidden=""><label class="mp-field"><span>Giorno e data</span><input data-mp3-field="day" placeholder="Lunedì 7 dicembre" type="text"/></label><label class="mp-field"><span>Rubrica</span><select data-mp3-field="rubric"><option value="Auto dei VIP">Auto dei VIP</option><option value="Storie di auto">Storie di auto</option></select></label><label class="mp-field"><span>Personaggio</span><input data-mp3-field="person" placeholder="" type="text"/></label><label class="mp-field"><span>Aggancio attuale</span><textarea data-mp3-field="hook" placeholder="Programma, evento, anniversario..." rows="2"></textarea></label><label class="mp-field"><span>Nucleo automobilistico</span><textarea data-mp3-field="story" placeholder="La storia in poche parole" rows="2"></textarea></label><label class="mp-field"><span>Fonti</span><textarea data-mp3-field="sources" placeholder="Link alle fonti dell’aggancio e della storia" rows="2"></textarea></label><label class="mp-field"><span>Eventuale nota fotografica</span><textarea data-mp3-field="photo" placeholder="" rows="2"></textarea></label></div><div data-mp3-panel="4" hidden=""><label class="mp-field"><span>Giorno e data</span><input data-mp3-field="day" placeholder="Lunedì 7 dicembre" type="text"/></label><label class="mp-field"><span>Rubrica</span><select data-mp3-field="rubric"><option value="Auto dei VIP">Auto dei VIP</option><option value="Storie di auto">Storie di auto</option></select></label><label class="mp-field"><span>Personaggio</span><input data-mp3-field="person" placeholder="" type="text"/></label><label class="mp-field"><span>Aggancio attuale</span><textarea data-mp3-field="hook" placeholder="Programma, evento, anniversario..." rows="2"></textarea></label><label class="mp-field"><span>Nucleo automobilistico</span><textarea data-mp3-field="story" placeholder="La storia in poche parole" rows="2"></textarea></label><label class="mp-field"><span>Fonti</span><textarea data-mp3-field="sources" placeholder="Link alle fonti dell’aggancio e della storia" rows="2"></textarea></label><label class="mp-field"><span>Eventuale nota fotografica</span><textarea data-mp3-field="photo" placeholder="" rows="2"></textarea></label></div><p aria-live="polite" class="mp-note" data-mp3-filled="">Proposte compilate: 0/5</p><div class="mp-actions"><button data-mp3-copy="" type="button">Copia email completa</button><button data-mp3-clear="" type="button">Azzera</button><span class="mp-status" role="status"></span></div><details class="mp-preview"><summary>Anteprima email</summary><pre data-mp3-preview="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details><p class="mp-note">Verificare il testo prima dell’invio. I dati non vengono salvati automaticamente.</p></div><h5>3.9 – Struttura della sessione</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recuperare archivio, proposte e appuntamenti già noti</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Consultare palinsesti, uscite, eventi e ricorrenze</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>Ricercare e verificare i nuclei automobilistici</td>
+<td style="text-align:right">20</td>
+</tr>
+<tr>
+<td>Controllare sovrapposizioni, immagini e selezione</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Preparare il calendario e registrare il prossimo passaggio</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">45</td>
+</tr>
+</tbody>
+</table></div>
+<p>La verifica delle immagini e dei precedenti può avvenire già durante la ricerca. Se i cinque minuti finali non bastano per completare un controllo essenziale, ridurre il numero delle proposte o contrassegnarle come condizionate. Non sacrificare la verifica per rispettare il cronometro.</p>
+<p>Modalità ridotta: 3 minuti per recuperare gli spunti disponibili, 9 per verificare e selezionare almeno uno spunto se fattibile, 3 per aggiornare il registro e predisporre l'eventuale invio. Totale 15 minuti. Non recuperare automaticamente le sessioni saltate; rispettare gli impegni effettivamente concordati.</p>
+<p>Prima sessione: recuperare le ultime proposte, verificare gli appuntamenti della settimana seguente, partire dagli spunti già documentati e completare una selezione pronta. Costruire il registro progressivamente, senza dedicare tutta la sessione alla sua impostazione.</p>
+<p>Calendario verificato nel backup 51, successive sessioni al 3 dicembre 2026:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Data</th>
+<th scope="col">Orario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6 dicembre</td>
+<td>16:15–17:00</td>
+</tr>
+<tr>
+<td>13 dicembre</td>
+<td>16:15–17:00</td>
+</tr>
+<tr>
+<td>20 dicembre</td>
+<td>16:40–17:25</td>
+</tr>
+<tr>
+<td>27 dicembre</td>
+<td>16:15–17:00</td>
+</tr>
+<tr>
+<td>3 gennaio</td>
+<td>19:15–20:00</td>
+</tr>
+</tbody>
+</table></div>
+<h5>3.10 – Gestione delle difficoltà</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pochi appuntamenti interessanti</td>
+<td>Consultare uscite, sport, anniversari e dichiarazioni recenti</td>
+</tr>
+<tr>
+<td>Personaggio interessante ma nessuna fonte automobilistica</td>
+<td>Accantonare senza inventare</td>
+</tr>
+<tr>
+<td>Storia documentata ma priva di attualità</td>
+<td>Archiviare per una futura occasione</td>
+</tr>
+<tr>
+<td>Fonte ambigua sul possesso</td>
+<td>Descrivere il solo rapporto accertato o sospendere</td>
+</tr>
+<tr>
+<td>Articolo simile già pubblicato</td>
+<td>Cercare un fatto autonomo o scartare</td>
+</tr>
+<tr>
+<td>Immagini insufficienti</td>
+<td>Cercare alternative autorizzate o segnalare la condizione</td>
+</tr>
+<tr>
+<td>Ricerca troppo lunga</td>
+<td>Limitare l'approfondimento e passare al candidato successivo</td>
+</tr>
+<tr>
+<td>Notizia sopraggiunta dopo l'invio</td>
+<td>Aggiornare la proposta se ancora pertinente</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">4. Verifica dei risultati</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proposte documentate</td>
+<td>Capacità di generare spunti utilizzabili</td>
+</tr>
+<tr>
+<td>Proposte inviate</td>
+<td>Iniziativa editoriale effettiva</td>
+</tr>
+<tr>
+<td>Proposte approvate</td>
+<td>Riscontro della redazione</td>
+</tr>
+<tr>
+<td>Articoli pubblicati</td>
+<td>Conversione delle proposte in produzione</td>
+</tr>
+<tr>
+<td>Proposte respinte o sospese e motivo noto</td>
+<td>Individuazione delle criticità</td>
+</tr>
+<tr>
+<td>Tempo effettivo</td>
+<td>Sostenibilità della procedura</td>
+</tr>
+<tr>
+<td>Spunti archiviati con possibile occasione futura</td>
+<td>Disponibilità di materiale riutilizzabile</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tasso di approvazione = proposte approvate / proposte con esito definitivo × 100. Non includere nel denominatore le proposte ancora in attesa. Se il denominatore è zero, il tasso non è calcolabile. Distinguere il rifiuto esplicito dalla mancata risposta o da un rinvio.</p>
+<p>Esempio puramente illustrativo: 5 proposte inviate, 3 approvate, 1 respinta e 1 in attesa. Tasso di approvazione = 3/4 = 75%. Non è un obiettivo minimo.</p>
+<p>Riepilogo essenziale: settimana, proposte inviate per rubrica, esiti noti, contenuti pubblicati, spunti da recuperare, tempo investito e criticità principale. Registrare solo dati disponibili. Non attribuire un insuccesso editoriale alla sola qualità dello spunto quando la motivazione non è nota.</p>
+<div class="mp-tool" data-mp3-calc="" id="mp-calc02"><h5>Riscontro delle proposte editoriali</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Approvate</span><input data-mp3-in="approved" min="0" step="any" type="number" value="3"/></label><label class="mp-field"><span>Respinte</span><input data-mp3-in="rejected" min="0" step="any" type="number" value="1"/></label><label class="mp-field"><span>In attesa</span><input data-mp3-in="pending" min="0" step="any" type="number" value="1"/></label></div><div class="mp-fields2"><div class="mp-metric">Proposte complessive<strong data-mp3-out="total">—</strong></div><div class="mp-metric">Tasso di approvazione<strong data-mp3-out="rate">—</strong></div></div><p class="mp-note">Il tasso considera soltanto le proposte con esito definitivo.</p></div><div class="mp-tool" data-mp-form="" id="mp-form02"><h5>Riepilogo settimanale</h5><label class="mp-field"><span>Settimana</span><textarea data-mp-field="Settimana" rows="2"></textarea></label><label class="mp-field"><span>Proposte Auto dei VIP</span><textarea data-mp-field="Proposte Auto dei VIP" rows="2"></textarea></label><label class="mp-field"><span>Proposte Storie di auto</span><textarea data-mp-field="Proposte Storie di auto" rows="2"></textarea></label><label class="mp-field"><span>Esiti noti</span><textarea data-mp-field="Esiti noti" rows="2"></textarea></label><label class="mp-field"><span>Articoli pubblicati</span><textarea data-mp-field="Articoli pubblicati" rows="2"></textarea></label><label class="mp-field"><span>Spunti da recuperare</span><textarea data-mp-field="Spunti da recuperare" rows="2"></textarea></label><label class="mp-field"><span>Tempo investito</span><textarea data-mp-field="Tempo investito" rows="2"></textarea></label><label class="mp-field"><span>Criticità principale</span><textarea data-mp-field="Criticità principale" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><span class="mp-status" role="status"></span></div></div><h4 class="mp-section">5. Aggiornamento ed evoluzione</h4>
+<p>Durante il Bilancio settimanale esaminare gli esiti e la sostenibilità. Dopo quattro sessioni, confrontare le fonti che generano più proposte documentate, i tipi di aggancio, i tempi di verifica e le cause note di esclusione. Non trarre conclusioni definitive da pochi casi.</p>
+<p>Attraverso Metodi operativi migliorare la ricerca, i modelli di proposta e il controllo delle sovrapposizioni. Un eventuale sistema automatico di raccolta degli appuntamenti dovrà ridurre il lavoro senza sostituire la verifica giornalistica. Non creare nuovi appuntamenti o automazioni in questa fase.</p>
+<p>Collegamenti: protocollo 01 per la produzione degli articoli; 03 per la distinta pianificazione delle fotonotizie; 32 per i metodi di ricerca e archiviazione; 51 per l'ottimizzazione; 10 per la verifica complessiva.</p>
+<p>Il valore dell'attività consiste nell'anticipare opportunità editoriali utilizzabili, non nell'accumulare nomi di personaggi.</p>
+<h4 class="mp-section">Note di elaborazione</h4>
+<p>Legenda e calendario consultati nei file My Day disponibili. Numero indicativo di proposte, ripartizione dei minuti, soglia di ricerca e revisione dopo quattro sessioni sono proposte da sperimentare. Non sono stati verificati i palinsesti attuali, gli archivi redazionali o le licenze fotografiche: questo documento definisce una procedura, non una selezione effettiva di spunti. Calendario e HTML invariati. I moduli sono conservati come testo e formule, non come widget interattivi.</p>
+</details><details class="mp-protocol" id="mp-protocol-03"><summary>03 · Spunti fotonotizie</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> garantire una disponibilità continuativa di proposte per le fotonotizie di Virgilio Motori, anche nei periodi con poche presentazioni automobilistiche.</p>
+<p><strong>Metodo:</strong> monitorare le novità, individuare anniversari e modelli appena usciti di produzione, verificare la disponibilità delle fotografie e alimentare un archivio di proposte utilizzabili.</p>
+<p><strong>Sessione:</strong> giovedì, 45 minuti.</p>
+<p><strong>Composizione ideale di ogni tornata:</strong> due novità destinate al grande pubblico, due sportive o supercar e una retrospettiva storica.</p>
+<p><strong>Limite editoriale:</strong> massimo dieci fotonotizie al mese, secondo le indicazioni ricevute dalla redazione.</p>
+<p><strong>Principio fondamentale:</strong> non basta trovare un'automobile interessante. Occorrono un motivo per parlarne, materiale fotografico adeguato e una storia da raccontare attraverso le immagini.</p>
+</div><h4 class="mp-section">Parametri</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>03</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Lavoro</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>45 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Giovedì</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Intermedio</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Garantire un flusso di proposte documentate per Virgilio Motori, diversificando i contenuti e anticipando le opportunità editoriali. Preparare tornate di cinque proposte, secondo le necessità della redazione, e conservare in archivio gli spunti validi non ancora utilizzati.</p>
+<p>La frequenza settimanale della ricerca non implica l'invio settimanale di cinque proposte: il limite comunicato è di dieci fotonotizie al mese. Distinguere proposte inviate, incarichi approvati e contenuti effettivamente realizzati. Verificare con la redazione eventuali variazioni del limite o del criterio di conteggio.</p>
+<p>L'attività comprende ricerca, verifica e selezione; la realizzazione delle fotonotizie rientra nel protocollo 01 – Turno Virgilio Motori.</p>
+<h4 class="mp-section">2. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Risorsa</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Radar automobilistici quotidiani</td>
+<td>Individuazione di novità e spunti internazionali</td>
+</tr>
+<tr>
+<td>Stampa specializzata</td>
+<td>Scoperta di presentazioni, versioni e fine produzione</td>
+</tr>
+<tr>
+<td>Press media delle Case</td>
+<td>Comunicati, specifiche e fotografie ufficiali</td>
+</tr>
+<tr>
+<td>Archivi storici dei costruttori</td>
+<td>Anniversari, generazioni e retrospettive</td>
+</tr>
+<tr>
+<td>Calendari dei saloni e degli eventi</td>
+<td>Anticipazione delle presentazioni</td>
+</tr>
+<tr>
+<td>Getty Images</td>
+<td>Ricerca fotografica secondo gli accessi e le licenze disponibili</td>
+</tr>
+<tr>
+<td>Archivio Virgilio Motori</td>
+<td>Controllo dei precedenti</td>
+</tr>
+<tr>
+<td>Excel o Google Sheets</td>
+<td>Archivio delle proposte e controllo del limite mensile</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Ricerca assistita, classificazione e preparazione delle proposte</td>
+</tr>
+</tbody>
+</table></div>
+<p>Riferimenti di partenza: <a href="https://www.media.stellantis.com/" rel="noopener noreferrer" target="_blank">Stellantis Media</a>, <a href="https://www.volkswagen-newsroom.com/" rel="noopener noreferrer" target="_blank">Volkswagen Newsroom</a>, <a href="https://www.press.bmwgroup.com/" rel="noopener noreferrer" target="_blank">BMW Group PressClub</a>, <a href="https://www.audi-mediacenter.com/" rel="noopener noreferrer" target="_blank">Audi MediaCenter</a>, <a href="https://newsroom.porsche.com/" rel="noopener noreferrer" target="_blank">Porsche Newsroom</a>, <a href="https://media.renault.com/" rel="noopener noreferrer" target="_blank">Renault Media</a>, <a href="https://www.ferrari.com/it-IT/media-centre" rel="noopener noreferrer" target="_blank">Ferrari Media Centre</a>, <a href="https://www.globalsuzuki.com/globalnews/" rel="noopener noreferrer" target="_blank">Suzuki Global News</a>. Non sono stati verificati nuovamente in questa elaborazione; accesso e condizioni d'uso vanno controllati sui singoli materiali. Conservare i collegamenti alle pagine specifiche, non soltanto alle homepage. Non acquistare accessi aggiuntivi senza una necessità concordata.</p>
+<h4 class="mp-section">3. Sequenza operativa</h4>
+<h5>3.1 – Archivio delle proposte</h5>
+<p>Recuperare gli spunti esistenti. Predisporre un registro unico denominato Spunti fotonotizie, da aggiornare durante il lavoro.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo</th>
+<th scope="col">Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Marca e modello</td>
+<td>Versione, generazione o denominazione esatta</td>
+</tr>
+<tr>
+<td>Categoria editoriale</td>
+<td>Grande pubblico, sportiva/supercar, retrospettiva</td>
+</tr>
+<tr>
+<td>Tipo di notizia</td>
+<td>Debutto, aggiornamento, concept, versione speciale, anniversario, fine produzione</td>
+</tr>
+<tr>
+<td>Aggancio</td>
+<td>Fatto, data e motivo per parlarne ora</td>
+</tr>
+<tr>
+<td>Fonte</td>
+<td>Collegamento al comunicato o alla documentazione</td>
+</tr>
+<tr>
+<td>Materiale fotografico</td>
+<td>Link diretto alla galleria o agli asset pertinenti</td>
+</tr>
+<tr>
+<td>Verifica fotografica</td>
+<td>Copertura, accessibilità, condizioni d'uso e crediti</td>
+</tr>
+<tr>
+<td>Precedenti</td>
+<td>Articoli e proposte già trattati</td>
+</tr>
+<tr>
+<td>Priorità</td>
+<td>Immediata, programmabile, da verificare</td>
+</tr>
+<tr>
+<td>Stato</td>
+<td>Da verificare, pronta, in archivio, proposta, approvata, pubblicata, scartata</td>
+</tr>
+<tr>
+<td>Recupero</td>
+<td>Data o condizione utile per riesaminare lo spunto</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non archiviare indiscriminatamente ogni modello. Una proposta conservata deve avere un potenziale editoriale riconoscibile e una ragione per essere recuperata. Non ricostruire tutto l'archivio prima di iniziare.</p>
+<h5>3.2 – Composizione delle tornate</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Categoria</th>
+<th scope="col" style="text-align:right">Numero indicativo</th>
+<th scope="col">Esempi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Novità destinate al grande pubblico</td>
+<td style="text-align:right">2</td>
+<td>Citycar, utilitarie, berline, crossover, SUV di interesse diffuso</td>
+</tr>
+<tr>
+<td>Sportive o supercar</td>
+<td style="text-align:right">2</td>
+<td>Modelli ad alte prestazioni, versioni sportive, supercar</td>
+</tr>
+<tr>
+<td>Retrospettiva storica</td>
+<td style="text-align:right">1</td>
+<td>Anniversari, fine produzione, evoluzione di un modello</td>
+</tr>
+</tbody>
+</table></div>
+<p>Classificare in base al nucleo editoriale. Una versione sportiva di un modello di massa può rientrare tra le sportive; una supercar storica trattata per un anniversario può rientrare nella retrospettiva. Un singolo spunto occupa un solo posto.</p>
+<p>La composizione 2+2+1 è il criterio preferenziale, non un motivo per proporre contenuti deboli. Se manca una categoria, proseguire la ricerca o segnalare la composizione alternativa. Non trasformare il limite di dieci contenuti mensili in un minimo da raggiungere a ogni costo.</p>
+<h5>3.3 – Ricerca delle novità</h5>
+<p>Consultare i radar, i comunicati e le sezioni delle novità dei costruttori, concentrandosi indicativamente sugli ultimi sette giorni e sulle presentazioni imminenti già annunciate pubblicamente. Estendere l'intervallo se necessario.</p>
+<p>Verificare nuovi modelli, concept car, aggiornamenti di gamma, restyling e versioni speciali. Distinguere un debutto mondiale da una presentazione locale, l'annuncio dall'effettivo lancio e un concept da un modello di serie. Per le novità destinate al grande pubblico, valutare la pertinenza per il lettore italiano, senza presumere la commercializzazione in Italia.</p>
+<p>Non usare come nuovo un comunicato ripubblicato se il fatto è già noto. Non includere indiscrezioni prive di riscontro come presentazioni confermate. Rispettare eventuali embarghi.</p>
+<h5>3.4 – Ricerca delle retrospettive</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Filone</th>
+<th scope="col">Verifica necessaria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anniversario di un modello</td>
+<td>Data esatta e natura della ricorrenza: debutto, produzione o commercializzazione</td>
+</tr>
+<tr>
+<td>Fine produzione</td>
+<td>Conferma, mercato interessato, generazione e data</td>
+</tr>
+<tr>
+<td>Evoluzione di un modello</td>
+<td>Cronologia delle generazioni e materiale fotografico rappresentativo</td>
+</tr>
+<tr>
+<td>Ricorrenza di un marchio o di un evento</td>
+<td>Legame automobilistico concreto e nucleo narrativo circoscritto</td>
+</tr>
+</tbody>
+</table></div>
+<p>Consultare gli anniversari delle prossime settimane e, indicativamente, dei successivi 30–60 giorni. Registrare la finestra utile per la pubblicazione. Verificare se il costruttore ha pubblicato una celebrazione recente, una galleria storica o un comunicato dedicato. Una celebrazione ufficiale recente può offrire un aggancio ulteriore rispetto alla data originaria.</p>
+<p>Per le auto uscite di produzione distinguere la cessazione globale dalla fine delle vendite in un singolo mercato, il termine di una generazione dall'abbandono del modello e l'annuncio dalla cessazione effettiva.</p>
+<p>Non richiedere una presentazione nuova per ogni fotonotizia: le retrospettive permettono di mantenere continuità anche nelle settimane meno ricche di novità.</p>
+<h5>3.5 – Verifica fotografica</h5>
+<p>Aprire le pagine specifiche dei press media e controllare il materiale effettivamente disponibile prima di considerare pronta la proposta.</p>
+<p>Checklist fotografica: corrispondenza di modello, versione e generazione; accessibilità effettiva dei file; qualità e risoluzione adeguate alle esigenze redazionali; varietà delle inquadrature; copertura del nucleo narrativo; condizioni d'uso e crediti; eventuali embarghi o limitazioni; collegamenti diretti agli asset o alla galleria specifica.</p>
+<p>Per le novità cercare, quando pertinenti, esterni, interni, dettagli, elementi tecnici e immagini dinamiche. Non stabilire un numero minimo di fotografie senza conoscere le specifiche redazionali. Per una retrospettiva dedicata a più generazioni, verificare la copertura di ciascuna generazione prevista, evitando di confondere restyling, versioni e modelli. Se la copertura è incompleta, restringere il taglio oppure sospendere la proposta.</p>
+<p>Non confondere una homepage, una pagina generica o una miniatura con la disponibilità effettiva di fotografie utilizzabili. La presenza su un press media non implica automaticamente una licenza per qualsiasi uso. Getty è un'alternativa soltanto se gli asset sono accessibili e autorizzati per l'impiego previsto.</p>
+<div class="mp-tool" data-mp-checklist="" id="mp-check03-photo"><h5>Checklist fotografica</h5><p aria-live="polite" class="mp-count">0/8</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Corrispondenza di modello, versione e generazione</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Accessibilità effettiva delle fotografie</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Qualità e risoluzione adeguate</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Varietà delle inquadrature</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Copertura del nucleo narrativo</span></label><label class="mp-check"><input data-mp-field="5" type="checkbox"/><span>Condizioni d’uso e crediti verificati</span></label><label class="mp-check"><input data-mp-field="6" type="checkbox"/><span>Eventuali embarghi e limitazioni controllati</span></label><label class="mp-check"><input data-mp-field="7" type="checkbox"/><span>Collegamenti diretti alle gallerie o agli asset</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div><h5>3.6 – Controllo dei precedenti e selezione</h5>
+<p>Cercare marca, modello, versione e nucleo editoriale nell'archivio interno e sul sito Virgilio Motori. Per la ricerca esterna utilizzare, ad esempio, site:virgilio.it/motori/ "marca modello". Il motore di ricerca non garantisce un elenco esaustivo.</p>
+<p>Una fotonotizia già realizzata sullo stesso modello e sullo stesso fatto non va riproposta. Una notizia testuale precedente non esclude automaticamente una fotonotizia se esiste un taglio visivo autonomo e la redazione lo ritiene utile. Verificare anche le proposte in attesa.</p>
+<p>Checklist della proposta: aggancio verificato; fonte consultata; categoria coerente; precedenti controllati; materiale fotografico sufficiente e pertinente; condizioni d'uso e accessibilità verificate o verifiche residue esplicitate; spazio nel limite mensile verificato prima della programmazione.</p>
+<p>Classificare come pronta una proposta che soddisfa i requisiti essenziali. Contrassegnare come condizionata una proposta con verifiche residue, senza presentarla come già fattibile. Archiviare gli spunti programmabili e scartare quelli privi di fondamento.</p>
+<div class="mp-tool" id="mp-archive03"><h5>Ricerca dei precedenti editoriali</h5><label class="mp-field"><span>Marca e modello</span><input data-mp3-field="query" placeholder="Marca e modello" type="text"/></label><div class="mp-actions"><button data-mp3-search="" type="button">Cerca su Virgilio Motori</button></div><p class="mp-note">La ricerca Google integra il controllo dell’archivio, ma non garantisce un elenco esaustivo.</p></div><div class="mp-tool" data-mp-checklist="" id="mp-check03-proposal"><h5>Verifica finale della proposta</h5><p aria-live="polite" class="mp-count">0/7</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Aggancio verificato</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Fonte consultata</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Categoria editoriale coerente</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Precedenti controllati</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Materiale fotografico sufficiente e pertinente</span></label><label class="mp-check"><input data-mp-field="5" type="checkbox"/><span>Accessibilità e condizioni d’uso verificate o verifiche residue esplicitate</span></label><label class="mp-check"><input data-mp-field="6" type="checkbox"/><span>Spazio nel limite mensile verificato prima della programmazione</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div><h5>3.7 – Limite mensile e gestione dell'archivio</h5>
+<p>Registrare per ciascun mese fotonotizie già realizzate, approvate e non ancora realizzate, proposte in attesa e spunti in archivio. Calcolare la capacità residua non impegnata = massimo(0; limite mensile − realizzate − approvate ancora da realizzare nello stesso mese). Contare ogni incarico una sola volta. Le proposte in attesa non occupano automaticamente un posto, ma devono essere considerate per evitare sovrapposizioni di approvazioni.</p>
+<p>Esempio illustrativo: 4 realizzate, 3 approvate ancora da realizzare, 2 in attesa. Capacità non impegnata = 3; se entrambe le proposte in attesa vengono approvate per lo stesso mese, resta 1 posto. Il calcolo è gestionale e non sostituisce le indicazioni della redazione.</p>
+<p>Se il limite è già impegnato, utilizzare la sessione per preparare il mese seguente o aggiornare l'archivio. Dare priorità agli spunti con una finestra di attualità breve; conservare quelli recuperabili senza perdere rilevanza. Riesaminare gli spunti prima di riproporli, perché fonti, fotografie e attualità possono cambiare.</p>
+<div class="mp-tool" data-mp3-calc="" id="mp-calc03"><h5>Capacità editoriale mensile</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Limite mensile</span><input data-mp3-in="limit" min="0" step="any" type="number" value="10"/></label><label class="mp-field"><span>Fotonotizie realizzate</span><input data-mp3-in="done" min="0" step="any" type="number" value="4"/></label><label class="mp-field"><span>Approvate da realizzare</span><input data-mp3-in="approved" min="0" step="any" type="number" value="3"/></label><label class="mp-field"><span>Proposte in attesa</span><input data-mp3-in="pending" min="0" step="any" type="number" value="2"/></label></div><div class="mp-fields2"><div class="mp-metric">Posti non impegnati<strong data-mp3-out="free">—</strong></div><div class="mp-metric">Residuo se approvate tutte le proposte in attesa<strong data-mp3-out="potential">—</strong></div></div><p class="mp-note">Contare ogni incarico una sola volta e soltanto nel mese considerato. Un residuo negativo segnala un possibile superamento.</p></div><h5>3.8 – Preparazione dell'invio</h5>
+<p>Preparare un'email sintetica con le cinque proposte, o con la selezione effettivamente necessaria. Modello:</p>
+<p>Ciao Laura, ciao Stefano,</p>
+<p>vi giro cinque nuove proposte per le fotonotizie:</p>
+<p>[Marca e modello] ([eventuale angolo editoriale])</p>
+<p>[Link alla fonte o al comunicato]</p>
+<p>[Link alla galleria specifica, se separata]</p>
+<p>[Eventuale nota essenziale sulle immagini o verifiche residue]</p>
+<p>Ripetere il blocco per ogni proposta. Chiudere con un saluto. Non scrivere le fotonotizie in anticipo e non inserire informazioni superflue. Registrare data di invio, esito e mese di eventuale realizzazione.</p>
+<div class="mp-tool" id="mp-composer03"><h5>Compositore delle proposte</h5><div class="mp-actions"><button aria-pressed="true" data-mp3-tab="0" type="button">1</button><button aria-pressed="false" data-mp3-tab="1" type="button">2</button><button aria-pressed="false" data-mp3-tab="2" type="button">3</button><button aria-pressed="false" data-mp3-tab="3" type="button">4</button><button aria-pressed="false" data-mp3-tab="4" type="button">5</button></div><div data-mp3-panel="0"><p class="mp-note">Categoria prevista: Grande pubblico</p><label class="mp-field"><span>Marca e modello</span><input data-mp3-field="model" placeholder="" type="text"/></label><label class="mp-field"><span>Eventuale angolo editoriale</span><textarea data-mp3-field="angle" placeholder="Anniversario, fine produzione, retrospettiva..." rows="2"></textarea></label><label class="mp-field"><span>Fonte o comunicato</span><textarea data-mp3-field="source" placeholder="" rows="2"></textarea></label><label class="mp-field"><span>Galleria fotografica, se separata</span><textarea data-mp3-field="photos" placeholder="" rows="2"></textarea></label><label class="mp-field"><span>Eventuale nota</span><textarea data-mp3-field="note" placeholder="" rows="2"></textarea></label></div><div data-mp3-panel="1" hidden=""><p class="mp-note">Categoria prevista: Grande pubblico</p><label class="mp-field"><span>Marca e modello</span><input data-mp3-field="model" placeholder="" type="text"/></label><label class="mp-field"><span>Eventuale angolo editoriale</span><textarea data-mp3-field="angle" placeholder="Anniversario, fine produzione, retrospettiva..." rows="2"></textarea></label><label class="mp-field"><span>Fonte o comunicato</span><textarea data-mp3-field="source" placeholder="" rows="2"></textarea></label><label class="mp-field"><span>Galleria fotografica, se separata</span><textarea data-mp3-field="photos" placeholder="" rows="2"></textarea></label><label class="mp-field"><span>Eventuale nota</span><textarea data-mp3-field="note" placeholder="" rows="2"></textarea></label></div><div data-mp3-panel="2" hidden=""><p class="mp-note">Categoria prevista: Sportiva o supercar</p><label class="mp-field"><span>Marca e modello</span><input data-mp3-field="model" placeholder="" type="text"/></label><label class="mp-field"><span>Eventuale angolo editoriale</span><textarea data-mp3-field="angle" placeholder="Anniversario, fine produzione, retrospettiva..." rows="2"></textarea></label><label class="mp-field"><span>Fonte o comunicato</span><textarea data-mp3-field="source" placeholder="" rows="2"></textarea></label><label class="mp-field"><span>Galleria fotografica, se separata</span><textarea data-mp3-field="photos" placeholder="" rows="2"></textarea></label><label class="mp-field"><span>Eventuale nota</span><textarea data-mp3-field="note" placeholder="" rows="2"></textarea></label></div><div data-mp3-panel="3" hidden=""><p class="mp-note">Categoria prevista: Sportiva o supercar</p><label class="mp-field"><span>Marca e modello</span><input data-mp3-field="model" placeholder="" type="text"/></label><label class="mp-field"><span>Eventuale angolo editoriale</span><textarea data-mp3-field="angle" placeholder="Anniversario, fine produzione, retrospettiva..." rows="2"></textarea></label><label class="mp-field"><span>Fonte o comunicato</span><textarea data-mp3-field="source" placeholder="" rows="2"></textarea></label><label class="mp-field"><span>Galleria fotografica, se separata</span><textarea data-mp3-field="photos" placeholder="" rows="2"></textarea></label><label class="mp-field"><span>Eventuale nota</span><textarea data-mp3-field="note" placeholder="" rows="2"></textarea></label></div><div data-mp3-panel="4" hidden=""><p class="mp-note">Categoria prevista: Retrospettiva storica</p><label class="mp-field"><span>Marca e modello</span><input data-mp3-field="model" placeholder="" type="text"/></label><label class="mp-field"><span>Eventuale angolo editoriale</span><textarea data-mp3-field="angle" placeholder="Anniversario, fine produzione, retrospettiva..." rows="2"></textarea></label><label class="mp-field"><span>Fonte o comunicato</span><textarea data-mp3-field="source" placeholder="" rows="2"></textarea></label><label class="mp-field"><span>Galleria fotografica, se separata</span><textarea data-mp3-field="photos" placeholder="" rows="2"></textarea></label><label class="mp-field"><span>Eventuale nota</span><textarea data-mp3-field="note" placeholder="" rows="2"></textarea></label></div><p aria-live="polite" class="mp-note" data-mp3-filled="">Proposte compilate: 0/5</p><div class="mp-actions"><button data-mp3-copy="" type="button">Copia email completa</button><button data-mp3-clear="" type="button">Azzera</button><span class="mp-status" role="status"></span></div><details class="mp-preview"><summary>Anteprima email</summary><pre data-mp3-preview="" style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details><p class="mp-note">Verificare il testo prima dell’invio. I dati non vengono salvati automaticamente.</p></div><h5>3.9 – Struttura della sessione</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recuperare archivio, esiti e capacità mensile</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Monitorare le novità automobilistiche</td>
+<td style="text-align:right">12</td>
+</tr>
+<tr>
+<td>Ricercare anniversari e fine produzione</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td>Verificare fonti, fotografie e precedenti</td>
+<td style="text-align:right">15</td>
+</tr>
+<tr>
+<td>Preparare la selezione e aggiornare l'archivio</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">45</td>
+</tr>
+</tbody>
+</table></div>
+<p>La verifica può avvenire durante la ricerca. Se un controllo richiede più tempo, ridurre la selezione o conservare la proposta come condizionata. Non sacrificare la verifica per rispettare il cronometro.</p>
+<p>Modalità ridotta: 3 minuti per recuperare gli spunti, 9 per verificare una proposta o aggiornare una galleria, 3 per registrare il risultato. Totale 15 minuti. Non accumulare automaticamente le sessioni saltate.</p>
+<p>Prima sessione effettiva: recuperare le ultime proposte, verificare lo spazio mensile, selezionare gli spunti già documentati e cercare soltanto le categorie mancanti. Non dedicare tutta la sessione alla creazione del registro.</p>
+<p>Calendario verificato nel backup 51 (dal 3 dicembre 2026 al 7 gennaio 2027):</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Data</th>
+<th scope="col">Orario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3 dicembre</td>
+<td>15:15–16:00</td>
+</tr>
+<tr>
+<td>10 dicembre</td>
+<td>20:30–21:15</td>
+</tr>
+<tr>
+<td>17 dicembre</td>
+<td>12:15–13:00</td>
+</tr>
+<tr>
+<td>24 dicembre</td>
+<td>20:35–21:20</td>
+</tr>
+<tr>
+<td>31 dicembre</td>
+<td>20:30–21:15</td>
+</tr>
+<tr>
+<td>7 gennaio</td>
+<td>15:15–16:00</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le sessioni del 24 e 31 dicembre possono essere dedicate all'archivio o alla preparazione di proposte future, senza obbligo di invio durante le festività. Il calendario non viene modificato.</p>
+<h5>3.10 – Gestione delle difficoltà</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Poche novità</td>
+<td>Recuperare spunti ancora attuali e cercare ricorrenze o fine produzione</td>
+</tr>
+<tr>
+<td>Manca una categoria</td>
+<td>Cercare fonti mirate o motivare una composizione alternativa</td>
+</tr>
+<tr>
+<td>Galleria generica</td>
+<td>Cercare il collegamento specifico e aprire gli asset</td>
+</tr>
+<tr>
+<td>Immagini insufficienti</td>
+<td>Cercare alternative autorizzate o circoscrivere il taglio</td>
+</tr>
+<tr>
+<td>Press media non accessibile</td>
+<td>Verificare accessi autorizzati o alternative; non aggirare restrizioni</td>
+</tr>
+<tr>
+<td>Anniversario incerto</td>
+<td>Verificare la data e la natura della ricorrenza</td>
+</tr>
+<tr>
+<td>Modello già trattato</td>
+<td>Individuare un nucleo nuovo oppure scartare</td>
+</tr>
+<tr>
+<td>Limite mensile raggiunto</td>
+<td>Preparare l'archivio del mese successivo</td>
+</tr>
+<tr>
+<td>Spunto scaduto</td>
+<td>Riesaminare l'aggancio o rimuoverlo dalla selezione</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">4. Verifica dei risultati</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proposte pronte per categoria</td>
+<td>Disponibilità e diversificazione</td>
+</tr>
+<tr>
+<td>Proposte inviate e approvate</td>
+<td>Riscontro redazionale</td>
+</tr>
+<tr>
+<td>Fotonotizie realizzate</td>
+<td>Conversione delle proposte in produzione</td>
+</tr>
+<tr>
+<td>Capacità mensile non impegnata</td>
+<td>Rispetto del limite e pianificazione</td>
+</tr>
+<tr>
+<td>Spunti in archivio ancora validi</td>
+<td>Continuità nei periodi con poche novità</td>
+</tr>
+<tr>
+<td>Proposte sospese per immagini</td>
+<td>Individuazione dei problemi fotografici</td>
+</tr>
+<tr>
+<td>Tempo effettivo</td>
+<td>Sostenibilità del metodo</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tasso di approvazione = approvate / proposte con esito definitivo × 100. Non includere quelle in attesa. Se il denominatore è zero, non calcolare il tasso. Non confondere il rifiuto esplicito con la mancata risposta.</p>
+<p>Riepilogo essenziale: mese, realizzate, approvate non realizzate, proposte in attesa, capacità residua, spunti pronti per ciascuna categoria, verifiche fotografiche aperte, tempo e criticità principale. Non duplicare il registro economico o il conteggio dei compensi del turno.</p>
+<div class="mp-tool" data-mp3-calc="" id="mp-stock03"><h5>Composizione delle prossime tornate</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Novità per il grande pubblico</span><input data-mp3-in="public" min="0" step="any" type="number" value="0"/></label><label class="mp-field"><span>Sportive e supercar</span><input data-mp3-in="sport" min="0" step="any" type="number" value="0"/></label><label class="mp-field"><span>Retrospettive storiche</span><input data-mp3-in="history" min="0" step="any" type="number" value="0"/></label></div><div class="mp-fields2"><div class="mp-metric">Spunti complessivi<strong data-mp3-out="total">—</strong></div><div class="mp-metric">Tornate complete 2+2+1<strong data-mp3-out="batches">—</strong></div><div class="mp-metric">Grande pubblico: mancanti<strong data-mp3-out="public">—</strong></div><div class="mp-metric">Sportive: mancanti<strong data-mp3-out="sport">—</strong></div><div class="mp-metric">Retrospettive: mancanti<strong data-mp3-out="history">—</strong></div></div><p class="mp-note">Inserire solo spunti verificati, ancora attuali e non impegnati.</p></div><h4 class="mp-section">5. Aggiornamento ed evoluzione</h4>
+<p>Durante il Bilancio settimanale esaminare la disponibilità di proposte, gli esiti e il tempo investito. A fine mese confrontare composizione delle tornate, utilizzo del limite, cause note di esclusione, disponibilità fotografica e utilità degli spunti archiviati. Non trarre conclusioni definitive da pochi casi.</p>
+<p>Attraverso Metodi operativi migliorare la ricerca nei press media, l'archivio degli anniversari, il controllo dei precedenti e la preparazione delle email. Attraverso Metodi di ricerca e archiviazione acquisire tecniche più efficaci. I radar già esistenti costituiscono un supporto: non creare automaticamente nuovi appuntamenti o automazioni.</p>
+<p>Collegamenti: protocollo 01 per la realizzazione; 32 per i metodi di ricerca; 51 per l'ottimizzazione; 10 per la verifica complessiva; 07 per la gestione delle entrate.</p>
+<p>Il valore dell'archivio non dipende dal numero di modelli registrati, ma dalla disponibilità di proposte realmente utilizzabili quando servono.</p>
+<h4 class="mp-section">Note di elaborazione</h4>
+<p>Legenda e calendario consultati nei file My Day disponibili. Il criterio 2+2+1 è quello già stabilito; il limite mensile deriva dalle indicazioni redazionali precedentemente riferite. Le finestre di ricerca, la struttura del registro, la ripartizione temporale e il calcolo della capacità residua sono proposte operative. Non sono state verificate le novità correnti, le licenze, gli accessi ai press media o il conteggio effettivo delle fotonotizie del mese. Calendario e HTML invariati. Il Markdown conserva testo, formule e modelli, non widget interattivi.</p>
+</details><h3>Economia</h3><details class="mp-protocol" id="mp-protocol-04"><summary>04 · Ricerca lavoro</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
 <div class="mp-table"><table>
 <thead>
 <tr>
@@ -3790,5 +4936,29 @@ case 'mp-calc07b':out={coverage:x.expense>0?num(x.reserve/x.expense)+' mesi':'�
 case 'mp-calc08':out={rate:x.contacts>0&&x.replies<=x.contacts?num(x.replies/x.contacts*100)+'%':'—'};break;}
 for(const e of b.querySelectorAll('[data-mp2-out]'))e.textContent=out[e.dataset.mp2Out]||'—';}
 root.addEventListener('input',e=>{const b=e.target.closest('[data-mp2-calc]');if(b)refresh(b)});root.querySelectorAll('[data-mp2-calc]').forEach(refresh);
+})();
+</script><script>
+(()=>{const root=document.getElementById('mydayProtocols');if(!root)return;
+const q=(b,s)=>b.querySelector(s),qa=(b,s)=>Array.from(b.querySelectorAll(s));
+const euro=n=>Number.isFinite(n)?n.toLocaleString('it-IT',{style:'currency',currency:'EUR'}):'—';const fmt=n=>Number.isFinite(n)?n.toLocaleString('it-IT',{maximumFractionDigits:2}):'—';
+function calc(b){const x={};for(const e of qa(b,'[data-mp3-in]'))x[e.dataset.mp3In]=Math.max(0,Number(e.value)||0);const int=k=>Math.floor(x[k]);let o={};switch(b.id){
+case 'mp-calc01':{const total=int('news')*x.newsrate+int('vip')*x.viprate+int('photo')*x.photorate+x.other;o={total:euro(total),hour:x.hours>0?euro(total/x.hours):'—'};break;}
+case 'mp-calc02':{const a=int('approved'),r=int('rejected');o={total:fmt(a+r+int('pending')),rate:a+r>0?fmt(100*a/(a+r))+'%':'—'};break;}
+case 'mp-calc03':{const r=int('limit')-int('done')-int('approved');o={free:fmt(Math.max(0,r)),potential:fmt(r-int('pending'))};break;}
+case 'mp-stock03':{const a=int('public'),b=int('sport'),c=int('history');o={total:fmt(a+b+c),batches:fmt(Math.min(Math.floor(a/2),Math.floor(b/2),c)),public:fmt(Math.max(0,2-a)),sport:fmt(Math.max(0,2-b)),history:fmt(Math.max(0,1-c))};break;}}
+for(const e of qa(b,'[data-mp3-out]'))e.textContent=o[e.dataset.mp3Out]??'—';}
+function meta(b){for(const e of qa(b,'[data-mp3-meta]')){const n=e.value.length,min=Number(e.dataset.min),max=Number(e.dataset.max),out=q(b,'[data-mp3-count="'+e.dataset.mp3Meta+'"]');out.textContent=n+' / '+(min>1?min+'–':'')+max+(n?(n>=min&&n<=max?' · OK':' · Fuori limite'):'');out.style.color=n?(n>=min&&n<=max?'#299764':'#c44e4e'):'';}}
+const val=(b,k)=>q(b,'[data-mp3-field="'+k+'"]')?.value.trim()||'';
+function search(b){const person=val(b,'person'),lang=val(b,'lang'),vip=val(b,'rubric')==='vip';const terms=vip?(lang==='it'?['auto personale','collezione auto','moto','garage','auto acquistata','intervista automobile']:['personal car','car collection','motorcycle','garage','bought car','car interview']):(lang==='it'?['incidente auto','viaggio automobile','auto sul set','ricordo automobile','intervista auto','episodio automobilistico']:['car accident','road trip','car on set','car memories','car interview','driving story']);const target=q(b,'[data-mp3-links]');target.replaceChildren();if(!person){target.textContent='Inserire il nome del personaggio.';return;}for(const term of terms){const query='"'+person+'" '+term;const p=document.createElement('p'),a=document.createElement('a');a.textContent=query;a.href='https://www.google.com/search?q='+encodeURIComponent(query);a.target='_blank';a.rel='noopener noreferrer';p.append(a);target.append(p);}}
+function email(b){const vip=b.id==='mp-composer02';const panels=qa(b,'[data-mp3-panel]').filter(p=>val(p,vip?'person':'model'));const lines=panels.map(p=>vip?[val(p,'day'),val(p,'rubric')+': '+val(p,'person')+(val(p,'hook')?' ('+val(p,'hook')+')':'')+(val(p,'story')?' – '+val(p,'story'):''),val(p,'sources'),val(p,'photo')?'Nota immagini: '+val(p,'photo'):''].filter(Boolean).join('\n\n'):[val(p,'model')+(val(p,'angle')?' ('+val(p,'angle')+')':''),[val(p,'source'),val(p,'photos')].filter(Boolean).join('\n'),val(p,'note')].filter(Boolean).join('\n\n'));q(b,'[data-mp3-filled]').textContent='Proposte compilate: '+panels.length+'/5';q(b,'[data-mp3-copy]').disabled=!panels.length;const text='Ciao Laura, ciao Stefano,\n\n'+(vip?'vi giro le proposte per Auto dei VIP e Storie di auto della prossima settimana:':'vi giro '+(panels.length===5?'cinque nuove proposte':'le nuove proposte')+' per le fotonotizie:')+'\n\n'+lines.join('\n\n')+'\n\nUn saluto';q(b,'[data-mp3-preview]').textContent=text;return text;}
+async function copy(b,text){const status=q(b,'.mp-status');try{await navigator.clipboard.writeText(text);status.textContent='Copiato.';}catch{const t=document.createElement('textarea');t.value=text;t.style.position='fixed';t.style.opacity='0';root.append(t);t.select();let ok=false;try{ok=document.execCommand('copy')}catch{}t.remove();if(ok){status.textContent='Copiato.';}else{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));a.download=b.id+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);status.textContent='Copia non disponibile: esportazione del testo.';}}}
+function refresh(b){if(b.hasAttribute('data-mp3-calc'))calc(b);else if(b.id==='mp-meta01')meta(b);else if(b.id==='mp-search02')search(b);else if(b.id.startsWith('mp-composer'))email(b);}
+root.addEventListener('input',e=>{const b=e.target.closest('.mp-tool');if(b)refresh(b);});root.addEventListener('change',e=>{const b=e.target.closest('.mp-tool');if(b)refresh(b);});
+root.addEventListener('click',e=>{const btn=e.target.closest('button');if(!btn)return;const b=btn.closest('.mp-tool');if(!b)return;
+if(btn.hasAttribute('data-mp3-tab')){const n=btn.dataset.mp3Tab;qa(b,'[data-mp3-tab]').forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));qa(b,'[data-mp3-panel]').forEach(x=>x.hidden=x.dataset.mp3Panel!==n);}
+if(btn.hasAttribute('data-mp3-search')){const term=val(b,'query');if(term)window.open('https://www.google.com/search?q='+encodeURIComponent('site:virgilio.it/motori/ "'+term+'"'),'_blank','noopener,noreferrer');}
+if(btn.hasAttribute('data-mp3-copy'))copy(b,b.id==='mp-meta01'?qa(b,'[data-mp3-meta]').map(x=>x.dataset.label+'\n'+x.value).join('\n\n'):email(b));
+if(btn.hasAttribute('data-mp3-clear')){qa(b,'textarea,input').forEach(x=>x.value='');qa(b,'select').forEach(x=>x.selectedIndex=0);q(b,'.mp-status').textContent='';refresh(b);}});
+qa(root,'[data-mp3-calc],#mp-meta01,#mp-search02,#mp-composer02,#mp-composer03').forEach(refresh);
 })();
 </script></html>
