@@ -35,7 +35,3167 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 #mydayProtocols{width:min(900px,96vw);max-height:90dvh;overflow:auto;padding:20px 24px;color:#17283a;background:#fff;border:0;border-radius:18px;box-shadow:0 12px 50px #10203033;line-height:1.55}
 #mydayProtocols::backdrop{background:#15253688}#mydayProtocols .mp-top{position:sticky;top:0;z-index:3;display:flex;justify-content:flex-end;background:#fff;padding:6px 0;border-bottom:1px solid #e3e9f0}#mydayProtocols h2{margin:12px 0 8px;font-size:25px}#mydayProtocols h3{margin:25px 0 8px;font-size:17px;color:#52637b}#mydayProtocols h4{font-size:18px;margin:26px 0 10px;padding-top:12px;border-top:1px solid #e3e9f0}#mydayProtocols h5{font-size:15px;margin:18px 0 8px}#mydayProtocols p{margin:8px 0;line-height:1.55}#mydayProtocols ul{padding-left:22px;margin:8px 0}#mydayProtocols li{margin:3px 0}#mydayProtocols .mp-protocol{border:1px solid #dce4ec;border-radius:12px;padding:12px 15px;margin:8px 0}#mydayProtocols summary{font-weight:700;cursor:pointer;font-size:16px}#mydayProtocols .mp-summary{background:#f1f5f9;border-left:3px solid #467daa;padding:12px;margin:14px 0;border-radius:5px}#mydayProtocols .mp-table{overflow-x:auto;margin:12px 0}#mydayProtocols table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45;text-align:left}#mydayProtocols td,#mydayProtocols th{border-bottom:1px solid #e3e9f0;padding:9px 10px;vertical-align:top;min-width:85px}#mydayProtocols th{background:#edf2f7;font-weight:650}#mydayProtocols td:first-child{font-weight:550}#mydayProtocols a{color:#235e9d;overflow-wrap:anywhere}#mydayProtocols .mp-tool{padding:14px;background:#f8fafc;border:1px solid #dce4ec;border-radius:12px;margin:14px 0}#mydayProtocols .mp-tool h5{margin:0 0 8px}#mydayProtocols .mp-note{font-size:12px;color:#52637b}#mydayProtocols .mp-field{display:flex;flex-direction:column;gap:4px;align-items:stretch;margin:8px 0;white-space:normal;font-size:14px;font-weight:550}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{width:100%;min-width:0;padding:9px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#17283a;font:inherit;box-sizing:border-box}#mydayProtocols textarea{resize:vertical;min-height:60px}#mydayProtocols .mp-fields3,#mydayProtocols .mp-fields2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#mydayProtocols .mp-fields2{grid-template-columns:repeat(2,minmax(0,1fr))}#mydayProtocols .mp-metric{background:white;border:1px solid #e3e9f0;padding:10px;border-radius:8px;font-size:12px;color:#52637b;overflow-wrap:anywhere}#mydayProtocols .mp-metric strong{display:block;color:#17283a;font-size:17px;margin-top:3px}#mydayProtocols .mp-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}#mydayProtocols button{cursor:pointer;font:inherit;font-size:13px;border:1px solid #cbd5e1;background:white;color:#17283a;padding:8px 12px;border-radius:8px;max-width:100%}#mydayProtocols button[aria-pressed=true]{background:#356e9f;color:white;border-color:#356e9f}#mydayProtocols .mp-check{display:flex;gap:10px;align-items:flex-start;margin:8px 0;white-space:normal}#mydayProtocols .mp-check input{width:18px;height:18px;min-width:18px;margin-top:3px;accent-color:#356e9f}#mydayProtocols .mp-check input:checked+span{text-decoration:line-through;color:#68758a}#mydayProtocols .mp-count,#mydayProtocols .mp-status{font-size:12px;color:#52637b}#mydayProtocols .mp-flow{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:14px 0}#mydayProtocols .mp-flow div{background:#edf2f7;border:1px solid #dce4ec;padding:9px 11px;border-radius:8px;font-size:13px}#mydayProtocols .mp-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:12px 0}#mydayProtocols .mp-days button{padding:7px 2px;min-height:60px;white-space:normal}#mydayProtocols .mp-days small{display:block;font-size:10px;line-height:1.15;overflow-wrap:anywhere}#mydayProtocols .mp-days [data-state="1"]{background:#e2f5e8;border-color:#76b98b}#mydayProtocols .mp-days [data-state="2"]{background:#fff0d9;border-color:#d6a25c}#mydayProtocols .mp-days [data-state="3"]{background:#e5e9ef;color:#52637b}#mydayProtocols .mp-scale-labels{display:flex;justify-content:space-between;font-size:12px}#mp-mobile-links{display:none}
 @media(max-width:850px),(hover:none) and (pointer:coarse){#mp-mobile-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}#mp-mobile-links button{font-size:13px;padding:7px 10px}#mydayProtocols{width:96vw;padding:12px;max-height:92dvh}#mydayProtocols .mp-protocol{padding:10px}#mydayProtocols .mp-fields3{grid-template-columns:1fr}#mydayProtocols .mp-days{grid-template-columns:repeat(4,minmax(0,1fr))}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{font-size:16px}}
-</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primo blocco: 6 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Economia</h3><details class="mp-protocol" id="mp-protocol-10"><summary>10 · Bilancio settimanale</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Verificare risultati, criticità e sostenibilità. Decidere fino a tre interventi indicativi; modalità ridotta di 5 minuti. Valutare il sistema, non la persona. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>10</td></tr><tr><td>Attività</td><td>Bilancio settimanale</td></tr><tr><td>Categoria</td><td>Lavoro e autonomia economica</td></tr><tr><td>Tipologia</td><td>Esecutiva</td></tr><tr><td>Durata</td><td>20 minuti · domenica</td></tr><tr><td>Livello</td><td>Intermedio</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr></tbody></table></div><h4 class="mp-section">1. Risultato atteso</h4>
+</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi due blocchi: 12 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Economia</h3><details class="mp-protocol" id="mp-protocol-04"><summary>04 · Ricerca lavoro</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Categoria</td>
+<td>Economia</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>60 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Lunedì, mercoledì e venerdì</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<div class="mp-summary"><strong>Sintesi estrema</strong>
+<p><strong>Obiettivo:</strong> ottenere collaborazioni o impieghi economicamente e professionalmente migliori, riducendo la dipendenza da Virgilio Motori.</p>
+<p><strong>Metodo:</strong> offerte pubblicate, candidature spontanee e settori alternativi. <strong>Verifica:</strong> candidature pertinenti, risposte, colloqui, proposte e condizioni economiche. <strong>Costo:</strong> zero. <strong>Principio:</strong> cercare condizioni migliori, non semplicemente altro lavoro.</p>
+</div><h4 class="mp-section">1. Risultato atteso</h4>
+<p>Acquisire nuove collaborazioni o opportunità lavorative che migliorino reddito, stabilità, condizioni contrattuali o prospettive professionali.</p>
+<p>Gli obiettivi sono diversificare i committenti, aumentare il compenso effettivo per ora lavorata, individuare impieghi compatibili con le competenze già possedute, esplorare settori alternativi all'automotive e costruire un flusso continuativo di candidature qualificate.</p>
+<p>Una nuova collaborazione non rappresenta necessariamente un miglioramento se assorbe tempo a condizioni peggiori. Valutare anche il potenziale di crescita e la possibilità di sostituire incarichi meno remunerativi.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>Il patrimonio professionale comprende esperienza giornalistica, scrittura per il web, SEO editoriale, ricerca e verifica delle fonti, produzione di contenuti su scadenza e capacità di individuare angoli editoriali.</p>
+<p>La ricerca dovrà valorizzare queste competenze anche al di fuori dell'automotive, senza limitarsi alla denominazione «giornalista».</p>
+<p>Prima di stabilire una soglia economica, distinguere compensi fatturati, reddito netto, ore effettive e spese. Considerare la situazione corrente come termine di confronto, non come limite delle proprie aspirazioni.</p>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Risorsa</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://it.linkedin.com/jobs/" rel="noopener noreferrer" target="_blank">LinkedIn Jobs</a></td>
+<td>Annunci, aziende e ricerche salvate</td>
+</tr>
+<tr>
+<td><a href="https://it.indeed.com/" rel="noopener noreferrer" target="_blank">Indeed</a></td>
+<td>Annunci trasversali e ricerca per parole chiave</td>
+</tr>
+<tr>
+<td><a href="https://eures.europa.eu/living-and-working/living-and-working-conditions-europe/living-and-working-conditions-italy_it" rel="noopener noreferrer" target="_blank">EURES</a></td>
+<td>Orientamento e opportunità europee</td>
+</tr>
+<tr>
+<td><a href="https://www.cliclavoro.gov.it/" rel="noopener noreferrer" target="_blank">Cliclavoro</a></td>
+<td>Informazioni e servizi istituzionali</td>
+</tr>
+<tr>
+<td>Siti aziendali e delle testate</td>
+<td>Posizioni aperte e candidature spontanee</td>
+</tr>
+<tr>
+<td>Google e motori di ricerca</td>
+<td>Individuazione di realtà non presenti nei portali</td>
+</tr>
+<tr>
+<td>Excel o Google Sheets</td>
+<td>Registro delle candidature</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Analisi degli annunci e adattamento dei materiali</td>
+</tr>
+<tr>
+<td>CV e portfolio</td>
+<td>Dimostrazione delle competenze</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ricerche LinkedIn e Indeed per giornalismo, editoria e lavoro da remoto consultate il 3 dicembre 2026; EURES conferma l'utilità di canali pubblici, privati e contatti diretti. Non è stato verificato ogni singolo annuncio o portale. Non acquistare abbonamenti o corsi per candidarsi.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre una cartella Ricerca lavoro con CV aggiornato, modelli di presentazione, collegamento al portfolio, elenco delle ricerche salvate e registro delle candidature. Riutilizzare i materiali esistenti, evitando di ricostruirli da zero.</p>
+<p>Il registro dovrà contenere:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo</th>
+<th scope="col">Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Azienda e posizione</td>
+<td>Identificazione univoca</td>
+</tr>
+<tr>
+<td>Settore e fonte</td>
+<td>Ambito e link all'annuncio o sito</td>
+</tr>
+<tr>
+<td>Modalità</td>
+<td>Remoto, ibrido, presenza; dipendente o freelance</td>
+</tr>
+<tr>
+<td>Compenso</td>
+<td>Importo dichiarato o da chiarire</td>
+</tr>
+<tr>
+<td>Compatibilità</td>
+<td>Requisiti soddisfatti e lacune</td>
+</tr>
+<tr>
+<td>Data e stato</td>
+<td>Individuata, inviata, risposta, colloquio, proposta, chiusa</td>
+</tr>
+<tr>
+<td>Prossima azione</td>
+<td>Azione e data indicativa</td>
+</tr>
+<tr>
+<td>Esito</td>
+<td>Risultato e motivazione, se nota</td>
+</tr>
+</tbody>
+</table></div>
+<p>Recuperare le candidature precedenti ancora aperte. Non ripetere una candidatura identica senza una ragione concreta. Non inserire dati personali superflui nel registro.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>A. Definizione dei bacini di ricerca</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Bacino</th>
+<th scope="col">Ruoli e opportunità</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Giornalismo automotive</td>
+<td>Redattore, collaboratore, desk, contenuti specialistici</td>
+</tr>
+<tr>
+<td>Giornalismo generalista</td>
+<td>Sport, spettacolo, cultura, attualità, cronaca</td>
+</tr>
+<tr>
+<td>Editoria digitale</td>
+<td>Web editor, content editor, SEO editor, fact-checker</td>
+</tr>
+<tr>
+<td>Comunicazione</td>
+<td>Copywriter, content specialist, ufficio stampa, contenuti B2B</td>
+</tr>
+<tr>
+<td>Ricerca e intelligenza artificiale</td>
+<td>Researcher, Italian language evaluator, AI trainer, content reviewer</td>
+</tr>
+</tbody>
+</table></div>
+<p>La presenza di un titolo nell'elenco non dimostra l'idoneità a ogni posizione: verificare requisiti, lingua, disponibilità e condizioni reali. Per le piattaforme IA distinguere selezione, accesso ai progetti e lavoro effettivamente retribuito.</p>
+<h5>B. Ricerca delle offerte pubblicate</h5>
+<p>Salvare ricerche in italiano e inglese, filtrando per data, modalità di lavoro e tipologia contrattuale. Alternare parole chiave: giornalista freelance, redattore web, web editor, content editor, SEO content writer, copywriter, communication specialist, researcher, Italian AI trainer. Consultare gli annunci recenti e verificare la posizione sul sito del datore quando possibile. Eliminare duplicati, annunci scaduti e opportunità incompatibili.</p>
+<h5>C. Ricerca delle opportunità non pubblicate</h5>
+<p>Individuare testate, gruppi editoriali, agenzie di comunicazione e aziende che producono contenuti compatibili con le competenze possedute. Esaminare ciò che pubblicano, individuare un bisogno plausibile e trovare il canale professionale appropriato. Inviare una candidatura spontanea mirata quando esiste una ragione concreta per proporre una collaborazione.</p>
+<p>La costruzione di relazioni senza una candidatura specifica appartiene al protocollo 08. La definizione generale del posizionamento e del portfolio appartiene al 09.</p>
+<h5>D. Selezione delle opportunità</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Criterio</th>
+<th scope="col">Domanda</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compatibilità</td>
+<td>Possiedo le competenze essenziali?</td>
+</tr>
+<tr>
+<td>Remunerazione</td>
+<td>Può migliorare il reddito o il compenso orario?</td>
+</tr>
+<tr>
+<td>Continuità</td>
+<td>Offre lavoro ricorrente o prospettive credibili?</td>
+</tr>
+<tr>
+<td>Modalità</td>
+<td>È compatibile con le disponibilità effettive?</td>
+</tr>
+<tr>
+<td>Sviluppo</td>
+<td>Consente di ampliare competenze e possibilità future?</td>
+</tr>
+<tr>
+<td>Affidabilità</td>
+<td>Il soggetto e le condizioni sono verificabili?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Classificare le opportunità in alta priorità, da approfondire o da scartare. Non escludere automaticamente un annuncio perché il compenso non è pubblicato: chiarirlo prima di assumere impegni onerosi. Non inviare candidature per soddisfare una quota.</p>
+<h5>E. Preparazione e invio</h5>
+<p>Leggere l'annuncio o il sito, selezionare le competenze pertinenti, adattare CV e presentazione, scegliere due o tre lavori rappresentativi quando utili, verificare destinatario e allegati, inviare e registrare la prossima azione.</p>
+<p>Non inventare competenze, metriche o esperienze. I risultati editoriali devono essere documentabili e utilizzabili nel rispetto degli accordi con il committente. Non dedicare sistematicamente più tempo alla riscrittura del CV che alla ricerca e all'invio.</p>
+<h5>F. Monitoraggio e follow-up</h5>
+<p>Consultare le selezioni aperte all'inizio delle sessioni. In assenza di indicazioni diverse, valutare un solo sollecito cortese dopo 7–10 giorni lavorativi, quando il canale lo consente. Rispettare le istruzioni dell'annuncio. Chiudere o archiviare le candidature inattive senza trasformare il sollecito in un inseguimento indefinito.</p>
+<h5>G. Valutazione delle proposte</h5>
+<p>Chiarire compenso lordo, modalità e tempi di pagamento, volume di lavoro, revisioni, scadenze, esclusiva, diritti sui contenuti, durata e condizioni di cessazione. Stimare le ore complessive, incluse ricerca, amministrazione e revisioni. Confrontare il compenso effettivo per ora con le alternative. Non abbandonare un'entrata esistente sulla base di promesse non formalizzate. Le trattative saranno approfondite nel protocollo Negoziazione.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Fase</th>
+<th scope="col" style="text-align:right">Lunedì</th>
+<th scope="col" style="text-align:right">Mercoledì</th>
+<th scope="col" style="text-align:right">Venerdì</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Registro e selezioni aperte</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">10 min</td>
+</tr>
+<tr>
+<td>Ricerca</td>
+<td style="text-align:right">20 min, annunci</td>
+<td style="text-align:right">25 min, aziende e testate</td>
+<td style="text-align:right">20 min, settori alternativi</td>
+</tr>
+<tr>
+<td>Selezione</td>
+<td style="text-align:right">10 min</td>
+<td style="text-align:right">10 min</td>
+<td style="text-align:right">10 min</td>
+</tr>
+<tr>
+<td>Preparazione e invio</td>
+<td style="text-align:right">20 min</td>
+<td style="text-align:right">15 min</td>
+<td style="text-align:right">15 min</td>
+</tr>
+<tr>
+<td>Registrazione e ripresa</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">60 min</td>
+<td style="text-align:right">60 min</td>
+<td style="text-align:right">60 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>La ripartizione è indicativa: un annuncio in scadenza o un colloquio può modificare la priorità. Non occorre terminare ogni sessione con un invio se non sono emerse opportunità valide.</p>
+<p>Modalità ridotta (15 minuti): 3 minuti per controllare le selezioni aperte, 5 per individuare una singola opportunità, 5 per compiere un'azione concreta, 2 per registrare il prossimo passaggio. Riprendere dall'ultimo punto raggiunto. Le sessioni ricorrenti saltate non generano automaticamente arretrati.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<p>Prima sessione: 10 minuti per predisporre o recuperare il registro, 10 per definire criteri economici e di compatibilità, 10 per recuperare le selezioni aperte, 15 per salvare le ricerche e individuare opportunità, 10 per preparare una candidatura o un'azione concreta, 5 per registrare il risultato.</p><div class="mp-tool" data-mp-checklist="" id="mp-check04"><h5>Checklist di avvio</h5><p aria-live="polite" class="mp-count">0/6</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Predisporre o recuperare il registro (10 min)</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Definire criteri economici e di compatibilità (10 min)</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Recuperare le selezioni aperte (10 min)</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Salvare le ricerche e individuare opportunità (15 min)</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Preparare una candidatura o un’azione concreta (10 min)</span></label><label class="mp-check"><input data-mp-field="5" type="checkbox"/><span>Registrare il risultato (5 min)</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div>
+<p>Esempio: un'agenzia B2B cerca un content specialist. Verificare le competenze richieste, individuare articoli che dimostrino capacità di ricerca, scrittura e gestione delle scadenze, adattare la presentazione a quel bisogno e chiarire modalità e compenso. Non presentarsi come specialista di un settore che non si conosce.</p>
+<p>Scheda di confronto economico: compenso lordo previsto; ore di produzione; ore di ricerca, revisione e amministrazione; spese direttamente imputabili; compenso orario lordo effettivo = (compenso lordo meno spese dirette) / ore complessive. Il netto fiscale e contributivo va calcolato separatamente secondo la propria situazione. Per un rapporto dipendente considerare anche tutele, orari, costi e stabilità, non soltanto il compenso orario.</p>
+<div class="mp-tool" data-mp2-calc="" id="mp-calc04"><h5>Confronto economico</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Compenso lordo (€)</span><input data-mp2-in="price" min="0" step="any" type="number" value="0"/></label><label class="mp-field"><span>Spese dirette (€)</span><input data-mp2-in="cost" min="0" step="any" type="number" value="0"/></label><label class="mp-field"><span>Ore di produzione</span><input data-mp2-in="work" min="0" step="any" type="number" value="0"/></label><label class="mp-field"><span>Ore accessorie</span><input data-mp2-in="extra" min="0" step="any" type="number" value="0"/></label></div><div class="mp-fields2"><div class="mp-metric">Compenso orario al netto delle spese dirette<strong data-mp2-out="hour">—</strong></div></div><p class="mp-note">Prima di imposte e contributi; includere tutte le ore.</p></div><h4 class="mp-section">8. Risultati da conservare</h4>
+<p>Registro aggiornato, ricerche salvate, elenco delle aziende pertinenti, modelli di candidatura, materiali effettivamente inviati, risposte, condizioni delle proposte e indicazioni per la ripresa. Conservare solo i dati utili; non duplicare portfolio e archivio contatti dei protocolli 08 e 09.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Significato</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Opportunità qualificate</td>
+<td>Annunci o aziende compatibili e verificabili</td>
+</tr>
+<tr>
+<td>Candidature inviate</td>
+<td>Azioni effettive, distinte per canale e settore</td>
+</tr>
+<tr>
+<td>Risposte utili</td>
+<td>Risposte che permettono un seguito concreto</td>
+</tr>
+<tr>
+<td>Colloqui e prove</td>
+<td>Avanzamento delle selezioni</td>
+</tr>
+<tr>
+<td>Proposte</td>
+<td>Condizioni economiche e contrattuali ricevute</td>
+</tr>
+<tr>
+<td>Nuove entrate</td>
+<td>Compensi effettivamente maturati</td>
+</tr>
+<tr>
+<td>Compenso orario</td>
+<td>Sostenibilità economica del lavoro</td>
+</tr>
+<tr>
+<td>Dipendenza dal committente principale</td>
+<td>Quota dei ricavi riconducibile a un solo soggetto</td>
+</tr>
+</tbody>
+</table></div>
+<p>Distinguere indicatori controllabili (ricerca e candidature) da risultati dipendenti da terzi. Valutare il tasso di risposta su candidature abbastanza mature, non su quelle appena inviate. Per le prime due settimane raccogliere una base di confronto; non fissare una quota arbitraria di invii. La mancanza di risposte su pochi casi non dimostra l'inefficacia di un intero settore.</p>
+<h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sempre gli stessi annunci</td>
+<td>Ruotare parole chiave, fonti e settori</td>
+</tr>
+<tr>
+<td>Nessuna opportunità pertinente</td>
+<td>Passare alla ricerca diretta di aziende</td>
+</tr>
+<tr>
+<td>Requisiti non posseduti</td>
+<td>Distinguere quelli essenziali da quelli preferenziali</td>
+</tr>
+<tr>
+<td>Compensi ignoti</td>
+<td>Chiarire le condizioni prima di prove onerose</td>
+</tr>
+<tr>
+<td>Nessuna risposta</td>
+<td>Verificare canale, pertinenza e materiali su più candidature</td>
+</tr>
+<tr>
+<td>Troppo tempo per una candidatura</td>
+<td>Riutilizzare modelli e limitare le modifiche a quelle utili</td>
+</tr>
+<tr>
+<td>Prove gratuite eccessive</td>
+<td>Chiedere finalità, durata e condizioni; rifiutare sfruttamento</td>
+</tr>
+<tr>
+<td>Offerte sospette</td>
+<td>Verificare identità e dominio; non pagare per ottenere lavoro né fornire dati bancari prematuramente</td>
+</tr>
+<tr>
+<td>Troppe opportunità</td>
+<td>Selezionare per priorità e scadenza</td>
+</tr>
+<tr>
+<td>Stanchezza</td>
+<td>Modalità ridotta o rinvio, se necessario</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non compensare l'assenza di risultati con un aumento indiscriminato delle ore di ricerca.</p>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<p>Durante il Bilancio settimanale controllare azioni, avanzamento delle selezioni e criticità. Dopo due settimane confrontare i canali per qualità delle opportunità e primi riscontri; dopo quattro-sei settimane valutare i risultati più maturi. Modificare una variabile significativa per volta: settore, parole chiave, canale, presentazione o criteri di selezione.</p>
+<p>Metodi operativi interviene sulle inefficienze procedurali; Marketing professionale sui materiali e sul posizionamento; Networking professionale sulla rete di contatti; Nuove entrate autonome sulle fonti di reddito indipendenti dalle offerte altrui.</p>
+<p>Il protocollo dovrà evolvere sulla base dei risultati concreti, non della quantità di tempo trascorso a cercare lavoro.</p>
+<p>Nota: ripartizione dei minuti, intervallo di follow-up e finestre di verifica sono proposte operative da sperimentare, non soglie scientificamente validate. Nessuna candidatura inviata e nessuna modifica apportata al calendario o all'HTML principale.</p>
+</details><details class="mp-protocol" id="mp-protocol-05"><summary>05 · Nuove entrate autonome</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> costruire fonti di reddito che non dipendano esclusivamente dalle opportunità lavorative offerte da altri.</p>
+<p><strong>Metodo:</strong> individuare idee, verificare la domanda, stimare la convenienza economica, condurre piccoli esperimenti reali e selezionare le iniziative promettenti.</p>
+<p><strong>Vincoli iniziali:</strong> nessun capitale da investire, utilizzo del computer, competenze acquisibili gratuitamente, possibilità di operare prevalentemente da casa.</p>
+<p><strong>Sessioni:</strong> martedì e giovedì, 60 minuti ciascuna. Una dedicata prevalentemente alla ricerca e alla selezione, l'altra alla sperimentazione concreta.</p>
+<p><strong>Verifica:</strong> interesse commerciale effettivo, disponibilità a pagare, primi ricavi, margini e possibilità di crescita.</p>
+<p><strong>Principio fondamentale:</strong> un'idea interessante non è ancora un'opportunità economica. Deve superare la prova del mercato.</p>
+</div><h4 class="mp-section">Parametri</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>05</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Economia</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva e sperimentale</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>60 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Martedì e giovedì</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Sviluppare fonti di reddito autonome, replicabili e possibilmente scalabili, aumentando progressivamente l'indipendenza economica.</p>
+<p>Il percorso deve produrre idee verificabili, offerte commerciali concrete, esperimenti a costo nullo, primi clienti o acquirenti e, quando possibile, ricavi ricorrenti.</p>
+<p>L'autonomia non implica l'assenza di clienti: implica la possibilità di costruire e proporre direttamente un'offerta, diversificare gli acquirenti e decidere come sviluppare l'attività.</p>
+<p>Il primo traguardo è dimostrare che qualcuno è disposto a pagare per un risultato che si è in grado di fornire. L'obiettivo di lungo periodo di 3.000 euro netti mensili riguarda l'insieme delle entrate, non necessariamente una singola iniziativa.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>Privilegiare le iniziative che rispettano i criteri della legenda: capitale iniziale nullo, operatività prevalentemente da casa e competenze già possedute o acquisibili gratuitamente.</p>
+<p>Le risorse di partenza comprendono capacità di ricerca, scrittura, verifica delle informazioni, organizzazione dei materiali e utilizzo degli strumenti digitali.</p>
+<p>Considerare tre modelli economici:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Modello</th>
+<th scope="col">Caratteristica</th>
+<th scope="col">Esempio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Servizio</td>
+<td>Vendita di un risultato su richiesta</td>
+<td>Ricerca documentale</td>
+</tr>
+<tr>
+<td>Prodotto o bene</td>
+<td>Vendita di un bene o materiale riutilizzabile</td>
+<td>Dossier tematico, beni acquisiti legittimamente</td>
+</tr>
+<tr>
+<td>Progetto a pubblico proprio</td>
+<td>Costruzione di un canale di distribuzione</td>
+<td>Canale YouTube, contenuti digitali</td>
+</tr>
+</tbody>
+</table></div>
+<p>I servizi possono consentire verifiche commerciali più rapide; i progetti basati su un pubblico possono richiedere tempi più lunghi prima di generare entrate. Nessuno dei modelli garantisce ricavi.</p>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Google e Google Trends</td>
+<td>Individuare ricerche, bisogni e tendenze</td>
+</tr>
+<tr>
+<td>Forum e comunità tematiche</td>
+<td>Raccogliere problemi e richieste ricorrenti</td>
+</tr>
+<tr>
+<td>Marketplace e siti dei concorrenti</td>
+<td>Esaminare offerte, prezzi e condizioni</td>
+</tr>
+<tr>
+<td>Archivi pubblici e fonti ufficiali</td>
+<td>Reperire informazioni utilizzabili legalmente</td>
+</tr>
+<tr>
+<td>Excel o Google Sheets</td>
+<td>Registrare ipotesi, esperimenti, ricavi e tempi</td>
+</tr>
+<tr>
+<td>Word o Google Docs</td>
+<td>Predisporre offerte, esempi e materiali</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Generare ipotesi, strutturare ricerche e preparare esperimenti</td>
+</tr>
+<tr>
+<td>Email e canali professionali</td>
+<td>Contattare potenziali clienti in modo pertinente</td>
+</tr>
+</tbody>
+</table></div>
+<p>Risorse di partenza: <a href="https://trends.google.com/" rel="noopener noreferrer" target="_blank">Google Trends</a>, <a href="https://antenati.cultura.gov.it/" rel="noopener noreferrer" target="_blank">Portale Antenati</a>, <a href="https://www.familysearch.org/" rel="noopener noreferrer" target="_blank">FamilySearch</a>, <a href="https://www.agenziaentrate.gov.it/" rel="noopener noreferrer" target="_blank">Agenzia delle Entrate</a>.</p>
+<p>L'accessibilità dei singoli documenti, le condizioni d'uso e gli eventuali obblighi fiscali dovranno essere verificati prima di ogni iniziativa. Non acquistare strumenti, pubblicità o corsi nella fase iniziale.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre una cartella Nuove entrate autonome con un unico registro delle idee e degli esperimenti. Recuperare le idee già raccolte, senza ricominciare il brainstorming da zero.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Idea</td>
+<td>Descrizione sintetica</td>
+</tr>
+<tr>
+<td>Cliente</td>
+<td>Soggetto che potrebbe pagare</td>
+</tr>
+<tr>
+<td>Problema</td>
+<td>Esigenza concreta da soddisfare</td>
+</tr>
+<tr>
+<td>Offerta</td>
+<td>Risultato vendibile</td>
+</tr>
+<tr>
+<td>Evidenze</td>
+<td>Fonti, richieste, prezzi osservati</td>
+</tr>
+<tr>
+<td>Competenze</td>
+<td>Disponibili e da acquisire</td>
+</tr>
+<tr>
+<td>Costi e tempo</td>
+<td>Risorse necessarie</td>
+</tr>
+<tr>
+<td>Prezzo ipotizzato</td>
+<td>Da verificare</td>
+</tr>
+<tr>
+<td>Esperimento</td>
+<td>Prossima prova commerciale</td>
+</tr>
+<tr>
+<td>Stato</td>
+<td>Idea, analisi, test, sviluppo, sospesa, scartata</td>
+</tr>
+<tr>
+<td>Esito</td>
+<td>Risultati e decisione successiva</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non creare un documento separato per ogni idea prima che abbia superato una prima selezione.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>5.1 – Individuazione delle opportunità</h5>
+<p>Cercare problemi per i quali persone o aziende spendono già denaro, tempo o risorse. Osservare richieste ricorrenti, informazioni difficili da reperire, servizi poco accessibili, operazioni ripetitive, beni inutilizzati e nicchie trascurate.</p>
+<p>Le idee già emerse costituiscono un punto di partenza, non un elenco di attività da avviare contemporaneamente.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Pista</th>
+<th scope="col">Cliente potenziale</th>
+<th scope="col">Prima ipotesi di offerta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ricerca genealogica</td>
+<td>Persone interessate alla storia familiare</td>
+<td>Ricerca documentale circoscritta con fonti</td>
+</tr>
+<tr>
+<td>Ricerca per creator</td>
+<td>YouTuber, podcaster, autori</td>
+<td>Dossier verificato per un contenuto</td>
+</tr>
+<tr>
+<td>Recupero merce inutilizzata</td>
+<td>Aziende e acquirenti di seconda mano</td>
+<td>Intermediazione o recupero autorizzato di beni</td>
+</tr>
+<tr>
+<td>Memorabilia calcistica</td>
+<td>Collezionisti</td>
+<td>Reperimento di oggetti autentici e documentati</td>
+</tr>
+<tr>
+<td>Italiano per stranieri</td>
+<td>Studenti di italiano</td>
+<td>Sessioni di conversazione e correzione</td>
+</tr>
+<tr>
+<td>Ultima Curva</td>
+<td>Pubblico appassionato di motori</td>
+<td>Contenuti originali per un canale proprio</td>
+</tr>
+<tr>
+<td>Prodotti editoriali digitali</td>
+<td>Pubblico di una nicchia</td>
+<td>Guide, dossier o materiali originali</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nessuna di queste piste è stata ancora validata commercialmente nell'ambito del protocollo. Le iniziative che richiedono trasporto, deposito, acquisti o presenza fisica devono essere valutate rispetto ai vincoli iniziali.</p>
+<h5>5.2 – Selezione preliminare</h5>
+<p>Escludere o sospendere le idee che richiedono capitale non disponibile, competenze non realisticamente acquisibili, violazioni di diritti o condizioni incompatibili con la propria situazione.</p>
+<p>Per le altre, assegnare un punteggio indicativo da 0 a 2 a ciascun criterio: evidenza della domanda, accessibilità dei clienti, capacità di fornire il risultato, rapidità della prima verifica, potenziale economico e replicabilità.</p>
+<p>0 = insufficiente o non dimostrato; 1 = parziale; 2 = favorevole e sostenuto da elementi concreti. Totale massimo 12. Il punteggio serve a ordinare le ipotesi, non a prevedere la probabilità di successo. Annotare separatamente le informazioni mancanti.</p>
+<h5>5.3 – Verifica della domanda</h5>
+<p>Identificare chi acquista, quale problema risolve, quali alternative utilizza, quanto paga e come può essere raggiunto.</p>
+<p>Distinguere i livelli di evidenza:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Evidenza</th>
+<th scope="col">Significato</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Interesse generico</td>
+<td>Visualizzazioni, discussioni, ricerche online</td>
+</tr>
+<tr>
+<td>Domanda osservabile</td>
+<td>Richieste specifiche, offerte concorrenti, transazioni documentate</td>
+</tr>
+<tr>
+<td>Interesse per la propria offerta</td>
+<td>Risposte pertinenti, richieste di informazioni o preventivi</td>
+</tr>
+<tr>
+<td>Impegno commerciale</td>
+<td>Ordine, accordo o prenotazione concreta</td>
+</tr>
+<tr>
+<td>Validazione iniziale</td>
+<td>Pagamento effettivo per il risultato fornito</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un mercato esistente non dimostra automaticamente che la propria offerta sia competitiva. Un singolo pagamento non dimostra ancora la sostenibilità del modello.</p>
+<p>L'attività 28 – Analisi di mercato insegnerà i metodi di ricerca commerciale; questa attività li applicherà alle iniziative reali.</p>
+<h5>5.4 – Costruzione dell'offerta minima</h5>
+<p>Definire il cliente, il problema, il risultato consegnabile, i limiti del servizio, il prezzo ipotizzato, il tempo necessario e il canale di acquisizione.</p>
+<p>Esempio: invece di proporsi genericamente come ricercatore genealogico, offrire una ricerca circoscritta a una persona, un luogo e un periodo, con un resoconto delle fonti consultate e dei risultati effettivamente ottenuti.</p>
+<p>Non promettere il ritrovamento di documenti che potrebbero non esistere o non essere accessibili. Stabilire prima che cosa accade se la ricerca non produce risultati.</p>
+<h5>5.5 – Sperimentazione commerciale</h5>
+<p>Progettare il test più piccolo in grado di verificare un'ipotesi rilevante.</p>
+<ol>
+<li>Definire l'ipotesi da verificare.</li>
+<li>Predisporre un esempio essenziale del risultato.</li>
+<li>Selezionare potenziali clienti pertinenti.</li>
+<li>Presentare l'offerta attraverso un canale consentito.</li>
+<li>Registrare risposte, obiezioni, richieste e vendite.</li>
+<li>Decidere se proseguire, modificare o interrompere.</li>
+</ol>
+<p>Un primo test di contatto può coinvolgere cinque potenziali clienti selezionati individualmente. Il numero è indicativo e non costituisce un campione statisticamente rappresentativo.</p>
+<p>Per un progetto editoriale a pubblico proprio, utilizzare invece un contenuto pilota e osservare la risposta del pubblico pertinente, senza confondere visualizzazioni e ricavi.</p>
+<p>Non ricorrere a spam, raccolta indiscriminata di dati personali, false recensioni o promesse ingannevoli. Prima di accettare incarichi o vendite, verificare gli obblighi fiscali, contrattuali e di settore applicabili.</p>
+<h5>5.6 – Valutazione economica</h5>
+<p>Registrare il prezzo, i costi diretti, il tempo di acquisizione del cliente, il tempo di esecuzione e le attività accessorie. Separare i ricavi dal margine prima delle imposte e dal reddito netto effettivo.</p>
+<p><strong>Calcolatore della convenienza economica</strong> (esempio puramente dimostrativo):</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col" style="text-align:right">Valore</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prezzo per incarico</td>
+<td style="text-align:right">60 €</td>
+</tr>
+<tr>
+<td>Costi diretti per incarico</td>
+<td style="text-align:right">5 €</td>
+</tr>
+<tr>
+<td>Ore di esecuzione</td>
+<td style="text-align:right">2</td>
+</tr>
+<tr>
+<td>Ore accessorie e acquisizione</td>
+<td style="text-align:right">1</td>
+</tr>
+<tr>
+<td>Incarichi mensili</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>Margine per incarico prima delle imposte</td>
+<td style="text-align:right">55 €</td>
+</tr>
+<tr>
+<td>Margine orario prima delle imposte</td>
+<td style="text-align:right">18,33 €</td>
+</tr>
+<tr>
+<td>Margine mensile prima delle imposte</td>
+<td style="text-align:right">550 €</td>
+</tr>
+<tr>
+<td>Ore mensili</td>
+<td style="text-align:right">30</td>
+</tr>
+</tbody>
+</table></div>
+<p>Formule: margine unitario = prezzo − costi diretti; margine orario = margine unitario / ore complessive; margine mensile = margine unitario × incarichi mensili. Considerare separatamente costi fissi, tempo di avvio, imposte e contributi. Il volume mensile ipotizzato non è una previsione di domanda.</p>
+<div class="mp-tool" data-mp2-calc="" id="mp-calc05"><h5>Calcolatore della convenienza economica</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Prezzo per incarico (€)</span><input data-mp2-in="price" min="0" step="any" type="number" value="60"/></label><label class="mp-field"><span>Costi diretti per incarico (€)</span><input data-mp2-in="cost" min="0" step="any" type="number" value="5"/></label><label class="mp-field"><span>Ore di esecuzione</span><input data-mp2-in="work" min="0" step="any" type="number" value="2"/></label><label class="mp-field"><span>Ore accessorie e acquisizione</span><input data-mp2-in="extra" min="0" step="any" type="number" value="1"/></label><label class="mp-field"><span>Incarichi mensili</span><input data-mp2-in="qty" min="0" step="any" type="number" value="10"/></label></div><div class="mp-fields2"><div class="mp-metric">Margine per incarico<strong data-mp2-out="unit">—</strong></div><div class="mp-metric">Margine orario<strong data-mp2-out="hour">—</strong></div><div class="mp-metric">Margine mensile<strong data-mp2-out="month">—</strong></div><div class="mp-metric">Ore mensili<strong data-mp2-out="hours">—</strong></div></div><p class="mp-note">Prima delle imposte e dei costi fissi. Il volume ipotizzato non è una previsione di domanda.</p></div><h5>5.7 – Sviluppo delle iniziative promettenti</h5>
+<p>Quando emergono riscontri commerciali, migliorare l'offerta, standardizzare le operazioni, verificare la possibilità di aumentare il prezzo o ridurre i tempi, acquisire nuovi clienti e valutare eventuali prodotti complementari.</p>
+<p>Distinguere replicabilità (ripetere il risultato con una procedura stabile) e scalabilità (aumentare i ricavi senza un incremento proporzionale delle risorse).</p>
+<p>Non sviluppare siti, marchi, automazioni o cataloghi complessi prima di aver chiarito quale problema commerciale debbano risolvere.</p>
+<h5>5.8 – Decisione sull'iniziativa</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Decisione</th>
+<th scope="col">Condizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Proseguire</td>
+<td>Evidenze promettenti e prossimo test definito</td>
+</tr>
+<tr>
+<td>Modificare</td>
+<td>Problema plausibile, ma offerta o canale da correggere</td>
+</tr>
+<tr>
+<td>Sviluppare</td>
+<td>Primi risultati economici e margini sostenibili</td>
+</tr>
+<tr>
+<td>Sospendere</td>
+<td>Dipendenza da condizioni o risorse non disponibili</td>
+</tr>
+<tr>
+<td>Abbandonare</td>
+<td>Evidenze insufficienti dopo test adeguati, costi eccessivi o incompatibilità</td>
+</tr>
+</tbody>
+</table></div>
+<p>L'assenza di risposte a un piccolo test non basta per dichiarare inesistente un mercato. Può indicare un problema di destinatari, canale, proposta o tempistica. Definire prima del test quando riesaminare l'ipotesi, evitando di prolungarlo indefinitamente.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Martedì: ricerca e selezione</th>
+<th scope="col" style="text-align:right">Giovedì: sperimentazione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Consultazione del registro</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Ricerca o analisi delle evidenze</td>
+<td style="text-align:right">25 min</td>
+<td style="text-align:right">10 min</td>
+</tr>
+<tr>
+<td>Definizione o revisione dell'offerta</td>
+<td style="text-align:right">15 min</td>
+<td style="text-align:right">15 min</td>
+</tr>
+<tr>
+<td>Preparazione o esecuzione del test</td>
+<td style="text-align:right">10 min</td>
+<td style="text-align:right">25 min</td>
+</tr>
+<tr>
+<td>Registrazione e prossima azione</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">60 min</td>
+<td style="text-align:right">60 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mantenere al massimo due esperimenti attivi nella fase iniziale. Un'idea può occupare entrambe le sessioni se il suo sviluppo lo richiede. Le nuove idee vengono annotate, non necessariamente approfondite subito.</p>
+<p>Modalità ridotta: 3 minuti per consultare il registro, 10 per compiere un'azione concreta, 2 per annotare il risultato. Totale 15 minuti. Le sessioni saltate non generano automaticamente arretrati.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<h5>Prima sessione effettiva</h5>
+<div class="mp-tool" data-mp-checklist="" id="mp-check05"><h5>Checklist di avvio</h5><p aria-live="polite" class="mp-count">0/5</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Recuperare e ordinare le idee già raccolte (10 min).</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Selezionare le tre piste più compatibili con i vincoli (10 min).</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Cercare evidenze commerciali per la pista prioritaria (20 min).</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Definire una prima offerta e un test a costo zero (15 min).</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Registrare il prossimo passaggio (5 min).</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div>
+<h5>Esempio: ricerca genealogica online</h5>
+<p>Verificare quali ricerche siano già offerte, quali prezzi siano pubblicati, quali archivi siano accessibili e quali esigenze emergano dalle richieste delle persone. Preparare un esempio utilizzando documenti storici legittimamente consultabili, senza divulgare dati di persone viventi. Definire un servizio circoscritto, presentarlo a potenziali clienti attraverso canali pertinenti e registrare i riscontri.</p>
+<p>La ricerca genealogica è una pista prioritaria da esaminare, non una scelta imprenditoriale già approvata. Se non rispetta i criteri, passare a un'altra iniziativa.</p>
+<h5>Scheda di esperimento</h5>
+<ul>
+<li>Idea e cliente potenziale</li>
+<li>Ipotesi da verificare</li>
+<li>Evidenze già raccolte</li>
+<li>Offerta e prezzo ipotizzato</li>
+<li>Azione concreta e canale</li>
+<li>Limite di tempo e costo</li>
+<li>Criterio di verifica e data di riesame</li>
+<li>Risultati osservati</li>
+<li>Decisione e prossima azione</li>
+</ul>
+<p>Compilare soltanto i campi necessari alla decisione.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form05"><h5>Scheda di esperimento</h5><label class="mp-field"><span>Idea e cliente potenziale</span><textarea data-mp-field="Idea e cliente potenziale" rows="2"></textarea></label><label class="mp-field"><span>Ipotesi da verificare</span><textarea data-mp-field="Ipotesi da verificare" rows="2"></textarea></label><label class="mp-field"><span>Evidenze già raccolte</span><textarea data-mp-field="Evidenze già raccolte" rows="2"></textarea></label><label class="mp-field"><span>Offerta e prezzo ipotizzato</span><textarea data-mp-field="Offerta e prezzo ipotizzato" rows="2"></textarea></label><label class="mp-field"><span>Azione concreta e canale</span><textarea data-mp-field="Azione concreta e canale" rows="2"></textarea></label><label class="mp-field"><span>Limite di tempo e costo</span><textarea data-mp-field="Limite di tempo e costo" rows="2"></textarea></label><label class="mp-field"><span>Criterio di verifica e data di riesame</span><textarea data-mp-field="Criterio di verifica e data di riesame" rows="2"></textarea></label><label class="mp-field"><span>Risultati osservati</span><textarea data-mp-field="Risultati osservati" rows="2"></textarea></label><label class="mp-field"><span>Decisione e prossima azione</span><textarea data-mp-field="Decisione e prossima azione" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><span class="mp-status" role="status"></span></div><div class="mp-actions"><button data-mp-save="" type="button">Salva bozza sul dispositivo</button><button data-mp-load="" type="button">Carica bozza</button><button data-mp-clear="" type="button">Elimina bozza salvata</button></div><p class="mp-note">Salvataggio facoltativo nel browser di questo dispositivo, non sincronizzato con Supabase. I dati non entrano nel backup del calendario.</p></div><h4 class="mp-section">8. Risultati da conservare</h4>
+<p>Conservare il registro delle idee, le evidenze commerciali, le offerte sperimentate, i materiali dimostrativi, i risultati dei test, le procedure di consegna e i dati economici effettivi. Conservare anche le motivazioni delle iniziative scartate, per evitare di ripetere ricerche già svolte.</p>
+<p>Non duplicare la contabilità delle entrate nel protocollo 07 – Finanze personali: qui si analizza la convenienza della singola iniziativa, lì la situazione economica complessiva.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Idee qualificate</td>
+<td>Opportunità che superano la selezione iniziale</td>
+</tr>
+<tr>
+<td>Esperimenti eseguiti</td>
+<td>Ipotesi effettivamente sottoposte a verifica</td>
+</tr>
+<tr>
+<td>Riscontri pertinenti</td>
+<td>Interesse specifico per l'offerta</td>
+</tr>
+<tr>
+<td>Ordini e clienti paganti</td>
+<td>Prima evidenza commerciale diretta</td>
+</tr>
+<tr>
+<td>Ricavi incassati</td>
+<td>Denaro effettivamente ricevuto</td>
+</tr>
+<tr>
+<td>Margine e ore complessive</td>
+<td>Convenienza economica</td>
+</tr>
+<tr>
+<td>Ripetizione degli acquisti</td>
+<td>Possibile continuità della domanda</td>
+</tr>
+<tr>
+<td>Dipendenza da un singolo cliente o canale</td>
+<td>Vulnerabilità del modello</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nelle prime due settimane valutare soprattutto la qualità delle evidenze e l'esecuzione dei test. Dopo quattro-sei settimane esaminare i risultati economici disponibili e decidere quali piste meritino ulteriore investimento di tempo.</p>
+<p>Non assegnare valore economico a un'idea sulla base della sola originalità, del numero di follower o dei ricavi ipotetici.</p>
+<h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Troppe idee</td>
+<td>Registrarle e mantenere il limite degli esperimenti attivi</td>
+</tr>
+<tr>
+<td>Ricerca interminabile</td>
+<td>Definire l'informazione mancante e il prossimo test</td>
+</tr>
+<tr>
+<td>Nessun cliente raggiungibile</td>
+<td>Cambiare canale o segmento prima di sviluppare il prodotto</td>
+</tr>
+<tr>
+<td>Nessuna risposta</td>
+<td>Riesaminare pertinenza, offerta e canale</td>
+</tr>
+<tr>
+<td>Interesse senza acquisti</td>
+<td>Verificare prezzo, fiducia e utilità effettiva</td>
+</tr>
+<tr>
+<td>Margine insufficiente</td>
+<td>Modificare prezzo, costi, procedura o abbandonare</td>
+</tr>
+<tr>
+<td>Competenze mancanti</td>
+<td>Imparare soltanto ciò che serve al prossimo test</td>
+</tr>
+<tr>
+<td>Necessità di capitale</td>
+<td>Sospendere o cercare un modello realmente a costo nullo</td>
+</tr>
+<tr>
+<td>Timore di presentare l'offerta</td>
+<td>Preparare un contatto circoscritto e verificabile</td>
+</tr>
+<tr>
+<td>Perfezionismo</td>
+<td>Utilizzare un esempio sufficientemente rappresentativo</td>
+</tr>
+<tr>
+<td>Energie ridotte</td>
+<td>Compiere una singola azione utile o rinviare</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non confondere l'apprendimento preliminare con la costruzione di un'attività economica. Studiare è utile quando permette di superare un ostacolo concreto.</p>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<p>Durante il Bilancio settimanale verificare gli esperimenti compiuti, le evidenze raccolte e le decisioni successive. Demandare a Metodi operativi le difficoltà procedurali ricorrenti.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Attività collegata</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ricerca lavoro</td>
+<td>Accedere a opportunità offerte da altri</td>
+</tr>
+<tr>
+<td>Nuove entrate autonome</td>
+<td>Creare e verificare offerte proprie</td>
+</tr>
+<tr>
+<td>Mercatino online</td>
+<td>Gestire la compravendita già avviata</td>
+</tr>
+<tr>
+<td>Creatività applicata</td>
+<td>Apprendere tecniche di generazione delle idee</td>
+</tr>
+<tr>
+<td>Analisi di mercato</td>
+<td>Apprendere tecniche di verifica della domanda</td>
+</tr>
+<tr>
+<td>Tecniche di vendita</td>
+<td>Apprendere come presentare e vendere un'offerta</td>
+</tr>
+<tr>
+<td>Marketing professionale</td>
+<td>Sviluppare il posizionamento professionale</td>
+</tr>
+<tr>
+<td>Finanze personali</td>
+<td>Valutare la situazione economica complessiva</td>
+</tr>
+</tbody>
+</table></div>
+<p>Al termine del primo ciclo sperimentale selezionare le iniziative da mantenere, modificare, sospendere o abbandonare. Non avviare automaticamente nuovi progetti per riempire il calendario.</p>
+<p>Il successo del protocollo consiste nel trasformare progressivamente il tempo dedicato alla ricerca di opportunità in attività economiche verificabili.</p>
+<h4 class="mp-section">Nota operativa</h4>
+<p>La categoria e i confini sono stati controllati sulla legenda di My Day. Il limite di due esperimenti, il punteggio 0–12, la ripartizione delle sessioni, il primo test di cinque contatti e le finestre di revisione sono proposte da sperimentare, non soglie validate. Le risorse online sono punti di partenza, non fonti appena verificate. Nessuna delle idee è stata validata commercialmente in questa sessione. Il calendario e l'HTML restano invariati.</p>
+</details><details class="mp-protocol" id="mp-protocol-06"><summary>06 · Mercatino online</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> trasformare i beni inutilizzati in entrate economiche, riducendo il tempo necessario per pubblicare le inserzioni e gestire le vendite.</p>
+<p><strong>Metodo:</strong> inventariare gli oggetti, selezionare quelli più convenienti, verificare i prezzi di mercato, lavorare per gruppi omogenei, pubblicare, monitorare e gestire le spedizioni.</p>
+<p><strong>Sessioni:</strong> sabato e domenica, 60 minuti ciascuna.</p>
+<p><strong>Strumenti:</strong> Vinted, Subito, Wallapop, eBay, foglio di calcolo, smartphone e ChatGPT.</p>
+<p><strong>Verifica:</strong> ricavi effettivi, margini, tempo investito, velocità di vendita e quantità di merce ancora disponibile.</p>
+<p><strong>Principio fondamentale:</strong> liberarsi della merce di scarso valore senza dedicarle un tempo sproporzionato. L'obiettivo non è collezionare inserzioni, ma vendere.</p>
+</div><h4 class="mp-section">Parametri</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>06</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Economia</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>60 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Sabato e domenica</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Generare entrate dalla vendita dei beni già disponibili e sviluppare progressivamente un'attività di compravendita sostenibile.</p>
+<p>Il percorso dovrà migliorare la selezione della merce, la qualità delle inserzioni, la scelta delle piattaforme, la gestione delle vendite e la redditività del tempo investito.</p>
+<p>Distinguere due fasi: smaltimento remunerativo degli oggetti posseduti e sperimentazione di canali di approvvigionamento convenienti. La seconda non deve richiedere acquisti preventivi nella fase iniziale.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>Sono già utilizzate diverse piattaforme di vendita e sono stati pubblicati oggetti appartenenti a categorie differenti, tra cui abbigliamento, CD e giocattoli. Una parte della merce disponibile ha un valore unitario modesto.</p>
+<p>Il problema non è soltanto trovare acquirenti, ma evitare che identificazione, fotografie, valutazione, descrizione, pubblicazione e spedizione assorbano risorse sproporzionate rispetto al ricavo.</p>
+<p>Non ricominciare dalle basi della vendita online: partire dalle inserzioni esistenti, dalla merce ancora disponibile e dalle vendite concluse. Non presumere di conoscere l'inventario attuale o i ricavi senza consultarli.</p>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vinted</td>
+<td>Valutare la vendita di abbigliamento e altri articoli ammessi</td>
+</tr>
+<tr>
+<td>Subito</td>
+<td>Vendite locali, ritiro a mano e spedizioni dove disponibili</td>
+</tr>
+<tr>
+<td>Wallapop</td>
+<td>Ulteriore canale per beni di seconda mano ammessi</td>
+</tr>
+<tr>
+<td>eBay</td>
+<td>Ricerca delle vendite concluse, vendita di oggetti e collezionismo</td>
+</tr>
+<tr>
+<td>Smartphone</td>
+<td>Fotografie, misure documentate, gestione delle comunicazioni</td>
+</tr>
+<tr>
+<td>Bilancia e metro già disponibili</td>
+<td>Peso e dimensioni dell'imballaggio</td>
+</tr>
+<tr>
+<td>Excel o Google Sheets</td>
+<td>Inventario, inserzioni, vendite, costi e tempi</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Identificazione preliminare, confronto, titoli e descrizioni</td>
+</tr>
+<tr>
+<td>Materiali di imballaggio riutilizzabili</td>
+<td>Preparazione delle spedizioni</td>
+</tr>
+</tbody>
+</table></div>
+<p>Risorse: <a href="https://www.vinted.it/" rel="noopener noreferrer" target="_blank">Vinted</a>, <a href="https://www.subito.it/" rel="noopener noreferrer" target="_blank">Subito</a>, <a href="https://it.wallapop.com/" rel="noopener noreferrer" target="_blank">Wallapop</a>, <a href="https://www.ebay.it/" rel="noopener noreferrer" target="_blank">eBay</a>, <a href="https://www.agenziaentrate.gov.it/" rel="noopener noreferrer" target="_blank">Agenzia delle Entrate</a>.</p>
+<p>Consultare le regole aggiornate della piattaforma prima di pubblicare prodotti dubbi, utilizzare modalità di spedizione o valutare commissioni. Non acquistare strumenti, promozioni o merce senza una necessità economica verificata.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre un unico registro Mercatino online, anche recuperando un foglio già esistente.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo</th>
+<th scope="col">Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Codice e oggetto</td>
+<td>Identificazione univoca</td>
+</tr>
+<tr>
+<td>Categoria e condizioni</td>
+<td>Caratteristiche, difetti, autenticità se pertinente</td>
+</tr>
+<tr>
+<td>Ubicazione</td>
+<td>Scatola, ripiano o luogo di conservazione</td>
+</tr>
+<tr>
+<td>Costo di acquisizione</td>
+<td>Effettivo, oppure non noto</td>
+</tr>
+<tr>
+<td>Prezzo di riferimento</td>
+<td>Comparabili e data della ricerca</td>
+</tr>
+<tr>
+<td>Prezzo richiesto e minimo</td>
+<td>Prezzi decisi dal venditore</td>
+</tr>
+<tr>
+<td>Piattaforme</td>
+<td>Canali e collegamenti alle inserzioni</td>
+</tr>
+<tr>
+<td>Stato</td>
+<td>Da preparare, pubblicato, riservato, venduto, spedito, concluso, ritirato</td>
+</tr>
+<tr>
+<td>Data di pubblicazione</td>
+<td>Riferimento per la revisione</td>
+</tr>
+<tr>
+<td>Incasso e costi</td>
+<td>Importi effettivi della vendita</td>
+</tr>
+<tr>
+<td>Tempo</td>
+<td>Stima o rilevazione per gruppi di oggetti</td>
+</tr>
+</tbody>
+</table></div>
+<p>Registrare prima gli oggetti che si intende lavorare, senza inventariare necessariamente tutta la casa. Usare un codice anche per i lotti. Non duplicare il registro su più strumenti.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>5.1 – Selezione e priorità della merce</h5>
+<p>Valutare prezzo realisticamente ottenibile, probabilità di vendita, tempo di preparazione, ingombro, facilità di spedizione e condizioni.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Tipo di merce</th>
+<th scope="col">Decisione possibile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Valore interessante e domanda osservabile</td>
+<td>Vendita singola prioritaria</td>
+</tr>
+<tr>
+<td>Valore unitario modesto, articoli omogenei</td>
+<td>Valutare un lotto</td>
+</tr>
+<tr>
+<td>Valore incerto o oggetto particolare</td>
+<td>Ricerca mirata prima della pubblicazione</td>
+</tr>
+<tr>
+<td>Oggetto ingombrante o fragile</td>
+<td>Privilegiare canali locali se convenienti</td>
+</tr>
+<tr>
+<td>Valore trascurabile e domanda debole</td>
+<td>Valutare donazione, cessione gratuita o smaltimento corretto</td>
+</tr>
+<tr>
+<td>Autenticità o liceità dubbia</td>
+<td>Sospendere fino a chiarimento</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non pubblicare contraffazioni, anche se descritte come repliche. Distinguere le riproduzioni legittime e autorizzate dalle imitazioni che violano diritti altrui. Non occultare difetti o condizioni effettive.</p>
+<h5>5.2 – Identificazione e verifica delle condizioni</h5>
+<p>Controllare marca, modello, edizione, dimensioni, materiali, accessori, funzionamento e difetti pertinenti. Per CD e giocattoli verificare, quando possibile, completezza, codici identificativi, stato del supporto o delle parti e funzionamento.</p>
+<p>L'identificazione proposta da ChatGPT deve essere verificata sulle caratteristiche dell'oggetto e sulle fonti disponibili. Non attribuire rarità, autenticità o funzionamento non accertati.</p>
+<h5>5.3 – Ricerca del prezzo</h5>
+<ol>
+<li>Cercare oggetti identici o ragionevolmente comparabili.</li>
+<li>Privilegiare vendite concluse, quando consultabili, distinguendole dai prezzi richiesti.</li>
+<li>Confrontare condizioni, completezza, edizione, data e costo di spedizione.</li>
+<li>Escludere comparabili manifestamente non pertinenti.</li>
+<li>Definire prezzo di pubblicazione e minimo accettabile, considerando i costi.</li>
+</ol>
+<p>Se sono disponibili soltanto inserzioni attive, trattare i prezzi come ipotesi e non come valori di vendita dimostrati. Per oggetti comuni e poco remunerativi, limitare indicativamente la ricerca a cinque minuti per oggetto o gruppo omogeneo; estenderla se il valore potenziale giustifica l'approfondimento.</p>
+<h5>5.4 – Lavorazione per gruppi omogenei</h5>
+<p>Sperimentare la preparazione in serie: selezionare gli oggetti, identificarli, fotografarli, rilevare misure e pesi, cercare i prezzi, scrivere le descrizioni, pubblicare e registrare.</p>
+<p>Per esempio, con cinque CD, fotografare tutti i fronti, i retro e le condizioni rilevanti nella stessa sessione fotografica, mantenendo identificabili le immagini di ogni articolo. Successivamente completare le ricerche e le inserzioni.</p>
+<p>Confrontare il tempo medio per oggetto con la lavorazione individuale. Utilizzare il metodo più conveniente, senza ridurre l'accuratezza delle informazioni.</p>
+<h5>5.5 – Fotografie e inserzioni</h5>
+<p>Fotografare l'oggetto reale con luce sufficiente, sfondo ordinato, viste utili, etichette o codici pertinenti, difetti e accessori inclusi. Non alterare le immagini in modo da nascondere usura o danni; evitare dati personali visibili.</p>
+<p>Titolo: tipologia, marca o autore, modello o edizione, eventuale caratteristica distintiva verificata. Descrizione: caratteristiche, condizioni, difetti, contenuto della vendita, misure quando utili e altre informazioni pertinenti.</p>
+<p>Per Vinted, Subito e Wallapop utilizzare testo semplice, senza grassetto. Adattare titolo, categoria, campi e descrizione alla piattaforma. Non inventare caratteristiche per migliorare la visibilità.</p>
+<p><strong>Modello riutilizzabile:</strong></p>
+<ul>
+<li>Titolo</li>
+<li>Marca/autore e modello/edizione</li>
+<li>Caratteristiche e misure</li>
+<li>Condizioni e difetti</li>
+<li>Contenuto della vendita</li>
+<li>Prezzo</li>
+<li>Peso e dimensioni del pacco (per la scelta della spedizione)</li>
+</ul>
+<div class="mp-tool" data-mp-form="" id="mp-form06"><h5>Modello di inserzione</h5><label class="mp-field"><span>Titolo</span><textarea data-mp-field="Titolo" rows="2"></textarea></label><label class="mp-field"><span>Marca/autore e modello/edizione</span><textarea data-mp-field="Marca/autore e modello/edizione" rows="2"></textarea></label><label class="mp-field"><span>Caratteristiche e misure</span><textarea data-mp-field="Caratteristiche e misure" rows="2"></textarea></label><label class="mp-field"><span>Condizioni e difetti</span><textarea data-mp-field="Condizioni e difetti" rows="2"></textarea></label><label class="mp-field"><span>Contenuto della vendita</span><textarea data-mp-field="Contenuto della vendita" rows="2"></textarea></label><label class="mp-field"><span>Prezzo</span><textarea data-mp-field="Prezzo" rows="2"></textarea></label><label class="mp-field"><span>Peso e dimensioni del pacco</span><textarea data-mp-field="Peso e dimensioni del pacco" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><span class="mp-status" role="status"></span></div><div class="mp-actions"><button data-mp-save="" type="button">Salva bozza sul dispositivo</button><button data-mp-load="" type="button">Carica bozza</button><button data-mp-clear="" type="button">Elimina bozza salvata</button></div><p class="mp-note">Salvataggio facoltativo nel browser di questo dispositivo, non sincronizzato con Supabase. I dati non entrano nel backup del calendario.</p></div><h5>5.6 – Scelta delle piattaforme e pubblicazione</h5>
+<p>Selezionare i canali in base a domanda osservabile, categoria ammessa, costi, facilità di spedizione, protezioni e tempo di gestione. Non pubblicare automaticamente ogni oggetto ovunque.</p>
+<p>Se un bene è presente su più piattaforme, utilizzare lo stesso codice nel registro. Quando viene venduto o riservato in modo vincolante, aggiornare o rimuovere tempestivamente le altre inserzioni per evitare doppie vendite.</p>
+<h5>5.7 – Trattative, vendita e spedizione</h5>
+<p>Rispondere alle richieste pertinenti, verificare il prezzo minimo prima di accettare offerte e controllare il pagamento attraverso i canali ufficiali. Non affidarsi a screenshot di pagamento, link esterni inviati da acquirenti o richieste di codici di sicurezza.</p>
+<p>Controllare scadenze di spedizione, imballare adeguatamente, pesare e misurare il pacco completo, conservare ricevuta e tracciamento. Registrare l'incasso effettivo dopo eventuali contestazioni o rimborsi. Per il ritiro a mano, scegliere condizioni sicure e verificare il pagamento.</p>
+<p>Le comunicazioni e le spedizioni con scadenza non possono essere rinviate automaticamente al fine settimana: gestirle quando necessario, raggruppandole quando possibile.</p>
+<h5>5.8 – Revisione delle inserzioni</h5>
+<p>Riesaminare le inserzioni che non producono riscontri significativi. Come prima regola sperimentale, controllare dopo 14 giorni e rivalutare dopo 30 giorni, adattando gli intervalli alla categoria e alla domanda.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Situazione</th>
+<th scope="col">Intervento possibile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Poche visualizzazioni</td>
+<td>Verificare titolo, categoria, piattaforma e domanda</td>
+</tr>
+<tr>
+<td>Visualizzazioni senza interesse</td>
+<td>Verificare fotografie, prezzo e pertinenza</td>
+</tr>
+<tr>
+<td>Interesse senza acquisto</td>
+<td>Valutare prezzo totale, condizioni e obiezioni</td>
+</tr>
+<tr>
+<td>Offerte ripetutamente inferiori</td>
+<td>Riesaminare i comparabili e il minimo accettabile</td>
+</tr>
+<tr>
+<td>Merce ferma di scarso valore</td>
+<td>Provare un lotto, un altro canale o una cessione</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non ridurre automaticamente il prezzo e non ripubblicare in violazione delle regole delle piattaforme.</p>
+<h5>5.9 – Nuove opportunità di approvvigionamento</h5>
+<p>Dopo aver acquisito dati sulle vendite della merce disponibile, cercare beni ceduti gratuitamente e legittimamente, oggetti dismessi da aziende o privati, accordi di conto vendita e altre forme di approvvigionamento a rischio contenuto.</p>
+<p>Verificare proprietà e autorizzazione alla cessione, autenticità, condizioni, domanda, trasporto, deposito, eventuali obblighi e costi. Non prelevare materiali da rifiuti o aree private senza titolo e non acquistare stock soltanto perché economici.</p>
+<p>La ricerca di nuovi modelli di guadagno appartiene al protocollo 05; la gestione di un canale di approvvigionamento già selezionato appartiene al Mercatino online.</p>
+<p>La vendita occasionale di beni propri e l'acquisto sistematico per rivendita possono avere implicazioni fiscali e commerciali differenti. Prima di avviare una compravendita abituale verificare gli obblighi applicabili con fonti ufficiali o assistenza qualificata. Le soglie di comunicazione delle piattaforme non costituiscono automaticamente esenzioni fiscali.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Sabato</th>
+<th scope="col" style="text-align:right">Domenica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Registro, ordini e priorità</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Selezione e ricerca dei prezzi</td>
+<td style="text-align:right">15 min</td>
+<td style="text-align:right">10 min</td>
+</tr>
+<tr>
+<td>Fotografie, misure e preparazione</td>
+<td style="text-align:right">20 min</td>
+<td style="text-align:right">10 min</td>
+</tr>
+<tr>
+<td>Descrizioni e pubblicazione</td>
+<td style="text-align:right">15 min</td>
+<td style="text-align:right">25 min</td>
+</tr>
+<tr>
+<td>Revisione, registrazione e prossima azione</td>
+<td style="text-align:right">5 min</td>
+<td style="text-align:right">10 min</td>
+</tr>
+<tr>
+<td><strong>Totale</strong></td>
+<td style="text-align:right"><strong>60 min</strong></td>
+<td style="text-align:right"><strong>60 min</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>La ripartizione è indicativa. Gli ordini da evadere hanno priorità quando necessario; un gruppo di oggetti può occupare entrambe le sessioni. Riprendere dall'ultimo passaggio completato.</p>
+<h5>Modalità ridotta – 15 minuti</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Consultare ordini e priorità</td>
+<td style="text-align:right">3 min</td>
+</tr>
+<tr>
+<td>Completare un'operazione concreta</td>
+<td style="text-align:right">10 min</td>
+</tr>
+<tr>
+<td>Aggiornare il registro</td>
+<td style="text-align:right">2 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non accumulare automaticamente le sessioni saltate. Rispettare comunque gli impegni assunti con gli acquirenti.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<h5>Prima sessione effettiva</h5>
+<div class="mp-tool" data-mp-checklist="" id="mp-check06"><h5>Checklist di avvio</h5><p aria-live="polite" class="mp-count">0/6</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Recuperare il registro esistente o predisporne uno essenziale (5 min).</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Controllare ordini e inserzioni attive (10 min).</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Selezionare un gruppo di merce già disponibile (10 min).</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Identificare gli oggetti, verificare condizioni e prezzi (15 min).</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Preparare fotografie e almeno una pubblicazione, se fattibile (15 min).</span></label><label class="mp-check"><input data-mp-field="5" type="checkbox"/><span>Registrare il risultato e il prossimo passaggio (5 min).</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div>
+<h5>Esempio: CD di scarso valore</h5>
+<p>Confrontare vendita individuale e lotto omogeneo. Valutare se il maggior incasso della vendita individuale compensi le fotografie, le inserzioni, le trattative e le spedizioni aggiuntive. Un lotto non è automaticamente più redditizio, ma può ridurre il lavoro e accelerare lo smaltimento.</p>
+<h5>Calcolatore della convenienza</h5>
+<p>Incasso netto operativo = prezzo effettivamente ricevuto + eventuale rimborso di spedizione ricevuto dal venditore - commissioni a suo carico - imballaggio - spedizione a suo carico - altri costi diretti di vendita.</p>
+<p>Margine commerciale = incasso netto operativo - costo di acquisizione della merce, quando noto.</p>
+<p>Rendimento orario = incasso netto operativo (beni propri già posseduti) oppure margine commerciale (merce acquisita per rivendita) / ore complessive di lavoro. Includere il tempo speso anche per inserzioni non ancora vendute quando si valuta l'attività nel suo complesso.</p>
+<p>Esempio ipotetico: prezzo 12 euro, costi di vendita 1 euro, costo di acquisizione 3 euro, tempo 20 minuti. Incasso netto operativo 11 euro; margine commerciale 8 euro; margine orario 24 euro. Sono importi prima delle imposte e dei costi generali. Non trattare il costo storico ignoto dei beni propri come zero per calcolare un profitto commerciale.</p>
+<div class="mp-tool" data-mp2-calc="" id="mp-calc06"><h5>Calcolatore della convenienza</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Prezzo ricevuto (€)</span><input data-mp2-in="price" min="0" step="any" type="number" value="12"/></label><label class="mp-field"><span>Rimborso spedizione ricevuto (€)</span><input data-mp2-in="refund" min="0" step="any" type="number" value="0"/></label><label class="mp-field"><span>Costi diretti di vendita (€)</span><input data-mp2-in="cost" min="0" step="any" type="number" value="1"/></label><label class="mp-field"><span>Costo di acquisizione noto (€)</span><input data-mp2-in="acq" min="0" step="any" type="number" value="3"/></label><label class="mp-field"><span>Tempo complessivo (minuti)</span><input data-mp2-in="mins" min="0" step="any" type="number" value="20"/></label></div><div class="mp-fields2"><div class="mp-metric">Incasso netto operativo<strong data-mp2-out="net">—</strong></div><div class="mp-metric">Margine commerciale<strong data-mp2-out="margin">—</strong></div><div class="mp-metric">Incasso orario per beni propri<strong data-mp2-out="hournet">—</strong></div><div class="mp-metric">Margine commerciale orario<strong data-mp2-out="hourmargin">—</strong></div></div><p class="mp-note">Prima di imposte e costi generali. Lasciare vuoto il costo di acquisizione se ignoto: il margine commerciale non sarà calcolato.</p></div><h4 class="mp-section">8. Risultati da conservare</h4>
+<p>Conservare inventario, collegamenti alle inserzioni, fotografie riutilizzabili, modelli per categoria, comparabili significativi, vendite concluse, costi, tempi, procedure di imballaggio e dati sulle fonti di approvvigionamento.</p>
+<p>Conservare soltanto i materiali utili e i documenti necessari. Non duplicare nel registro del mercatino la contabilità generale delle finanze personali.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inserzioni pubblicate</td>
+<td>Capacità di preparazione della merce</td>
+</tr>
+<tr>
+<td>Vendite concluse</td>
+<td>Risultato commerciale</td>
+</tr>
+<tr>
+<td>Incassi effettivi</td>
+<td>Liquidità generata</td>
+</tr>
+<tr>
+<td>Incasso netto operativo e margine</td>
+<td>Convenienza dopo i costi</td>
+</tr>
+<tr>
+<td>Ore complessive</td>
+<td>Risorse impiegate anche per la merce invenduta</td>
+</tr>
+<tr>
+<td>Rendimento orario</td>
+<td>Convenienza del tempo investito</td>
+</tr>
+<tr>
+<td>Giorni dalla pubblicazione alla vendita</td>
+<td>Velocità di vendita degli oggetti venduti</td>
+</tr>
+<tr>
+<td>Merce invenduta</td>
+<td>Stock residuo e necessità di revisione</td>
+</tr>
+</tbody>
+</table></div>
+<p>Per confrontare periodi e categorie, considerare differenze di prezzo, quantità, condizioni e tempi di esposizione. Non attribuire valore economico alle inserzioni ancora attive come se fossero già vendite.</p>
+<h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Merce poco interessante</td>
+<td>Selezionare lotti o alternative di cessione</td>
+</tr>
+<tr>
+<td>Identificazione troppo lunga</td>
+<td>Limitare la ricerca in base al valore potenziale</td>
+</tr>
+<tr>
+<td>Fotografie e descrizioni ripetitive</td>
+<td>Lavorare per gruppi omogenei e usare modelli</td>
+</tr>
+<tr>
+<td>Prezzi incerti</td>
+<td>Distinguere comparabili venduti e richiesti; sperimentare</td>
+</tr>
+<tr>
+<td>Inserzioni ferme</td>
+<td>Riesaminare canale, prezzo, presentazione e domanda</td>
+</tr>
+<tr>
+<td>Troppe piattaforme</td>
+<td>Concentrarsi sui canali con risultati migliori</td>
+</tr>
+<tr>
+<td>Offerte troppo basse</td>
+<td>Verificare il minimo e rifiutare se non conveniente</td>
+</tr>
+<tr>
+<td>Spedizione complessa</td>
+<td>Valutare imballaggio, costi e ritiro locale</td>
+</tr>
+<tr>
+<td>Sospetta frode</td>
+<td>Interrompere il contatto e usare i canali ufficiali</td>
+</tr>
+<tr>
+<td>Merce di dubbia autenticità</td>
+<td>Non pubblicare finché non chiarita</td>
+</tr>
+<tr>
+<td>Energie ridotte</td>
+<td>Completare una sola operazione utile o rinviare</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non stabilire un numero obbligatorio di inserzioni a sessione. Il lavoro necessario varia sensibilmente secondo gli oggetti.</p>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<p>Durante il Bilancio settimanale esaminare incassi, merce lavorata e principali criticità. Attraverso Metodi operativi migliorare le procedure che assorbono troppo tempo.</p>
+<p>Dopo le prime quattro settimane, confrontare categorie, canali, margini e tempi. Individuare quali beni conviene vendere singolarmente, quali in lotti, quali non meritano ulteriore lavoro e quali canali di approvvigionamento meritano un test senza acquisti preventivi.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Attività collegata</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nuove entrate autonome</td>
+<td>Sperimentazione di nuovi modelli di guadagno</td>
+</tr>
+<tr>
+<td>Tecniche di vendita</td>
+<td>Acquisizione di competenze commerciali</td>
+</tr>
+<tr>
+<td>Analisi di mercato</td>
+<td>Acquisizione dei metodi di ricerca della domanda</td>
+</tr>
+<tr>
+<td>Finanze personali</td>
+<td>Gestione delle entrate complessive</td>
+</tr>
+<tr>
+<td>Metodi operativi</td>
+<td>Miglioramento delle procedure</td>
+</tr>
+<tr>
+<td>Bilancio settimanale</td>
+<td>Verifica del funzionamento complessivo</td>
+</tr>
+</tbody>
+</table></div>
+<p>L'evoluzione verso una compravendita continuativa dovrà dipendere da dati economici reali, disponibilità di merce legittima, sostenibilità operativa e verifica degli obblighi applicabili.</p>
+<h4 class="mp-section">Nota di elaborazione</h4>
+<p>Categoria, finalità, contenuto e confini sono stati confrontati con la legenda My Day. La suddivisione delle sessioni, i limiti indicativi di ricerca, gli intervalli di revisione e il modello di registro sono proposte da sperimentare. Non sono stati verificati prezzi attuali, commissioni, regole aggiornate delle piattaforme o dati delle vendite personali. Nessuna modifica al calendario o all'HTML.</p>
+</details><details class="mp-protocol" id="mp-protocol-07"><summary>07 · Finanze personali</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> mantenere il controllo della propria situazione economica, conoscere le risorse effettivamente disponibili e individuare tempestivamente eventuali criticità.</p>
+<p><strong>Metodo:</strong> registrare entrate e uscite, distinguere disponibilità liquide e patrimonio, monitorare crediti professionali, spese future e andamento del reddito.</p>
+<p><strong>Sessione:</strong> 30 minuti settimanali.</p>
+<p><strong>Strumenti:</strong> Excel o Google Sheets, estratti conto, fatture, documenti bancari e My Day.</p>
+<p><strong>Risultato:</strong> un quadro economico aggiornato che permetta di prendere decisioni sulla base di numeri reali.</p>
+<p><strong>Distinzione fondamentale:</strong> Finanze personali serve a gestire il proprio denaro; Educazione finanziaria serve ad acquisire le conoscenze necessarie per prendere decisioni finanziarie consapevoli.</p>
+</div><h4 class="mp-section">Parametri</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>07</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Economia</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Settimanale, sabato</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Intermedio</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Passare da una gestione prevalentemente reattiva delle finanze a una gestione preventiva, fondata sulla conoscenza del patrimonio, sulla pianificazione delle spese e sulla costruzione progressiva dell'autonomia economica.</p>
+<p>Il sistema dovrà permettere di conoscere la liquidità disponibile, le entrate effettive e attese, le spese ricorrenti e straordinarie, gli impegni fiscali, i crediti professionali, il patrimonio finanziario e i progressi verso gli obiettivi economici personali.</p>
+<p>Per un libero professionista, distinguere il reddito maturato da quello incassato è essenziale. Un compenso ancora da ricevere non è denaro già spendibile.</p>
+<h4 class="mp-section">2. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Excel o Google Sheets</td>
+<td>Registro e quadro economico riepilogativo</td>
+</tr>
+<tr>
+<td>Home banking ed estratti conto</td>
+<td>Verifica di saldi e movimenti</td>
+</tr>
+<tr>
+<td>Fatture e registro dei compensi</td>
+<td>Controllo degli incassi e dei crediti</td>
+</tr>
+<tr>
+<td>Bollette e documenti fiscali</td>
+<td>Verifica delle spese e delle scadenze</td>
+</tr>
+<tr>
+<td>Rendiconti degli investimenti</td>
+<td>Controllo del patrimonio finanziario</td>
+</tr>
+<tr>
+<td>My Day</td>
+<td>Programmazione delle sessioni e degli impegni</td>
+</tr>
+<tr>
+<td>Commercialista o documentazione fiscale pertinente</td>
+<td>Conferma di importi e scadenze fiscali, quando necessaria</td>
+</tr>
+</tbody>
+</table></div>
+<p>Predisporre una cartella privata denominata <strong>Finanze personali</strong>, con un unico foglio di lavoro principale. Non duplicare registri già esistenti: collegarli o utilizzarne i riepiloghi. Conservare documenti e ricevute secondo il protocollo 58 – Gestione documentale.</p>
+<p>Non inserire saldi, credenziali, IBAN, fatture o dati patrimoniali nell'HTML pubblico di My Day. Non è necessario acquistare software finanziario.</p>
+<h4 class="mp-section">3. Sequenza operativa</h4>
+<h5>3.1 – Ricostruzione della situazione iniziale</h5>
+<p>Predisporre cinque sezioni del foglio di lavoro.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sezione</th>
+<th scope="col">Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Movimenti</td>
+<td>Entrate e uscite effettive</td>
+</tr>
+<tr>
+<td>Crediti professionali</td>
+<td>Compensi maturati, fatturati e incassati</td>
+</tr>
+<tr>
+<td>Budget e scadenze</td>
+<td>Spese previste, imposte, contributi e altri impegni</td>
+</tr>
+<tr>
+<td>Patrimonio</td>
+<td>Liquidità, investimenti e debiti residui</td>
+</tr>
+<tr>
+<td>Riepilogo</td>
+<td>Indicatori economici e obiettivi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Registrare i saldi a una data di riferimento. Ricostruire inizialmente l'ultimo mese disponibile, senza rendere obbligatoria la ricostruzione dell'intera storia economica. Completare gradualmente le informazioni mancanti.</p>
+<h5>3.2 – Registrazione dei movimenti</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo</th>
+<th scope="col">Esempio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Data</td>
+<td>5 dicembre</td>
+</tr>
+<tr>
+<td>Descrizione</td>
+<td>Compenso editoriale</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Lavoro</td>
+</tr>
+<tr>
+<td>Entrata</td>
+<td>Importo incassato</td>
+</tr>
+<tr>
+<td>Uscita</td>
+<td>Importo pagato</td>
+</tr>
+<tr>
+<td>Conto</td>
+<td>Conto corrente o contanti</td>
+</tr>
+<tr>
+<td>Note</td>
+<td>Riferimento al documento, se utile</td>
+</tr>
+</tbody>
+</table></div>
+<p>Distinguere entrate professionali, ricavi del mercatino, altre entrate, spese essenziali, spese professionali, spese personali, imposte e contributi, spese straordinarie e trasferimenti patrimoniali.</p>
+<p>Registrare soltanto la propria quota delle spese condivise, quando pertinente. I trasferimenti tra conti propri, i prelievi di contanti e i versamenti su investimenti non costituiscono di per sé reddito o consumo: classificarli separatamente, evitando duplicazioni. Le somme investite riducono la liquidità disponibile, ma non necessariamente il patrimonio complessivo.</p>
+<h5>3.3 – Controllo dei compensi professionali</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Committente</td>
+<td>Identificare la fonte del reddito</td>
+</tr>
+<tr>
+<td>Periodo o prestazione</td>
+<td>Collegare il compenso al lavoro svolto</td>
+</tr>
+<tr>
+<td>Importo maturato</td>
+<td>Quantificare il compenso spettante</td>
+</tr>
+<tr>
+<td>Fattura</td>
+<td>Registrare numero e data, se emessa</td>
+</tr>
+<tr>
+<td>Incasso previsto</td>
+<td>Data concordata o stima dichiarata</td>
+</tr>
+<tr>
+<td>Importo incassato</td>
+<td>Registrare il pagamento effettivo</td>
+</tr>
+<tr>
+<td>Residuo</td>
+<td>Compenso ancora da ricevere</td>
+</tr>
+<tr>
+<td>Stato</td>
+<td>Da fatturare, in attesa, parziale, saldato, scaduto</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non considerare scaduto un credito in assenza di un termine di pagamento accertato. Per le vendite del mercatino distinguere prezzo, commissioni, spedizioni a proprio carico ed eventuali costi di acquisto: il ricavo non coincide necessariamente con il guadagno.</p>
+<h5>3.4 – Budget e pianificazione delle scadenze</h5>
+<p>Costruire un budget mensile basato sulle spese reali, distinguendo importi certi, stimati e ancora da verificare. Includere spese ordinarie, straordinarie prevedibili, costi professionali, imposte, contributi e accantonamenti.</p>
+<p>Per ogni scadenza annotare descrizione, importo previsto, data, stato e fonte. Non stimare le imposte applicando una percentuale arbitraria: utilizzare i dati del proprio regime fiscale e le informazioni confermate dal commercialista o dalla documentazione pertinente.</p>
+<p>Confrontare preventivo e consuntivo. Esaminare le spese ricorrenti riducibili o eliminabili in rapporto alla loro utilità effettiva, senza considerare automaticamente superflue tutte le spese personali.</p>
+<h5>3.5 – Quadro della liquidità e del patrimonio</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Calcolo o definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Liquidità attuale</td>
+<td>Saldi liquidi e contanti alla data di riferimento</td>
+</tr>
+<tr>
+<td>Liquidità non impegnata</td>
+<td>Liquidità attuale meno somme già destinate a impegni o riserve</td>
+</tr>
+<tr>
+<td>Saldo previsto a 30 giorni</td>
+<td>Liquidità attuale + incassi attesi − uscite previste nei 30 giorni</td>
+</tr>
+<tr>
+<td>Patrimonio finanziario netto</td>
+<td>Liquidità + valore corrente degli investimenti − debiti finanziari residui</td>
+</tr>
+<tr>
+<td>Copertura delle spese essenziali</td>
+<td>Riserva liquida destinata agli imprevisti / spesa essenziale mensile media</td>
+</tr>
+</tbody>
+</table></div>
+<p>Il saldo previsto è una stima, non una garanzia. Elaborare anche uno scenario prudente senza gli incassi incerti. Non sottrarre due volte la stessa spesa o sommare due volte la riserva, che è già compresa nella liquidità se detenuta in conti liquidi. I crediti non incassati rimangono separati dal patrimonio finanziario qui definito.</p>
+<p><strong>Esempio puramente illustrativo:</strong> liquidità 2.000 €, somme già impegnate 800 €, riserva separatamente destinata 500 €. Liquidità non impegnata: 700 €. Gli importi non rappresentano la situazione personale effettiva.</p>
+<div class="mp-tool" data-mp2-calc="" id="mp-calc07a"><h5>Simulatore della liquidità</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Liquidità attuale (€)</span><input data-mp2-in="cash" min="0" step="any" type="number" value="2000"/></label><label class="mp-field"><span>Somme già impegnate (€)</span><input data-mp2-in="commit" min="0" step="any" type="number" value="800"/></label><label class="mp-field"><span>Riserva separatamente destinata (€)</span><input data-mp2-in="reserve" min="0" step="any" type="number" value="500"/></label><label class="mp-field"><span>Incassi attesi (€)</span><input data-mp2-in="income" min="0" step="any" type="number" value="1000"/></label><label class="mp-field"><span>Di cui incerti (€)</span><input data-mp2-in="uncertain" min="0" step="any" type="number" value="400"/></label><label class="mp-field"><span>Uscite complessive previste (€)</span><input data-mp2-in="out" min="0" step="any" type="number" value="900"/></label></div><div class="mp-fields2"><div class="mp-metric">Liquidità non impegnata<strong data-mp2-out="free">—</strong></div><div class="mp-metric">Saldo previsto a 30 giorni<strong data-mp2-out="balance">—</strong></div><div class="mp-metric">Scenario prudente<strong data-mp2-out="prudent">—</strong></div></div><p class="mp-note">Non duplicare somme impegnate e riserva. La previsione rappresenta il saldo liquido complessivo, non la somma liberamente spendibile.</p></div><h5>3.6 – Riserva economica e investimenti esistenti</h5>
+<p>Individuare l'ammontare delle spese essenziali mensili e delle principali vulnerabilità economiche. Definire progressivamente un obiettivo di riserva coerente con la variabilità del reddito, gli impegni e le esigenze personali, senza imporre una soglia arbitraria.</p>
+<p>Per gli investimenti già effettuati, registrare denominazione o ISIN, versamenti, valore corrente, eventuali disinvestimenti, costi documentati e data del rendiconto. Verificare anche gli eventuali versamenti periodici effettivi. Non confondere la variazione del valore del portafoglio con il rendimento: i nuovi versamenti e i prelievi incidono sul saldo.</p>
+<p>Il protocollo non prevede acquisti, vendite o modifiche degli investimenti. L'analisi di rischio, rendimento, costi e adeguatezza appartiene a Educazione finanziaria; eventuali decisioni richiedono informazioni sufficienti sui prodotti e sulla situazione personale.</p>
+<div class="mp-tool" data-mp2-calc="" id="mp-calc07b"><h5>Copertura della riserva economica</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Riserva disponibile (€)</span><input data-mp2-in="reserve" min="0" step="any" type="number" value="1500"/></label><label class="mp-field"><span>Spese essenziali mensili (€)</span><input data-mp2-in="expense" min="0" step="any" type="number" value="600"/></label><label class="mp-field"><span>Obiettivo ipotetico (mesi)</span><input data-mp2-in="target" min="0" step="any" type="number" value="6"/></label></div><div class="mp-fields2"><div class="mp-metric">Copertura attuale<strong data-mp2-out="coverage">—</strong></div><div class="mp-metric">Riserva obiettivo<strong data-mp2-out="goal">—</strong></div><div class="mp-metric">Somma mancante<strong data-mp2-out="missing">—</strong></div></div><p class="mp-note">Il numero di mesi è un parametro illustrativo, non una raccomandazione personalizzata.</p></div><h5>3.7 – Monitoraggio degli obiettivi economici</h5>
+<p>Distinguere reddito professionale maturato, incassi effettivi, reddito disponibile dopo costi e oneri fiscali, risparmio e variazione patrimoniale.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Frequenza indicativa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Saldi, incassi e pagamenti</td>
+<td>Settimanale</td>
+</tr>
+<tr>
+<td>Scadenze dei prossimi 30 giorni</td>
+<td>Settimanale</td>
+</tr>
+<tr>
+<td>Entrate, uscite e risparmio</td>
+<td>Mensile</td>
+</tr>
+<tr>
+<td>Patrimonio e riserva</td>
+<td>Mensile, secondo i dati disponibili</td>
+</tr>
+<tr>
+<td>Andamento del reddito e dipendenza dai committenti</td>
+<td>Mensile, su più mesi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Confrontare il reddito disponibile con gli obiettivi personali di autonomia economica. Per redditi irregolari, utilizzare anche una media mobile degli ultimi tre mesi completi, quando disponibili. Non estrapolare un reddito mensile stabile da una sola settimana favorevole.</p>
+<h5>3.8 – Struttura della sessione</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione ordinaria</th>
+<th scope="col" style="text-align:right">Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Consultazione di saldi e movimenti</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Aggiornamento di entrate, uscite e crediti</td>
+<td style="text-align:right">10 min</td>
+</tr>
+<tr>
+<td>Controllo di scadenze e liquidità prevista</td>
+<td style="text-align:right">7 min</td>
+</tr>
+<tr>
+<td>Verifica del budget, della riserva o del patrimonio</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Registrazione delle decisioni e prossime azioni</td>
+<td style="text-align:right">3 min</td>
+</tr>
+<tr>
+<td><strong>Totale</strong></td>
+<td style="text-align:right"><strong>30 min</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Nell'ultima sessione utile del mese, o nella prima del successivo, utilizzare parte del tempo per chiudere il consuntivo mensile. Non aggiungere appuntamenti obbligatori.</p>
+<p><strong>Modalità ridotta – 10 minuti</strong></p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Controllare liquidità e movimenti essenziali</td>
+<td style="text-align:right">3 min</td>
+</tr>
+<tr>
+<td>Verificare scadenze e incassi critici</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Annotare eventuali interventi</td>
+<td style="text-align:right">2 min</td>
+</tr>
+</tbody>
+</table></div>
+<h5>3.9 – Prima sessione e calendario</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Prima sessione di applicazione</th>
+<th scope="col" style="text-align:right">Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Predisporre il foglio o recuperare quello esistente</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Registrare saldi e risorse disponibili</td>
+<td style="text-align:right">8 min</td>
+</tr>
+<tr>
+<td>Individuare crediti e scadenze prossime</td>
+<td style="text-align:right">10 min</td>
+</tr>
+<tr>
+<td>Registrare le principali spese ricorrenti</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Annotare informazioni mancanti e prossima azione</td>
+<td style="text-align:right">2 min</td>
+</tr>
+<tr>
+<td><strong>Totale</strong></td>
+<td style="text-align:right"><strong>30 min</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Le prossime sessioni risultanti dal backup 51 sono il 5 dicembre (16:30–17:00), 12 dicembre (16:40–17:10), 19 dicembre (16:30–17:00), 26 dicembre (16:30–17:00) e 2 gennaio (16:30–17:00). Il 26 dicembre è festivo: applicare la flessibilità prevista dal protocollo 47, senza modifiche automatiche al calendario.</p><div class="mp-tool" data-mp-checklist="" id="mp-check07"><h5>Checklist di avvio</h5><p aria-live="polite" class="mp-count">0/5</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Predisporre il foglio o recuperare quello esistente (5 min)</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Registrare saldi e risorse disponibili (8 min)</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Individuare crediti e scadenze prossime (10 min)</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Registrare le principali spese ricorrenti (5 min)</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Annotare informazioni mancanti e prossima azione (2 min)</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div>
+<h4 class="mp-section">4. Verifica dei risultati</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Dimensione</th>
+<th scope="col">Verifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attendibilità</td>
+<td>I saldi coincidono con le fonti effettive?</td>
+</tr>
+<tr>
+<td>Completezza</td>
+<td>Sono noti gli impegni economici rilevanti?</td>
+</tr>
+<tr>
+<td>Previsione</td>
+<td>Riesco a individuare in anticipo eventuali carenze di liquidità?</td>
+</tr>
+<tr>
+<td>Crediti</td>
+<td>Conosco gli importi ancora da incassare?</td>
+</tr>
+<tr>
+<td>Budget</td>
+<td>Le spese effettive sono compatibili con le risorse?</td>
+</tr>
+<tr>
+<td>Riserva</td>
+<td>Conosco la copertura delle necessità essenziali?</td>
+</tr>
+<tr>
+<td>Sostenibilità</td>
+<td>Il sistema è aggiornabile in 30 minuti settimanali?</td>
+</tr>
+</tbody>
+</table></div>
+<h5>Modello di riepilogo settimanale</h5>
+<ul>
+<li>Data di aggiornamento:</li>
+<li>Liquidità attuale:</li>
+<li>Somme già impegnate e riserva:</li>
+<li>Liquidità non impegnata:</li>
+<li>Crediti professionali da incassare:</li>
+<li>Uscite previste nei prossimi 30 giorni:</li>
+<li>Saldo previsto e scenario prudente:</li>
+<li>Scadenze prioritarie:</li>
+<li>Informazioni da verificare:</li>
+<li>Prossima azione concreta:</li>
+</ul>
+<p>Non è necessario compilare ogni campo ogni settimana se il dato è già aggiornato. Segnalare le informazioni mancanti anziché attribuire loro un valore inventato.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form07"><h5>Riepilogo finanziario</h5><label class="mp-field"><span>Data di aggiornamento</span><textarea data-mp-field="Data di aggiornamento" rows="2"></textarea></label><label class="mp-field"><span>Liquidità attuale</span><textarea data-mp-field="Liquidità attuale" rows="2"></textarea></label><label class="mp-field"><span>Somme già impegnate e riserva</span><textarea data-mp-field="Somme già impegnate e riserva" rows="2"></textarea></label><label class="mp-field"><span>Liquidità non impegnata</span><textarea data-mp-field="Liquidità non impegnata" rows="2"></textarea></label><label class="mp-field"><span>Crediti professionali da incassare</span><textarea data-mp-field="Crediti professionali da incassare" rows="2"></textarea></label><label class="mp-field"><span>Uscite previste nei prossimi 30 giorni</span><textarea data-mp-field="Uscite previste nei prossimi 30 giorni" rows="2"></textarea></label><label class="mp-field"><span>Saldo previsto e scenario prudente</span><textarea data-mp-field="Saldo previsto e scenario prudente" rows="2"></textarea></label><label class="mp-field"><span>Scadenze prioritarie</span><textarea data-mp-field="Scadenze prioritarie" rows="2"></textarea></label><label class="mp-field"><span>Informazioni da verificare</span><textarea data-mp-field="Informazioni da verificare" rows="2"></textarea></label><label class="mp-field"><span>Prossima azione concreta</span><textarea data-mp-field="Prossima azione concreta" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><span class="mp-status" role="status"></span></div></div><h4 class="mp-section">5. Aggiornamento ed evoluzione</h4>
+<p>Durante il Bilancio settimanale individuare eventuali problemi significativi, senza duplicare la contabilità. Demandare a Metodi operativi le difficoltà nella registrazione, nell'importazione dei movimenti o nella costruzione del foglio di calcolo.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Situazione</th>
+<th scope="col">Attività pertinente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reddito insufficiente o eccessiva dipendenza da un committente</td>
+<td>Ricerca lavoro, Nuove entrate autonome, Gestione dei rischi</td>
+</tr>
+<tr>
+<td>Difficoltà nel comprendere un investimento</td>
+<td>Educazione finanziaria</td>
+</tr>
+<tr>
+<td>Documenti mancanti o disorganizzati</td>
+<td>Gestione documentale</td>
+</tr>
+<tr>
+<td>Spesa imprevista rilevante</td>
+<td>Finanze personali e Gestione dei rischi</td>
+</tr>
+<tr>
+<td>Registrazione troppo laboriosa</td>
+<td>Metodi operativi</td>
+</tr>
+</tbody>
+</table></div>
+<p>Al termine del primo ciclo sperimentale, verificare l'attendibilità dei dati, la capacità di anticipare le scadenze, la sostenibilità del monitoraggio e l'utilità delle decisioni prodotte. Semplificare le registrazioni prive di conseguenze operative.</p>
+<p>La finalità non è contabilizzare ogni centesimo per il resto della vita, ma conoscere abbastanza bene la propria situazione da non essere costretti a prendere decisioni economiche alla cieca.</p>
+<h4 class="mp-section">Note di elaborazione</h4>
+<p>Protocollo coerente con la legenda e con le ricorrenze del backup 51. Le sezioni del foglio, l'orizzonte di 30 giorni, la media trimestrale e la ripartizione delle sessioni sono proposte operative. Non sono stati esaminati estratti conto, documenti fiscali o rendiconti personali; non vengono stimati reddito, patrimonio, imposte o adeguatezza degli investimenti. Non è stato creato un foglio di calcolo né modificato il calendario o l'HTML.</p>
+</details><details class="mp-protocol" id="mp-protocol-08"><summary>08 · Networking professionale</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> costruire una rete di contatti professionali che favorisca l'accesso a collaborazioni, informazioni, clienti e opportunità economiche.</p>
+<p><strong>Metodo:</strong> individuare interlocutori pertinenti, stabilire contatti personalizzati, coltivare le relazioni esistenti e sviluppare rapporti professionali reciprocamente utili.</p>
+<p><strong>Sessione:</strong> 30 minuti settimanali.</p>
+<p><strong>Strumenti:</strong> LinkedIn, email, siti aziendali, rubriche professionali e registro dei contatti.</p>
+<p><strong>Verifica:</strong> conversazioni avviate, relazioni consolidate, segnalazioni ricevute, presentazioni e opportunità concrete.</p>
+<p><strong>Principio fondamentale:</strong> costruire relazioni prima di avere bisogno di chiedere qualcosa. Il networking non consiste nell'accumulare collegamenti su LinkedIn o nell'inviare candidature mascherate.</p>
+</div><h4 class="mp-section">Parametri</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>08</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Economia</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr>
+<td>Frequenza</td>
+<td>Indicativamente settimanale</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Costruire e ampliare una rete di relazioni professionali attraverso cui possano emergere collaborazioni, segnalazioni e opportunità economiche anche prima della pubblicazione di offerte di lavoro.</p>
+<p>Il percorso dovrà consentire di individuare interlocutori pertinenti, recuperare rapporti precedenti, avviare conversazioni professionali, scambiare informazioni utili, mantenere i contatti nel tempo e riconoscere possibili collaborazioni.</p>
+<p>Il risultato non sarà il numero di persone aggiunte a una rubrica, ma la disponibilità di rapporti professionali effettivi. Una rete non elimina la necessità di cercare lavoro o presentare offerte commerciali: amplia i canali attraverso cui possono emergere opportunità.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>L'esperienza giornalistica e la collaborazione con Virgilio Motori costituiscono una base professionale concreta. Le competenze di ricerca, verifica delle informazioni e scrittura possono essere pertinenti anche per interlocutori esterni al settore automobilistico.</p>
+<p>Distinguere tre gruppi di contatti:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Gruppo</th>
+<th scope="col">Esempio</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rapporti attivi</td>
+<td>Redattori, collaboratori, referenti già conosciuti</td>
+<td>Mantenere e consolidare</td>
+</tr>
+<tr>
+<td>Rapporti inattivi</td>
+<td>Ex colleghi, precedenti interlocutori professionali</td>
+<td>Recuperare se esiste un motivo pertinente</td>
+</tr>
+<tr>
+<td>Nuovi interlocutori</td>
+<td>Responsabili editoriali, creator, imprenditori, professionisti</td>
+<td>Individuare un punto di contatto concreto</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non presumere che una persona conosciuta sia disponibile a fornire una segnalazione o una presentazione. La relazione deve poter esistere indipendentemente da una richiesta immediata.</p>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.linkedin.com/" rel="noopener noreferrer" target="_blank">LinkedIn</a></td>
+<td>Individuazione di professionisti e aggiornamenti lavorativi</td>
+</tr>
+<tr>
+<td>Email</td>
+<td>Conversazioni professionali e recupero dei rapporti</td>
+</tr>
+<tr>
+<td>Siti aziendali, testate e pagine autore</td>
+<td>Individuazione di ruoli, progetti e canali ufficiali</td>
+</tr>
+<tr>
+<td>Newsletter e comunità professionali</td>
+<td>Conoscenza dei settori e delle iniziative pertinenti</td>
+</tr>
+<tr>
+<td>Excel o Google Sheets</td>
+<td>Registro essenziale dei contatti</td>
+</tr>
+<tr>
+<td>My Day</td>
+<td>Organizzazione delle sessioni</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Preparazione e revisione dei messaggi, analisi delle opportunità</td>
+</tr>
+</tbody>
+</table></div>
+<p>Utilizzare gli strumenti gratuiti già disponibili. Non acquistare elenchi di contatti, abbonamenti o software CRM nella fase iniziale.</p>
+<p>Come approfondimento facoltativo: <a href="https://www.linkedin.com/help/linkedin/" rel="noopener noreferrer" target="_blank">LinkedIn Help</a> per le funzioni della piattaforma e <a href="https://europa.eu/europass/it" rel="noopener noreferrer" target="_blank">Europass</a> per gli strumenti di presentazione professionale. Non è necessario studiare un corso di networking prima di iniziare.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre un registro denominato <strong>Networking professionale</strong>, recuperando i contatti già disponibili senza ricostruire integralmente la corrispondenza passata.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nome e ruolo</td>
+<td>Identificazione dell'interlocutore</td>
+</tr>
+<tr>
+<td>Organizzazione e settore</td>
+<td>Contesto professionale</td>
+</tr>
+<tr>
+<td>Origine del rapporto</td>
+<td>Collaborazione, conoscenza precedente, nuovo contatto</td>
+</tr>
+<tr>
+<td>Canale professionale</td>
+<td>Email, profilo o altro recapito pertinente</td>
+</tr>
+<tr>
+<td>Interesse comune</td>
+<td>Ragione concreta del possibile rapporto</td>
+</tr>
+<tr>
+<td>Ultimo scambio</td>
+<td>Data e breve contesto</td>
+</tr>
+<tr>
+<td>Stato</td>
+<td>Da valutare, contattato, dialogo avviato, rapporto attivo, inattivo</td>
+</tr>
+<tr>
+<td>Prossima azione</td>
+<td>Eventuale contatto o iniziativa pertinente</td>
+</tr>
+<tr>
+<td>Esito</td>
+<td>Informazioni, presentazioni, opportunità o decisione di non proseguire</td>
+</tr>
+</tbody>
+</table></div>
+<p>Conservare soltanto le informazioni professionali necessarie. Non raccogliere recapiti privati, informazioni sensibili o dettagli personali estranei alla relazione. Tenere il registro fuori dall'HTML pubblico di My Day.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>5.1 – Individuazione dei settori e degli interlocutori</h5>
+<p>Esplorare sia il settore di provenienza sia quelli nei quali le competenze già possedute potrebbero risultare utili.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Ambito</th>
+<th scope="col">Interlocutori potenziali</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Giornalismo automobilistico</td>
+<td>Giornalisti, caporedattori, responsabili editoriali, uffici stampa</td>
+</tr>
+<tr>
+<td>Sport e spettacolo</td>
+<td>Autori, redattori, responsabili di progetti editoriali</td>
+</tr>
+<tr>
+<td>Comunicazione e contenuti digitali</td>
+<td>Agenzie, copywriter, content manager</td>
+</tr>
+<tr>
+<td>Creator e produzioni indipendenti</td>
+<td>YouTuber, podcaster, autori, ricercatori</td>
+</tr>
+<tr>
+<td>Imprese e servizi</td>
+<td>Imprenditori e responsabili di attività compatibili con le competenze disponibili</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le categorie rappresentano direzioni di ricerca, non obblighi di contatto. Non concentrare l'intera rete su un solo committente o settore.</p>
+<h5>5.2 – Selezione dei contatti prioritari</h5>
+<p>Prima di contattare una persona, verificare quattro condizioni: pertinenza professionale, esistenza di un motivo concreto per scriverle, possibilità di uno scambio utile e disponibilità di un canale appropriato.</p>
+<p>Non selezionare un interlocutore esclusivamente in base alla notorietà o alla posizione gerarchica. Un professionista operativo può offrire informazioni, competenze o occasioni di collaborazione altrettanto pertinenti.</p>
+<p>Privilegiare inizialmente i rapporti già esistenti e i nuovi contatti per i quali si dispone di un riferimento specifico.</p>
+<h5>5.3 – Preparazione del contatto</h5>
+<p>Consultare il profilo professionale, i progetti recenti e le informazioni pubbliche necessarie per comprendere il ruolo dell'interlocutore.</p>
+<p>Definire il motivo del contatto in una frase. Se non è possibile farlo, non inviare un messaggio generico soltanto per rispettare una quota.</p>
+<p>La preparazione deve essere proporzionata: non occorre studiare l'intera carriera di una persona per avviare una conversazione.</p>
+<h5>5.4 – Avvio della conversazione</h5>
+<p>Un messaggio iniziale può contenere un riferimento specifico, una breve presentazione, una ragione concreta del contatto e una domanda o proposta proporzionata al rapporto.</p>
+<p><strong>Esempio: nuovo interlocutore editoriale</strong></p>
+<blockquote>
+<p>Ciao [nome], ho letto il tuo approfondimento su [argomento]. Mi occupo di contenuti giornalistici per Virgilio Motori e sto approfondendo anche [ambito pertinente]. Mi ha interessato in particolare [aspetto concreto]. Mi farebbe piacere restare in contatto e seguire i tuoi prossimi lavori.</p>
+</blockquote>
+<p><strong>Esempio: recupero di un rapporto precedente</strong></p>
+<blockquote>
+<p>Ciao [nome], è passato un po' di tempo da [collaborazione o occasione effettiva]. Ho visto che ti occupi di [progetto o settore verificato]. Io continuo a lavorare come giornalista freelance e sto esplorando anche altri ambiti editoriali. Mi farebbe piacere sapere come procede il tuo lavoro.</p>
+</blockquote>
+<p>Adattare ogni messaggio alla relazione reale. Non simulare familiarità, interesse o apprezzamento. Non inserire automaticamente il curriculum, il portfolio o una richiesta di lavoro in ogni conversazione.</p>
+<h5>5.5 – Scambio di informazioni e utilità reciproca</h5>
+<p>Quando esiste un motivo pertinente, condividere una fonte utile, segnalare un'iniziativa, offrire un'informazione circoscritta, presentare un contatto previo consenso oppure discutere un possibile progetto comune.</p>
+<p>Esempio: segnalare a un professionista una fonte pubblica utile per un suo approfondimento, senza aspettarsi automaticamente una contropartita.</p>
+<p>Non confondere reciprocità con disponibilità illimitata a lavorare gratuitamente. Se lo scambio richiede una prestazione sostanziale, definirne prima condizioni, finalità e compenso.</p>
+<h5>5.6 – Mantenimento e seguito dei contatti</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Situazione</th>
+<th scope="col">Azione possibile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Conversazione in corso</td>
+<td>Rispondere in modo pertinente</td>
+</tr>
+<tr>
+<td>Contatto senza risposta</td>
+<td>Eventuale unico seguito, dopo un intervallo ragionevole</td>
+</tr>
+<tr>
+<td>Rapporto attivo</td>
+<td>Mantenere il dialogo quando esiste un motivo reale</td>
+</tr>
+<tr>
+<td>Rapporto inattivo</td>
+<td>Riprendere il contatto in presenza di un'occasione pertinente</td>
+</tr>
+<tr>
+<td>Richiesta rifiutata o disinteresse esplicito</td>
+<td>Rispettare la decisione e non insistere</td>
+</tr>
+<tr>
+<td>Presentazione a terzi</td>
+<td>Ringraziare e gestire autonomamente il seguito</td>
+</tr>
+</tbody>
+</table></div>
+<p>Come regola sperimentale, attendere 7–14 giorni prima di un eventuale seguito a un primo messaggio rimasto senza risposta. Non è obbligatorio inviarlo. Se manca ancora una risposta, interrompere i solleciti.</p>
+<p>Non programmare messaggi periodici privi di contenuto. La frequenza dei contatti dipenderà dalla relazione e dalle circostanze.</p>
+<h5>5.7 – Presentazioni e opportunità professionali</h5>
+<p>Quando una conversazione fa emergere un'esigenza concreta, valutare se proporre una collaborazione, chiedere un'informazione mirata o richiedere una presentazione a un interlocutore pertinente.</p>
+<p>Una richiesta di presentazione deve indicare chi si desidera conoscere, per quale ragione e quale valore potrebbe avere il contatto. Lasciare all'intermediario la possibilità di rifiutare senza pressioni. Non condividere recapiti privati o informazioni di terzi senza autorizzazione.</p>
+<p>Trasferire le opportunità emerse alle attività competenti:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Opportunità</th>
+<th scope="col">Attività successiva</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Offerta di lavoro o collaborazione editoriale</td>
+<td>04 – Ricerca lavoro</td>
+</tr>
+<tr>
+<td>Domanda per un servizio autonomo</td>
+<td>05 – Nuove entrate autonome</td>
+</tr>
+<tr>
+<td>Necessità di presentare competenze e portfolio</td>
+<td>09 – Marketing professionale</td>
+</tr>
+<tr>
+<td>Interesse commerciale da convertire in incarico</td>
+<td>Tecniche di vendita, applicate nell'attività economica pertinente</td>
+</tr>
+<tr>
+<td>Discussione di compensi e condizioni</td>
+<td>Negoziazione, applicata alla trattativa concreta</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non utilizzare il networking per aggirare procedure di selezione o vincoli contrattuali. Rispettare la riservatezza dei committenti e non utilizzare materiali, dati o contatti riservati senza autorizzazione.</p>
+<h5>5.8 – Gestione della rete</h5>
+<p>Conservare una rete sufficientemente diversificata e gestibile. Il registro serve a ricordare il contesto e le azioni concordate, non a classificare il valore umano delle persone.</p>
+<p>Non attribuire significati personali al silenzio di un interlocutore. Un messaggio senza risposta non permette di stabilirne le motivazioni. Non dedurre neppure che un rapporto cordiale garantisca una futura collaborazione.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<h5>Sessione ordinaria – 30 minuti</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Consultare il registro e le conversazioni aperte</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Individuare interlocutori o motivi di contatto</td>
+<td style="text-align:right">8 min</td>
+</tr>
+<tr>
+<td>Preparare e inviare messaggi pertinenti o gestire scambi in corso</td>
+<td style="text-align:right">12 min</td>
+</tr>
+<tr>
+<td>Aggiornare il registro e definire le prossime azioni</td>
+<td style="text-align:right">5 min</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">30 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Privilegiare le conversazioni già avviate quando richiedono una risposta. Non inviare nuovi messaggi se non esistono motivi pertinenti.</p>
+<h5>Modalità ridotta – 10 minuti</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Passaggio</th>
+<th scope="col" style="text-align:right">Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Selezionare un contatto o una conversazione</td>
+<td style="text-align:right">2 min</td>
+</tr>
+<tr>
+<td>Compiere un'azione utile</td>
+<td style="text-align:right">6 min</td>
+</tr>
+<tr>
+<td>Registrare l'esito o il prossimo passaggio</td>
+<td style="text-align:right">2 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le risposte che richiedono tempestività possono essere gestite fuori dalla sessione programmata. Non è necessario controllare continuamente i messaggi. Riprendere dalla successiva occasione utile senza accumulare quote arretrate.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<h5>Prima sessione effettiva – 30 minuti</h5>
+<div class="mp-tool" data-mp-checklist="" id="mp-check08"><h5>Checklist di avvio</h5><p aria-live="polite" class="mp-count">0/5</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Predisporre o recuperare il registro dei contatti (5 min).</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Individuare cinque interlocutori già conosciuti o pertinenti (7 min).</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Selezionare due interlocutori per i quali esiste un motivo concreto di contatto (5 min).</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Preparare e, se opportuno, inviare uno o due messaggi personalizzati (10 min).</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Registrare il risultato e le prossime azioni (3 min).</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div>
+<p>I numeri sono riferimenti iniziali, non obiettivi obbligatori. Se non emergono motivi di contatto validi, utilizzare la sessione per individuare interlocutori più pertinenti.</p>
+<h5>Primo ciclo sperimentale</h5>
+<p>Il backup 51 contiene tre sessioni non ricorrenti da 30 minuti, il 17 dicembre, il 24 dicembre e il 1° gennaio. Utilizzarle come primo ciclo, senza modificare il calendario.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione</th>
+<th scope="col">Risultato operativo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17 dicembre</td>
+<td>Registro essenziale, recupero dei rapporti e primi contatti pertinenti</td>
+</tr>
+<tr>
+<td>24 dicembre</td>
+<td>Esame delle risposte, ricerca di interlocutori e preparazione di eventuali messaggi</td>
+</tr>
+<tr>
+<td>1° gennaio</td>
+<td>Verifica delle conversazioni e delle opportunità, decisioni successive</td>
+</tr>
+</tbody>
+</table></div>
+<p>Le ultime due date coincidono con la vigilia di Natale e Capodanno. Non inviare messaggi professionali soltanto perché la sessione è prevista in quei giorni: preparare i contatti e inviarli in un momento appropriato, se necessario.</p>
+<h5>Scheda di contatto</h5>
+<ul>
+<li>Interlocutore e ruolo:</li>
+<li>Origine del rapporto:</li>
+<li>Motivo concreto del contatto:</li>
+<li>Informazione o proposta pertinente:</li>
+<li>Canale:</li>
+<li>Ultimo scambio:</li>
+<li>Prossima azione (se necessaria):</li>
+<li>Esito:</li>
+</ul>
+<p>Compilare soltanto i campi utili. I messaggi effettivi e i dati dei contatti devono rimanere nell'archivio privato, non nel protocollo pubblicato.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form08"><h5>Scheda di contatto</h5><label class="mp-field"><span>Interlocutore e ruolo</span><textarea data-mp-field="Interlocutore e ruolo" rows="2"></textarea></label><label class="mp-field"><span>Origine del rapporto</span><textarea data-mp-field="Origine del rapporto" rows="2"></textarea></label><label class="mp-field"><span>Motivo concreto del contatto</span><textarea data-mp-field="Motivo concreto del contatto" rows="2"></textarea></label><label class="mp-field"><span>Informazione o proposta pertinente</span><textarea data-mp-field="Informazione o proposta pertinente" rows="2"></textarea></label><label class="mp-field"><span>Canale</span><textarea data-mp-field="Canale" rows="2"></textarea></label><label class="mp-field"><span>Ultimo scambio</span><textarea data-mp-field="Ultimo scambio" rows="2"></textarea></label><label class="mp-field"><span>Prossima azione (se necessaria)</span><textarea data-mp-field="Prossima azione (se necessaria)" rows="2"></textarea></label><label class="mp-field"><span>Esito</span><textarea data-mp-field="Esito" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><span class="mp-status" role="status"></span></div></div><h4 class="mp-section">8. Risultati da conservare</h4>
+<p>Conservare il registro aggiornato, i modelli di messaggio adattabili, le informazioni professionali utili, le presentazioni ricevute, le opportunità emerse e le eventuali procedure di contatto risultate efficaci.</p>
+<p>Non archiviare integralmente ogni conversazione se è già reperibile nella corrispondenza. Non duplicare il registro delle candidature o degli esperimenti commerciali.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Contatti pertinenti individuati</td>
+<td>Qualità della ricerca</td>
+</tr>
+<tr>
+<td>Contatti personalizzati effettuati</td>
+<td>Iniziativa concreta</td>
+</tr>
+<tr>
+<td>Risposte pertinenti</td>
+<td>Interesse a uno scambio professionale</td>
+</tr>
+<tr>
+<td>Conversazioni significative</td>
+<td>Sviluppo effettivo del rapporto</td>
+</tr>
+<tr>
+<td>Rapporti recuperati o mantenuti</td>
+<td>Continuità della rete</td>
+</tr>
+<tr>
+<td>Segnalazioni e presentazioni</td>
+<td>Accesso a informazioni e interlocutori</td>
+</tr>
+<tr>
+<td>Opportunità concrete emerse</td>
+<td>Risultato professionale</td>
+</tr>
+<tr>
+<td>Collaborazioni avviate</td>
+<td>Eventuale risultato economico</td>
+</tr>
+</tbody>
+</table></div>
+<p>Una risposta di cortesia non equivale a una relazione consolidata. Una relazione professionale può comunque essere utile anche senza generare immediatamente un incarico.</p>
+<h5>Riepilogo del periodo</h5>
+<p>Registrare il numero di nuovi contatti pertinenti, risposte significative, rapporti recuperati, presentazioni e opportunità concrete. Facoltativamente calcolare il tasso di risposta dei soli primi contatti per cui è trascorso un intervallo ragionevole: risposte pertinenti divise per contatti valutabili, moltiplicate per 100. Non calcolare percentuali quando il denominatore è zero e non trarre conclusioni da campioni esigui.</p>
+<p>Valutare la qualità degli scambi prima del volume dei messaggi. Non imporre obiettivi numerici sulle risposte altrui.</p>
+<div class="mp-tool" data-mp2-calc="" id="mp-calc08"><h5>Tasso di risposta</h5><p class="mp-note">Valori iniziali illustrativi, modificabili.</p><div class="mp-fields2"><label class="mp-field"><span>Primi contatti valutabili</span><input data-mp2-in="contacts" min="0" step="any" type="number" value="0"/></label><label class="mp-field"><span>Risposte pertinenti</span><input data-mp2-in="replies" min="0" step="any" type="number" value="0"/></label></div><div class="mp-fields2"><div class="mp-metric">Tasso di risposta<strong data-mp2-out="rate">—</strong></div></div><p class="mp-note">Non trarre conclusioni da campioni esigui; le risposte non possono superare i contatti valutabili.</p></div><h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Non so chi contattare</td>
+<td>Partire dai rapporti esistenti e da un settore circoscritto</td>
+</tr>
+<tr>
+<td>Non so cosa scrivere</td>
+<td>Individuare un riferimento specifico e un motivo reale</td>
+</tr>
+<tr>
+<td>Temo di risultare invadente</td>
+<td>Usare un messaggio breve, pertinente e senza pressioni</td>
+</tr>
+<tr>
+<td>Non ricevo risposte</td>
+<td>Riesaminare destinatario, canale e messaggio; evitare solleciti ripetuti</td>
+</tr>
+<tr>
+<td>Il contatto non offre opportunità immediate</td>
+<td>Valutare la relazione senza forzarne la monetizzazione</td>
+</tr>
+<tr>
+<td>Mi viene richiesto troppo lavoro gratuito</td>
+<td>Definire limiti e condizioni prima di accettare</td>
+</tr>
+<tr>
+<td>Dedico troppo tempo alla ricerca</td>
+<td>Selezionare un interlocutore e compiere un'azione concreta</td>
+</tr>
+<tr>
+<td>Ho troppi contatti da seguire</td>
+<td>Privilegiare quelli con scambi effettivi</td>
+</tr>
+<tr>
+<td>Emerge un'offerta concreta</td>
+<td>Trasferirla al protocollo pertinente</td>
+</tr>
+<tr>
+<td>Energie ridotte</td>
+<td>Utilizzare la modalità ridotta o rinviare</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non trasformare l'attività in un esercizio di esposizione sociale obbligatoria. Il criterio è la pertinenza professionale, non la capacità di ottenere approvazione o intrattenere conversazioni a ogni costo.</p>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<p>Durante il Bilancio settimanale verificare se l'attività ha prodotto scambi utili, informazioni, relazioni o opportunità. Demandare a Metodi operativi le eventuali difficoltà nella ricerca dei contatti, nella gestione del registro o nella preparazione dei messaggi.</p>
+<p>Al termine delle tre sessioni previste, valutare quali settori approfondire, quali rapporti coltivare, quali canali utilizzare e se mantenere la frequenza nel ciclo successivo.</p>
+<p>Tre sessioni sono sufficienti per avviare il metodo, non per giudicare definitivamente il rendimento economico di una rete professionale. Alcune opportunità possono emergere a distanza di mesi.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Attività collegata</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Networking professionale</td>
+<td>Costruire e mantenere relazioni</td>
+</tr>
+<tr>
+<td>Ricerca lavoro</td>
+<td>Individuare opportunità e presentare candidature</td>
+</tr>
+<tr>
+<td>Marketing professionale</td>
+<td>Valorizzare competenze e reputazione</td>
+</tr>
+<tr>
+<td>Nuove entrate autonome</td>
+<td>Costruire e verificare offerte proprie</td>
+</tr>
+<tr>
+<td>Tecniche di vendita</td>
+<td>Acquisire metodi di conversione commerciale</td>
+</tr>
+<tr>
+<td>Metodi operativi</td>
+<td>Migliorare le procedure</td>
+</tr>
+<tr>
+<td>Bilancio settimanale</td>
+<td>Verificare il funzionamento complessivo</td>
+</tr>
+</tbody>
+</table></div>
+<p>Il networking deve ampliare le possibilità di collaborazione, non sostituire le attività che producono direttamente reddito.</p>
+</details><details class="mp-protocol" id="mp-protocol-09"><summary>09 · Marketing professionale</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+<div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
+<p><strong>Obiettivo:</strong> rendere riconoscibili, documentabili e commercialmente spendibili le proprie competenze professionali, anche al di fuori del giornalismo automobilistico.</p>
+<p><strong>Metodo:</strong> definire il posizionamento professionale, selezionare le prove delle proprie capacità, costruire un portfolio efficace e migliorare i materiali di presentazione.</p>
+<p><strong>Percorso:</strong> 3 sessioni da 45 minuti.</p>
+<p><strong>Strumenti:</strong> sito personale, LinkedIn, curriculum, portfolio, dati sulle prestazioni editoriali e strumenti gratuiti.</p>
+<p><strong>Risultato:</strong> un sistema di presentazione professionale riutilizzabile e adattabile a differenti interlocutori.</p>
+<p><strong>Principio fondamentale:</strong> non basta possedere una competenza. Bisogna rendere evidente a un potenziale committente quale problema si è in grado di risolvergli e dimostrarlo con elementi concreti.</p>
+</div><h4 class="mp-section">Parametri</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Parametro</th>
+<th scope="col">Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Numero</td>
+<td>09</td>
+</tr>
+<tr>
+<td>Categoria</td>
+<td>Economia</td>
+</tr>
+<tr>
+<td>Tipologia</td>
+<td>Esecutiva</td>
+</tr>
+<tr>
+<td>Durata</td>
+<td>3 sessioni da 45 minuti</td>
+</tr>
+<tr>
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section">1. Risultato atteso</h4>
+<p>Aumentare il valore percepito delle proprie competenze attraverso una presentazione professionale chiara, credibile e sostenuta da prove verificabili.</p>
+<p>Il percorso dovrà consentire di:</p>
+<ul>
+<li>Definire un'identità professionale riconoscibile.</li>
+<li>Individuare i servizi e le competenze da valorizzare.</li>
+<li>Documentare i risultati lavorativi.</li>
+<li>Costruire un portfolio selettivo e adattabile.</li>
+<li>Rendere coerenti curriculum, LinkedIn e sito personale.</li>
+<li>Differenziare la presentazione secondo il destinatario.</li>
+<li>Rafforzare il potere contrattuale attraverso la dimostrazione del valore prodotto.</li>
+</ul>
+<p>Il risultato finale sarà un insieme coordinato di materiali pronti per essere utilizzati nelle candidature, nelle conversazioni professionali e nella presentazione di servizi.</p>
+<p>Non si tratta di aumentare la notorietà personale come fine a se stessa, né di costruire un'immagine professionale superiore alle competenze effettivamente possedute.</p>
+<h4 class="mp-section">2. Condizione di partenza</h4>
+<p>L'esperienza giornalistica nel settore automobilistico costituisce la base documentabile del posizionamento. Le competenze trasferibili comprendono ricerca delle fonti, verifica delle informazioni, scrittura digitale, titolazione, SEO editoriale, individuazione di spunti e gestione delle scadenze.</p>
+<p>Esistono già materiali professionali e un sito personale. Prima di crearne altri, verificarne contenuti, aggiornamento, accessibilità e utilità. Non è stato verificato lo stato attuale del sito o degli account di analisi del traffico.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Risorsa</th>
+<th scope="col">Intervento iniziale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Articoli pubblicati</td>
+<td>Selezionare esempi rappresentativi</td>
+</tr>
+<tr>
+<td>Risultati editoriali</td>
+<td>Recuperare dati e definizioni verificabili</td>
+</tr>
+<tr>
+<td>Curriculum</td>
+<td>Controllare chiarezza, aggiornamento e pertinenza</td>
+</tr>
+<tr>
+<td>LinkedIn</td>
+<td>Verificare la coerenza del profilo</td>
+</tr>
+<tr>
+<td>Sito personale</td>
+<td>Valutare accessibilità, contenuti e contatti</td>
+</tr>
+<tr>
+<td>Competenze trasferibili</td>
+<td>Collegarle alle esigenze di altri settori</td>
+</tr>
+</tbody>
+</table></div>
+<p>Distinguere l'esperienza già dimostrabile dalle competenze ancora in formazione e dai servizi che si desidera sperimentare. Non presentare questi ultimi come attività consolidate.</p>
+<h4 class="mp-section">3. Strumenti e risorse</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Strumento</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.linkedin.com/" rel="noopener noreferrer" target="_blank">LinkedIn</a></td>
+<td>Profilo, esperienze e visibilità professionale</td>
+</tr>
+<tr>
+<td>Sito personale</td>
+<td>Portfolio, presentazione e contatti</td>
+</tr>
+<tr>
+<td>Word o Google Docs</td>
+<td>Curriculum, schede di presentazione e casi studio</td>
+</tr>
+<tr>
+<td>Excel o Google Sheets</td>
+<td>Registro delle prove e dei risultati</td>
+</tr>
+<tr>
+<td><a href="https://europa.eu/europass/it" rel="noopener noreferrer" target="_blank">Europass</a></td>
+<td>Riferimento facoltativo per il curriculum</td>
+</tr>
+<tr>
+<td><a href="https://www.linkedin.com/help/linkedin/" rel="noopener noreferrer" target="_blank">LinkedIn Help</a></td>
+<td>Documentazione delle funzioni del profilo</td>
+</tr>
+<tr>
+<td><a href="https://search.google.com/search-console/about" rel="noopener noreferrer" target="_blank">Google Search Console</a></td>
+<td>Eventuale verifica della visibilità organica del sito, se si dispone dell'accesso</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Analisi, organizzazione e revisione dei materiali</td>
+</tr>
+<tr>
+<td>My Day</td>
+<td>Programmazione e consultazione del protocollo</td>
+</tr>
+</tbody>
+</table></div>
+<p>Utilizzare gli strumenti gratuiti già disponibili. Non acquistare pubblicità, domini aggiuntivi, servizi SEO o abbonamenti per il personal branding nella fase iniziale.</p>
+<p>Search Console non misura tutte le visite al sito e non sostituisce i dati editoriali delle testate. Non subordinare il percorso al recupero degli strumenti di analisi.</p>
+<h4 class="mp-section">4. Preparazione iniziale</h4>
+<p>Predisporre una cartella Marketing professionale con quattro sezioni:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sezione</th>
+<th scope="col">Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Posizionamento</td>
+<td>Destinatari, servizi e messaggi professionali</td>
+</tr>
+<tr>
+<td>Prove e risultati</td>
+<td>Link, documenti autorizzati, dati e casi studio</td>
+</tr>
+<tr>
+<td>Materiali</td>
+<td>Curriculum, portfolio e presentazioni</td>
+</tr>
+<tr>
+<td>Presenza digitale</td>
+<td>Registro degli aggiornamenti e verifiche</td>
+</tr>
+</tbody>
+</table></div>
+<p>Creare un registro essenziale delle prove con i campi: competenza, lavoro o risultato, fonte, periodo, contributo personale, autorizzazione alla divulgazione, destinatario pertinente.</p>
+<p>I dati riservati e le credenziali devono restare in un archivio privato, separato dall'HTML pubblico di My Day.</p>
+<h4 class="mp-section">5. Percorso operativo</h4>
+<h5>5.1 – Individuazione dei destinatari</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Destinatario</th>
+<th scope="col">Esigenza potenziale</th>
+<th scope="col">Elementi da valorizzare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Testate automobilistiche</td>
+<td>Produzione editoriale competente e continuativa</td>
+<td>Esperienza, articoli, risultati documentati</td>
+</tr>
+<tr>
+<td>Testate di altri settori</td>
+<td>Contenuti accurati e adatti al pubblico digitale</td>
+<td>Ricerca, scrittura, titolazione, capacità di apprendimento</td>
+</tr>
+<tr>
+<td>Agenzie di comunicazione</td>
+<td>Produzione di contenuti affidabile</td>
+<td>Scrittura, adattamento ai brief, rispetto delle scadenze</td>
+</tr>
+<tr>
+<td>Creator e produzioni indipendenti</td>
+<td>Ricerca di fonti, spunti e informazioni</td>
+<td>Capacità di documentazione e sintesi</td>
+</tr>
+<tr>
+<td>Imprese</td>
+<td>Contenuti informativi e presentazione di prodotti o servizi</td>
+<td>Competenze editoriali applicabili, da dimostrare con esempi pertinenti</td>
+</tr>
+</tbody>
+</table></div>
+<p>Selezionare inizialmente due destinatari prioritari: uno vicino all'esperienza acquisita e uno verso cui si desidera diversificare. La scelta è sperimentale, non definitiva.</p>
+<h5>5.2 – Definizione del posizionamento</h5>
+<p>Rispondere a quattro domande: chi sono professionalmente? Per chi posso lavorare? Quale esigenza posso soddisfare? Quali prove posso fornire?</p>
+<p>Formula operativa: professione + destinatario + servizio o beneficio + prova pertinente.</p>
+<p>Esempio di posizionamento principale: «Giornalista freelance specializzato in contenuti digitali, con esperienza nel settore automobilistico. Mi occupo di ricerca delle fonti, sviluppo di notizie e approfondimenti, scrittura e SEO editoriale».</p>
+<p>Esempio di posizionamento trasversale: «Giornalista e autore di contenuti digitali. Metto a disposizione competenze di ricerca, verifica e sintesi delle informazioni per progetti editoriali e produzioni di contenuti».</p>
+<p>Non presentarsi come specialista di settori nei quali non si dispone ancora di esperienza documentabile. Non utilizzare formule generiche come “professionista a 360 gradi” o “orientato ai risultati” senza prove.</p>
+<h5>5.3 – Inventario dei servizi</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Servizio</th>
+<th scope="col">Stato iniziale</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Articoli di attualità e approfondimenti automobilistici</td>
+<td>Esperienza acquisita</td>
+</tr>
+<tr>
+<td>Ricerca e sviluppo di spunti editoriali</td>
+<td>Esperienza acquisita</td>
+</tr>
+<tr>
+<td>Titolazione, metadati e SEO editoriale</td>
+<td>Esperienza acquisita</td>
+</tr>
+<tr>
+<td>Ricerca documentale per creator</td>
+<td>Competenza trasferibile; servizio da validare</td>
+</tr>
+<tr>
+<td>Contenuti per altri settori</td>
+<td>Competenza trasferibile; esempi da selezionare o sviluppare</td>
+</tr>
+<tr>
+<td>Altri servizi autonomi</td>
+<td>Da valutare attraverso Nuove entrate autonome</td>
+</tr>
+</tbody>
+</table></div>
+<p>Per ogni servizio indicare il destinatario, il risultato consegnabile e la prova disponibile. Le offerte commerciali e i prezzi saranno elaborati nei protocolli pertinenti.</p>
+<h5>5.4 – Raccolta e valorizzazione dei risultati</h5>
+<p>Trasformare le affermazioni generiche in prove specifiche.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Affermazione</th>
+<th scope="col">Prova più utile</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scrivo articoli di qualità</td>
+<td>Esempi pubblicati e pertinenti</td>
+</tr>
+<tr>
+<td>So intercettare l'interesse del pubblico</td>
+<td>Dati editoriali con periodo e metrica</td>
+</tr>
+<tr>
+<td>Sono affidabile</td>
+<td>Continuità della collaborazione e consegne documentabili</td>
+</tr>
+<tr>
+<td>So condurre ricerche</td>
+<td>Caso studio con fonti, metodo e risultato</td>
+</tr>
+<tr>
+<td>So adattarmi a diversi formati</td>
+<td>Esempi di news, approfondimenti, fotonotizie e rubriche</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un dato storico riferito al 25 marzo 2026 indicava 156 articoli e circa 3,1 milioni di visualizzazioni complessive, pari a circa 19.900 per articolo. Il dato è da recuperare e verificare prima della divulgazione. Non rappresenta una misura aggiornata al dicembre 2026.</p>
+<p>Prima di pubblicare una metrica, verificare fonte, periodo, definizione, perimetro, contributo personale e autorizzazione. Non confondere visualizzazioni con lettori unici, clic, conversioni o ricavi. Non attribuire automaticamente tutto il traffico alla sola qualità della scrittura: distribuzione, notorietà della testata e argomento incidono sul risultato.</p>
+<p>Eventuali confronti con la media della testata richiedono un campione comparabile e una definizione documentata del parametro.</p>
+<h5>5.5 – Costruzione del portfolio</h5>
+<p>Selezionare inizialmente 6–8 lavori, privilegiando la varietà delle competenze dimostrate rispetto al numero complessivo di articoli pubblicati.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Tipologia</th>
+<th scope="col">Competenza da dimostrare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Notizia di attualità</td>
+<td>Rapidità, chiarezza e accuratezza</td>
+</tr>
+<tr>
+<td>Approfondimento tecnico</td>
+<td>Comprensione e spiegazione</td>
+</tr>
+<tr>
+<td>Articolo normativo</td>
+<td>Interpretazione e verifica delle fonti</td>
+</tr>
+<tr>
+<td>Storia automobilistica o VIP</td>
+<td>Ricerca, angolo editoriale e narrazione</td>
+</tr>
+<tr>
+<td>Fotonotizia</td>
+<td>Organizzazione dei contenuti visivi e testuali</td>
+</tr>
+<tr>
+<td>Lavoro con risultato documentato</td>
+<td>Capacità di produrre un risultato misurabile</td>
+</tr>
+</tbody>
+</table></div>
+<p>Modello di scheda portfolio: titolo; link; testata e data; obiettivo; contributo personale; competenze dimostrate; risultato documentabile, se disponibile; destinatario per cui il lavoro è pertinente.</p>
+<p>Utilizzare link alle pubblicazioni originali. Non ripubblicare integralmente articoli, fotografie, screenshot di strumenti editoriali o documenti riservati senza averne verificato i diritti e le autorizzazioni.</p>
+<p>Se manca un esempio per un nuovo settore, produrre eventualmente un campione autonomo, dichiarandolo come tale. Non inventare incarichi, clienti o risultati.</p>
+<h5>5.6 – Costruzione dei casi studio</h5>
+<p>Selezionare uno o due lavori o progetti per descrivere il valore prodotto, non soltanto il testo finale.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Campo</th>
+<th scope="col">Contenuto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Contesto</td>
+<td>Esigenza editoriale o professionale</td>
+</tr>
+<tr>
+<td>Obiettivo</td>
+<td>Risultato richiesto</td>
+</tr>
+<tr>
+<td>Intervento</td>
+<td>Operazioni effettivamente svolte</td>
+</tr>
+<tr>
+<td>Risultato</td>
+<td>Prodotto consegnato e dati disponibili</td>
+</tr>
+<tr>
+<td>Prova</td>
+<td>Link o documento autorizzato</td>
+</tr>
+<tr>
+<td>Limiti</td>
+<td>Elementi non misurabili o non attribuibili direttamente</td>
+</tr>
+</tbody>
+</table></div>
+<p>Se non sono disponibili dati di traffico, il caso studio può documentare la complessità delle fonti, la qualità della ricerca, il formato realizzato e il risultato consegnato. Non inventare metriche per rendere il caso più convincente.</p>
+<h5>5.7 – Ottimizzazione dei materiali</h5>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Materiale</th>
+<th scope="col">Funzione</th>
+<th scope="col">Intervento prioritario</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Curriculum</td>
+<td>Presentare esperienze e competenze</td>
+<td>Rendere evidenti risultati e pertinenza per il ruolo</td>
+</tr>
+<tr>
+<td>LinkedIn</td>
+<td>Rendere identificabile il profilo</td>
+<td>Titolo, sezione Informazioni, esperienze e lavori in evidenza</td>
+</tr>
+<tr>
+<td>Portfolio</td>
+<td>Dimostrare capacità</td>
+<td>Selezione, contestualizzazione e collegamenti</td>
+</tr>
+<tr>
+<td>Sito personale</td>
+<td>Punto di accesso ai materiali</td>
+<td>Presentazione chiara, lavori selezionati e contatti</td>
+</tr>
+<tr>
+<td>Scheda professionale breve</td>
+<td>Facilitare presentazioni e contatti</td>
+<td>Profilo sintetico, servizi, prove e recapito</td>
+</tr>
+</tbody>
+</table></div>
+<p>Esempio di titolo LinkedIn: «Giornalista freelance | Contenuti digitali, ricerca e SEO editoriale | Automotive».</p>
+<p>Esempio di presentazione breve: «Mi occupo di giornalismo digitale, con esperienza nella produzione di notizie, approfondimenti e contenuti SEO per il settore automobilistico. Le mie competenze comprendono ricerca e verifica delle fonti, individuazione di spunti editoriali e scrittura per il web. Valuto collaborazioni anche in altri ambiti editoriali e nella ricerca documentale per progetti di contenuti».</p>
+<p>Adattare i materiali al destinatario, mantenendo coerenti fatti, date e competenze. Non inserire automaticamente tutte le informazioni in ogni versione.</p>
+<h5>5.8 – Presenza digitale e reputazione</h5>
+<p>Controllare i risultati pubblicamente visibili cercando il proprio nome e le principali varianti professionali. Verificare link, informazioni obsolete, chiarezza del ruolo, contatti e fruibilità del portfolio su computer e smartphone.</p>
+<p>Il sito personale può funzionare come strumento di presentazione anche con poco traffico. Distinguere il suo valore come portfolio dal rendimento come canale di acquisizione autonoma di pubblico.</p>
+<p>Non ricostruire il sito da zero se è sufficiente migliorare una pagina. Se un intervento tecnico supera il tempo disponibile, registrarlo per Metodi operativi o Competenze digitali.</p>
+<p>La pubblicazione periodica di contenuti su LinkedIn è facoltativa. Valutarla soltanto se esiste un argomento pertinente e un beneficio professionale plausibile. Non introdurre un calendario social obbligatorio.</p>
+<h5>5.9 – Utilizzo e sperimentazione</h5>
+<p>Utilizzare i materiali durante le attività già programmate: Ricerca lavoro, Networking professionale e Nuove entrate autonome.</p>
+<p>Verificare se il destinatario comprende rapidamente il profilo, trova le prove pertinenti e riesce a contattare il professionista. Annotare eventuali domande ricorrenti, materiali richiesti e difficoltà di presentazione.</p>
+<p>Non confondere il marketing professionale con l'invio delle candidature, l'acquisizione commerciale o la negoziazione dei compensi.</p>
+<h4 class="mp-section">6. Struttura delle sessioni</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione 1 – Posizionamento e prove</th>
+<th scope="col" style="text-align:right">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verifica dei materiali disponibili</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Selezione dei destinatari</td>
+<td style="text-align:right">8</td>
+</tr>
+<tr>
+<td>Definizione del posizionamento e dei servizi</td>
+<td style="text-align:right">12</td>
+</tr>
+<tr>
+<td>Inventario delle prove e dei risultati</td>
+<td style="text-align:right">15</td>
+</tr>
+<tr>
+<td>Registrazione delle priorità</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">45</td>
+</tr>
+</tbody>
+</table></div>
+<p>Risultato: posizionamento iniziale e registro delle prove.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione 2 – Portfolio e casi studio</th>
+<th scope="col" style="text-align:right">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ripresa del lavoro precedente</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Selezione dei lavori</td>
+<td style="text-align:right">12</td>
+</tr>
+<tr>
+<td>Contestualizzazione degli esempi</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>Costruzione di un primo caso studio</td>
+<td style="text-align:right">13</td>
+</tr>
+<tr>
+<td>Salvataggio e prossima azione</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">45</td>
+</tr>
+</tbody>
+</table></div>
+<p>Risultato: portfolio minimo utilizzabile e primo caso studio.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Sessione 3 – Presentazione e presenza digitale</th>
+<th scope="col" style="text-align:right">Minuti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Verifica dei materiali</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td>Aggiornamento del profilo LinkedIn</td>
+<td style="text-align:right">12</td>
+</tr>
+<tr>
+<td>Allineamento del curriculum e della scheda breve</td>
+<td style="text-align:right">12</td>
+</tr>
+<tr>
+<td>Controllo del sito e dei collegamenti</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td>Definizione delle verifiche successive</td>
+<td style="text-align:right">6</td>
+</tr>
+<tr>
+<td>Totale</td>
+<td style="text-align:right">45</td>
+</tr>
+</tbody>
+</table></div>
+<p>Risultato: materiali coordinati e pronti per l'utilizzo, nei limiti del tempo disponibile.</p>
+<p>Modalità ridotta: 2 minuti per selezionare un intervento, 11 per realizzarlo, 2 per salvare il prossimo passaggio. Totale 15 minuti. Riprendere dall'ultimo passaggio completato; non ricominciare il percorso.</p>
+<h4 class="mp-section">7. Applicazione pratica</h4>
+<h5>Primo ciclo sperimentale</h5>
+<p>Date presenti nel backup 51:</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Data</th>
+<th scope="col">Orario</th>
+<th scope="col">Obiettivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21 dicembre 2026</td>
+<td>15:05–15:50</td>
+<td>Posizionamento e prove</td>
+</tr>
+<tr>
+<td>29 dicembre 2026</td>
+<td>15:20–16:05</td>
+<td>Portfolio e caso studio</td>
+</tr>
+<tr>
+<td>5 gennaio 2027</td>
+<td>15:25–16:10</td>
+<td>Presentazione e presenza digitale</td>
+</tr>
+</tbody>
+</table></div>
+<h5>Scheda di posizionamento</h5>
+<p>Destinatario; esigenza; servizio o competenza; risultato consegnabile; prova; elemento distintivo verificabile; canale e materiale da utilizzare; prossimo intervento.</p>
+<p>Esempio: testata digitale non automobilistica; esigenza di notizie accurate e tempestive; ricerca e scrittura editoriale; articolo conforme al brief; lavori pubblicati e caso studio; esperienza continuativa in produzione digitale; curriculum e portfolio adattati; selezionare esempi trasferibili.</p>
+<div class="mp-tool" data-mp-form="" id="mp-form09"><h5>Scheda di posizionamento</h5><label class="mp-field"><span>Destinatario</span><textarea data-mp-field="Destinatario" rows="2"></textarea></label><label class="mp-field"><span>Esigenza</span><textarea data-mp-field="Esigenza" rows="2"></textarea></label><label class="mp-field"><span>Servizio o competenza</span><textarea data-mp-field="Servizio o competenza" rows="2"></textarea></label><label class="mp-field"><span>Risultato consegnabile</span><textarea data-mp-field="Risultato consegnabile" rows="2"></textarea></label><label class="mp-field"><span>Prova</span><textarea data-mp-field="Prova" rows="2"></textarea></label><label class="mp-field"><span>Elemento distintivo verificabile</span><textarea data-mp-field="Elemento distintivo verificabile" rows="2"></textarea></label><label class="mp-field"><span>Canale e materiale da utilizzare</span><textarea data-mp-field="Canale e materiale da utilizzare" rows="2"></textarea></label><label class="mp-field"><span>Prossimo intervento</span><textarea data-mp-field="Prossimo intervento" rows="2"></textarea></label><div class="mp-actions"><button data-mp-copy="" type="button">Copia scheda</button><span class="mp-status" role="status"></span></div><div class="mp-actions"><button data-mp-save="" type="button">Salva bozza sul dispositivo</button><button data-mp-load="" type="button">Carica bozza</button><button data-mp-clear="" type="button">Elimina bozza salvata</button></div><p class="mp-note">Salvataggio facoltativo nel browser di questo dispositivo, non sincronizzato con Supabase. I dati non entrano nel backup del calendario.</p></div><h5>Prima sessione effettiva</h5>
+<div class="mp-tool" data-mp-checklist="" id="mp-check09"><h5>Checklist di avvio</h5><p aria-live="polite" class="mp-count">0/5</p><label class="mp-check"><input data-mp-field="0" type="checkbox"/><span>Aprire curriculum, LinkedIn e sito personale (5 min).</span></label><label class="mp-check"><input data-mp-field="1" type="checkbox"/><span>Selezionare due destinatari prioritari (8 min).</span></label><label class="mp-check"><input data-mp-field="2" type="checkbox"/><span>Scrivere una presentazione per ciascun destinatario (12 min).</span></label><label class="mp-check"><input data-mp-field="3" type="checkbox"/><span>Raccogliere lavori e dati verificabili (15 min).</span></label><label class="mp-check"><input data-mp-field="4" type="checkbox"/><span>Salvare materiali e prossima azione (5 min).</span></label><div class="mp-actions"><button data-mp-reset="" type="button">Azzera checklist</button><button data-mp-copy="" type="button">Copia procedura</button><span class="mp-status" role="status"></span></div></div>
+<p>Non dedicare la prima sessione alla scelta di colori, font o loghi. La priorità è rendere dimostrabile il valore professionale.</p>
+<h4 class="mp-section">8. Risultati da conservare</h4>
+<ul>
+<li>Scheda di posizionamento per i destinatari prioritari.</li>
+<li>Inventario dei servizi e delle competenze.</li>
+<li>Registro delle prove documentabili.</li>
+<li>Portfolio essenziale e almeno un caso studio.</li>
+<li>Curriculum aggiornato e presentazione breve.</li>
+<li>Profilo LinkedIn coerente.</li>
+<li>Elenco delle modifiche necessarie al sito.</li>
+</ul>
+<p>Conservare una versione principale dei materiali e creare varianti soltanto quando servono. Non duplicare inutilmente i documenti.</p>
+<h4 class="mp-section">9. Criteri di verifica</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Indicatore</th>
+<th scope="col">Verifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chiarezza</td>
+<td>Il destinatario comprende ruolo, competenze e servizi?</td>
+</tr>
+<tr>
+<td>Pertinenza</td>
+<td>Le prove rispondono alle esigenze del destinatario?</td>
+</tr>
+<tr>
+<td>Credibilità</td>
+<td>Le affermazioni sono documentabili?</td>
+</tr>
+<tr>
+<td>Accessibilità</td>
+<td>I materiali e i contatti sono facilmente raggiungibili?</td>
+</tr>
+<tr>
+<td>Coerenza</td>
+<td>Curriculum, LinkedIn e portfolio riportano informazioni compatibili?</td>
+</tr>
+<tr>
+<td>Riutilizzabilità</td>
+<td>Quanto tempo richiede adattare i materiali a un'opportunità?</td>
+</tr>
+<tr>
+<td>Riscontro</td>
+<td>Emergono richieste di informazioni, colloqui o proposte?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Scala facoltativa per la verifica dei materiali: 0 assente; 1 incompleto; 2 utilizzabile; 3 solido e pertinente. Non calcolare un punteggio complessivo della propria figura professionale.</p>
+<p>Registrare i riscontri attraverso i protocolli di Ricerca lavoro e Networking, evitando doppioni. Confrontare, quando possibile, candidature e contatti simili prima e dopo l'aggiornamento. I risultati dipendono anche dal mercato, dal destinatario e dall'offerta: non attribuire causalmente ogni variazione al marketing.</p>
+<p>Le tre sessioni consentono di costruire e iniziare a utilizzare i materiali, non di misurarne definitivamente il rendimento economico.</p>
+<h4 class="mp-section">10. Gestione delle difficoltà</h4>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Problema</th>
+<th scope="col">Intervento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Non so come differenziarmi</td>
+<td>Partire da competenze e prove effettive</td>
+</tr>
+<tr>
+<td>Non ho dati aggiornati</td>
+<td>Recuperare quelli disponibili o utilizzare lavori documentati</td>
+</tr>
+<tr>
+<td>Il sito ha poco traffico</td>
+<td>Verificarne prima l'utilità come portfolio</td>
+</tr>
+<tr>
+<td>Non ho accesso agli strumenti di analisi</td>
+<td>Tentare il recupero separatamente, senza bloccare il percorso</td>
+</tr>
+<tr>
+<td>Ho troppi articoli da selezionare</td>
+<td>Scegliere per competenza dimostrata e pertinenza</td>
+</tr>
+<tr>
+<td>Voglio cambiare settore</td>
+<td>Preparare esempi trasferibili e campioni dichiarati</td>
+</tr>
+<tr>
+<td>I dati sono riservati</td>
+<td>Non divulgarli senza autorizzazione</td>
+</tr>
+<tr>
+<td>Continuo a modificare il design</td>
+<td>Fermarsi a una versione leggibile e funzionante</td>
+</tr>
+<tr>
+<td>Non ricevo riscontri</td>
+<td>Verificare anche destinatari, canali e offerte</td>
+</tr>
+<tr>
+<td>Ho poco tempo</td>
+<td>Aggiornare un singolo materiale o completare una scheda</td>
+</tr>
+</tbody>
+</table></div>
+<p>Non confondere una presentazione professionale migliorabile con una mancanza di valore delle competenze. La verifica riguarda i materiali e il loro funzionamento.</p>
+<h4 class="mp-section">11. Revisione ed evoluzione</h4>
+<p>Al termine delle tre sessioni, verificare quali materiali sono utilizzabili, quali prove richiedono conferma, quali destinatari risultano pertinenti e quali interventi restano da completare.</p>
+<p>Durante il Bilancio settimanale individuare eventuali criticità. Attraverso Metodi operativi progettare miglioramenti delle procedure di aggiornamento e presentazione.</p>
+<p>Nel ciclo successivo valutare la necessità di una frequenza periodica di aggiornamento, senza introdurre nuovi appuntamenti automaticamente. Aggiornare i materiali quando emergono risultati, esperienze, servizi o cambiamenti di posizionamento significativi.</p>
+<div class="mp-table"><table>
+<thead>
+<tr>
+<th scope="col">Attività</th>
+<th scope="col">Funzione</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Marketing professionale</td>
+<td>Creare interesse e dimostrare il valore professionale</td>
+</tr>
+<tr>
+<td>Networking professionale</td>
+<td>Costruire relazioni e raggiungere interlocutori</td>
+</tr>
+<tr>
+<td>Ricerca lavoro</td>
+<td>Individuare opportunità e candidarsi</td>
+</tr>
+<tr>
+<td>Nuove entrate autonome</td>
+<td>Validare e sviluppare servizi propri</td>
+</tr>
+<tr>
+<td>Tecniche di vendita</td>
+<td>Trasformare l'interesse in una collaborazione remunerata</td>
+</tr>
+<tr>
+<td>Negoziazione</td>
+<td>Definire condizioni economiche e contrattuali</td>
+</tr>
+</tbody>
+</table></div>
+<p>Il marketing professionale deve rendere più efficace l'accesso alle opportunità, non diventare un'attività permanente di autopromozione fine a se stessa.</p>
+<hr/>
+<p>Nota di elaborazione: legenda e date controllate sul file myday-legenda-completa.html e sul backup 51. Le quantità, la ripartizione delle sessioni, la scala e i destinatari iniziali sono proposte operative. Il dato editoriale del marzo 2026 è storico e riferito dall'utente, non verificato indipendentemente. Il sito, i profili, i materiali e le risorse online non sono stati ispezionati o aggiornati. Nessuna modifica al calendario o all'HTML.</p>
+</details><details class="mp-protocol" id="mp-protocol-10"><summary>10 · Bilancio settimanale</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Verificare risultati, criticità e sostenibilità. Decidere fino a tre interventi indicativi; modalità ridotta di 5 minuti. Valutare il sistema, non la persona. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>10</td></tr><tr><td>Attività</td><td>Bilancio settimanale</td></tr><tr><td>Categoria</td><td>Lavoro e autonomia economica</td></tr><tr><td>Tipologia</td><td>Esecutiva</td></tr><tr><td>Durata</td><td>20 minuti · domenica</td></tr><tr><td>Livello</td><td>Intermedio</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr></tbody></table></div><h4 class="mp-section">1. Risultato atteso</h4>
 <p>Disporre di un sistema periodico di verifica che permetta di migliorare progressivamente la programmazione e i metodi operativi sulla base dell&#x27;esperienza concreta.</p>
 <p>Gli obiettivi sono:</p>
 <ul><li>Verificare la continuità delle attività programmate.</li><li>Individuare i risultati effettivamente ottenuti.</li><li>Riconoscere le difficoltà ricorrenti.</li><li>Valutare la sostenibilità del carico complessivo.</li><li>Distinguere gli imprevisti occasionali dai problemi strutturali.</li><li>Individuare le attività che richiedono modifiche.</li><li>Evitare la prosecuzione automatica di attività poco utili.</li><li>Orientare le priorità della settimana successiva.</li></ul>
@@ -617,5 +3777,18 @@ if(btn.hasAttribute('data-mp-load')){try{const raw=localStorage.getItem(key(box)
 if(btn.hasAttribute('data-mp-clear')&&confirm('Eliminare la bozza salvata sul dispositivo?')){try{localStorage.removeItem(key(box));message(box,'Bozza eliminata.');}catch{message(box,'Impossibile eliminare la bozza.');}}
 });
 refreshCalc();refreshScale();refreshTracker();qa('[data-mp-checklist]').forEach(refreshChecks);
+})();
+</script><script>
+(()=>{const root=document.getElementById('mydayProtocols');if(!root)return;
+const euro=n=>Number.isFinite(n)?n.toLocaleString('it-IT',{style:'currency',currency:'EUR'}):'—';const num=n=>Number.isFinite(n)?n.toLocaleString('it-IT',{maximumFractionDigits:2}):'—';
+function refresh(b){const x={};for(const e of b.querySelectorAll('[data-mp2-in]'))x[e.dataset.mp2In]=e.value===''?NaN:Math.max(0,Number(e.value));const div=(a,d)=>d>0?a/d:NaN;let out={};switch(b.id){
+case 'mp-calc04':out={hour:euro(div(x.price-x.cost,x.work+x.extra))};break;
+case 'mp-calc05':{const m=x.price-x.cost,h=x.work+x.extra;out={unit:euro(m),hour:euro(div(m,h)),month:euro(m*x.qty),hours:num(h*x.qty)+' h'};break;}
+case 'mp-calc06':{const n=x.price+x.refund-x.cost,m=n-x.acq;out={net:euro(n),margin:euro(m),hournet:euro(div(n,x.mins/60)),hourmargin:euro(div(m,x.mins/60))};break;}
+case 'mp-calc07a':out={free:euro(x.cash-x.commit-x.reserve),balance:euro(x.cash+x.income-x.out),prudent:euro(x.cash+x.income-Math.min(x.income,x.uncertain)-x.out)};break;
+case 'mp-calc07b':out={coverage:x.expense>0?num(x.reserve/x.expense)+' mesi':'—',goal:euro(x.expense*x.target),missing:euro(Math.max(0,x.expense*x.target-x.reserve))};break;
+case 'mp-calc08':out={rate:x.contacts>0&&x.replies<=x.contacts?num(x.replies/x.contacts*100)+'%':'—'};break;}
+for(const e of b.querySelectorAll('[data-mp2-out]'))e.textContent=out[e.dataset.mp2Out]||'—';}
+root.addEventListener('input',e=>{const b=e.target.closest('[data-mp2-calc]');if(b)refresh(b)});root.querySelectorAll('[data-mp2-calc]').forEach(refresh);
 })();
 </script></html>
