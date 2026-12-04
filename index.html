@@ -35,7 +35,7 @@ setInterval(()=>{if(user&&!busy&&!document.hidden&&!document.querySelector('dial
 #mydayProtocols{width:min(900px,96vw);max-height:90dvh;overflow:auto;padding:20px 24px;color:#17283a;background:#fff;border:0;border-radius:18px;box-shadow:0 12px 50px #10203033;line-height:1.55}
 #mydayProtocols::backdrop{background:#15253688}#mydayProtocols .mp-top{position:sticky;top:0;z-index:3;display:flex;justify-content:flex-end;background:#fff;padding:6px 0;border-bottom:1px solid #e3e9f0}#mydayProtocols h2{margin:12px 0 8px;font-size:25px}#mydayProtocols h3{margin:25px 0 8px;font-size:17px;color:#52637b}#mydayProtocols h4{font-size:18px;margin:26px 0 10px;padding-top:12px;border-top:1px solid #e3e9f0}#mydayProtocols h5{font-size:15px;margin:18px 0 8px}#mydayProtocols p{margin:8px 0;line-height:1.55}#mydayProtocols ul{padding-left:22px;margin:8px 0}#mydayProtocols li{margin:3px 0}#mydayProtocols .mp-protocol{border:1px solid #dce4ec;border-radius:12px;padding:12px 15px;margin:8px 0}#mydayProtocols summary{font-weight:700;cursor:pointer;font-size:16px}#mydayProtocols .mp-summary{background:#f1f5f9;border-left:3px solid #467daa;padding:12px;margin:14px 0;border-radius:5px}#mydayProtocols .mp-table{overflow-x:auto;margin:12px 0}#mydayProtocols table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.45;text-align:left}#mydayProtocols td,#mydayProtocols th{border-bottom:1px solid #e3e9f0;padding:9px 10px;vertical-align:top;min-width:85px}#mydayProtocols th{background:#edf2f7;font-weight:650}#mydayProtocols td:first-child{font-weight:550}#mydayProtocols a{color:#235e9d;overflow-wrap:anywhere}#mydayProtocols .mp-tool{padding:14px;background:#f8fafc;border:1px solid #dce4ec;border-radius:12px;margin:14px 0}#mydayProtocols .mp-tool h5{margin:0 0 8px}#mydayProtocols .mp-note{font-size:12px;color:#52637b}#mydayProtocols .mp-field{display:flex;flex-direction:column;gap:4px;align-items:stretch;margin:8px 0;white-space:normal;font-size:14px;font-weight:550}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{width:100%;min-width:0;padding:9px;border:1px solid #cbd5e1;border-radius:8px;background:#fff;color:#17283a;font:inherit;box-sizing:border-box}#mydayProtocols textarea{resize:vertical;min-height:60px}#mydayProtocols .mp-fields3,#mydayProtocols .mp-fields2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#mydayProtocols .mp-fields2{grid-template-columns:repeat(2,minmax(0,1fr))}#mydayProtocols .mp-metric{background:white;border:1px solid #e3e9f0;padding:10px;border-radius:8px;font-size:12px;color:#52637b;overflow-wrap:anywhere}#mydayProtocols .mp-metric strong{display:block;color:#17283a;font-size:17px;margin-top:3px}#mydayProtocols .mp-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}#mydayProtocols button{cursor:pointer;font:inherit;font-size:13px;border:1px solid #cbd5e1;background:white;color:#17283a;padding:8px 12px;border-radius:8px;max-width:100%}#mydayProtocols button[aria-pressed=true]{background:#356e9f;color:white;border-color:#356e9f}#mydayProtocols .mp-check{display:flex;gap:10px;align-items:flex-start;margin:8px 0;white-space:normal}#mydayProtocols .mp-check input{width:18px;height:18px;min-width:18px;margin-top:3px;accent-color:#356e9f}#mydayProtocols .mp-check input:checked+span{text-decoration:line-through;color:#68758a}#mydayProtocols .mp-count,#mydayProtocols .mp-status{font-size:12px;color:#52637b}#mydayProtocols .mp-flow{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:14px 0}#mydayProtocols .mp-flow div{background:#edf2f7;border:1px solid #dce4ec;padding:9px 11px;border-radius:8px;font-size:13px}#mydayProtocols .mp-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:12px 0}#mydayProtocols .mp-days button{padding:7px 2px;min-height:60px;white-space:normal}#mydayProtocols .mp-days small{display:block;font-size:10px;line-height:1.15;overflow-wrap:anywhere}#mydayProtocols .mp-days [data-state="1"]{background:#e2f5e8;border-color:#76b98b}#mydayProtocols .mp-days [data-state="2"]{background:#fff0d9;border-color:#d6a25c}#mydayProtocols .mp-days [data-state="3"]{background:#e5e9ef;color:#52637b}#mydayProtocols .mp-scale-labels{display:flex;justify-content:space-between;font-size:12px}#mp-mobile-links{display:none}
 @media(max-width:850px),(hover:none) and (pointer:coarse){#mp-mobile-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}#mp-mobile-links button{font-size:13px;padding:7px 10px}#mydayProtocols{width:96vw;padding:12px;max-height:92dvh}#mydayProtocols .mp-protocol{padding:10px}#mydayProtocols .mp-fields3{grid-template-columns:1fr}#mydayProtocols .mp-days{grid-template-columns:repeat(4,minmax(0,1fr))}#mydayProtocols .mp-field input,#mydayProtocols .mp-field select,#mydayProtocols textarea{font-size:16px}}
-</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi otto blocchi: 44 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Lavoro</h3><details class="mp-protocol" id="mp-protocol-01"><summary>01 · Turno Virgilio Motori</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
+</style><dialog id="mydayProtocols" aria-labelledby="mp-title"><div class="mp-top"><form method="dialog"><button type="submit">Chiudi protocolli</button></form></div><h2 id="mp-title">Protocolli operativi</h2><p>Il calendario stabilisce quando; la legenda chiarisce cosa e perché; i protocolli operativi definiscono come. Il Bilancio settimanale verifica il funzionamento del sistema.</p><p class="mp-note">Primi nove blocchi: 50 protocolli approvati su 60 attività. Versione 1.0, da sperimentare. Le categorie di navigazione seguono la legenda; nei documenti sono conservate le denominazioni originali.</p><div class="mp-actions"><button type="button" data-mp-collapse>Chiudi tutti i protocolli</button></div><h3>Lavoro</h3><details class="mp-protocol" id="mp-protocol-01"><summary>01 · Turno Virgilio Motori</summary><p>Versione 1.0 · Approvato, da sperimentare</p>
 <div class="mp-summary"><strong>Sintesi estrema per l'approvazione</strong>
 <p><strong>Obiettivo:</strong> migliorare il rapporto tra tempo investito, qualità editoriale, risultati e compensi.</p>
 <p><strong>Metodo:</strong> organizzare il turno attraverso procedure differenziate per news, articoli SEO, fotonotizie, Auto dei VIP e Storie di auto, dalla selezione degli argomenti alla consegna.</p>
@@ -17386,7 +17386,156 @@ statiche; HTML invariati.</p>
 <div class="mp-table"><table><thead><tr><th scope="col">Decisione</th><th scope="col">Condizione</th></tr></thead><tbody><tr><td>Mantenere</td><td>Il comportamento produce benefici ed è sostenibile.</td></tr><tr><td>Modificare</td><td>Il beneficio è presente, ma permangono ostacoli.</td></tr><tr><td>Sostituire</td><td>Un comportamento alternativo potrebbe soddisfare meglio la stessa esigenza.</td></tr><tr><td>Abbandonare</td><td>Il beneficio è insufficiente o il costo eccessivo.</td></tr></tbody></table></div>
 <p>Se l&#x27;intervento risulta promettente, proseguire la sperimentazione oltre le due settimane, fino a ottenere informazioni sufficienti sulla sua stabilità.</p>
 <p>Il Bilancio settimanale consentirà di individuare eventuali criticità. L&#x27;attività Metodi operativi permetterà di progettare e verificare ulteriori modifiche.</p>
-<p>Le abitudini dovranno rimanere strumenti al servizio delle proprie finalità. Le attività di libera fruizione e il tempo non programmato non saranno sottoposti obbligatoriamente a monitoraggio o interventi di ottimizzazione.</p></details><h3>Tempo libero</h3><details class="mp-protocol" id="mp-protocol-51"><summary>51 · Metodi operativi</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Migliorare le procedure reali. Una criticità per sessione; 30 minuti ordinari o 10 ridotti. Sperimentare e conservare soltanto le soluzioni utili. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>51</td></tr><tr><td>Attività</td><td>Metodi operativi</td></tr><tr><td>Categoria</td><td>Tempo libero</td></tr><tr><td>Tipologia</td><td>Esecutiva</td></tr><tr><td>Durata</td><td>30 minuti · settimanale</td></tr><tr><td>Livello</td><td>Completo</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr></tbody></table></div><h4 class="mp-section">1. Risultato atteso</h4>
+<p>Le abitudini dovranno rimanere strumenti al servizio delle proprie finalità. Le attività di libera fruizione e il tempo non programmato non saranno sottoposti obbligatoriamente a monitoraggio o interventi di ottimizzazione.</p></details><h3>Tempo libero</h3><details class="mp-protocol" id="mp-protocol-50"><summary>50 · Organizzazione digitale</summary>
+<p>Versione 1.0 · Tempo libero · Esecutiva · 20 minuti settimanali ·
+Ridotta 5 minuti</p>
+<h4 class="mp-section" id="sintesi-estrema">Sintesi estrema</h4>
+<p>Obiettivo: ambiente digitale ordinato, intuitivo e manutenibile.
+Metodo: inventario, classificazione, riordino, verifica e manutenzione.
+Priorità: file, posta, preferiti, applicazioni, cloud e My Day.
+Principio: l’organizzazione deve ridurre il lavoro delle altre
+attività.</p>
+<h4 class="mp-section" id="risultato-atteso">1. Risultato atteso</h4>
+<p>Collocazioni prevedibili, denominazioni riconoscibili, meno copie
+inutili e operazioni ripetitive. Ridurre il tempo di recupero delle
+risorse.</p>
+<h4 class="mp-section" id="condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Inventariare computer, smartphone, browser, posta, cloud, GitHub,
+ChatGPT e My Day. Non presumere disordine. Confini: 58 documenti
+importanti; 32 informazioni; 25 sicurezza; 17 competenze; 51 procedure;
+56 ambienti fisici.</p>
+<h4 class="mp-section" id="strumenti-e-risorse">3. Strumenti e risorse</h4>
+<p>Finder e Spotlight:
+https://support.apple.com/it-it/guide/mac-help/welcome/mac ; Drive:
+https://support.google.com/drive/?hl=it ; Gmail:
+https://support.google.com/mail/?hl=it ; Chrome:
+https://support.google.com/chrome/?hl=it . Facoltativi:
+https://dupeguru.voltaicideas.net/ ;
+https://grandperspectiv.sourceforge.net/ ; https://raindrop.io/ ;
+https://freefilesync.org/ ; https://obsidian.md/ ;
+https://www.libreoffice.org/ . Verificare compatibilità e necessità.
+Metodi PARA, inbox, Zero Inbox, 5S e fonte di riferimento unica.</p>
+<h4 class="mp-section" id="preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 50: inventario, strutture, denominazione, interventi,
+strumenti, manutenzione; manuale organizzativo. Non duplicare gli
+archivi.</p>
+<h4 class="mp-section" id="percorso-operativo">5. Percorso operativo</h4>
+<h5 id="inventario">5.1 Inventario</h5>
+<p>Ambiente, funzione, criticità, priorità. Selezionare le inefficienze
+concrete.</p>
+<h5 id="cartelle">5.2 Cartelle</h5>
+<p>Proposta: 00 Da classificare; 01 Lavoro (Virgilio, portfolio,
+collaborazioni); 02 Economia (ricerca lavoro, entrate, mercatino,
+finanze); 03 Apprendimento (protocolli, materiali, esercizi); 04
+Personale (salute, documenti, memoria); 05 Progetti (My Day,
+iniziative); 90 Archivio storico. Adattare all’esistente, non creare 60
+cartelle inutili.</p>
+<h5 id="denominazione">5.3 Denominazione</h5>
+<p>AAAA-MM-GG_oggetto_tipologia_versione.estensione. Data e versione
+facoltative. Non rinominare risorse di sistema o collegate senza
+verifica.</p>
+<h5 id="ciclo-di-vita">5.4 Ciclo di vita</h5>
+<p>Acquisizione, inbox temporanea, classificazione,
+utilizzo/archivio/eliminazione.</p>
+<h5 id="versioni">5.5 Versioni</h5>
+<p>Bozza, revisione, approvato, corrente, storico, backup. Separare HTML
+corrente, sviluppo, archivio e backup My Day.</p>
+<h5 id="duplicati">5.6 Duplicati</h5>
+<p>Distinguere copie identiche, versioni, backup, file simili, copie
+sincronizzate e dipendenze. Verificare prima di eliminare; nessuna
+cancellazione automatica.</p>
+<h5 id="posta">5.7 Posta</h5>
+<p>Inbox, da gestire, in attesa, lavoro, economia, archivio. Filtri
+prudenti, niente cancellazioni automatiche di messaggi importanti.</p>
+<h5 id="preferiti">5.8 Preferiti</h5>
+<p>Lavoro, press media, ricerca lavoro, entrate, formazione, strumenti,
+personale, da esaminare. Separare ricerche temporanee.</p>
+<h5 id="applicazioni">5.9 Applicazioni</h5>
+<p>Funzione, frequenza, alternative, costo, esportabilità e dipendenze
+prima di disinstallare.</p>
+<h5 id="locale-e-cloud">5.10 Locale e cloud</h5>
+<p>Identificare fonte di riferimento, sincronizzazione e backup
+indipendente. La sincronizzazione può propagare cancellazioni.</p>
+<h5 id="ia">5.11 IA</h5>
+<p>Titoli riconoscibili, progetti separati, esportazione dei risultati,
+versione di riferimento. Cronologia non unico archivio.</p>
+<h5 id="automazione">5.12 Automazione</h5>
+<p>Filtri, scorciatoie, cartelle smart e modelli. Automazioni complesse
+al protocollo 51.</p>
+<h5 id="manutenzione">5.13 Manutenzione</h5>
+<p>Ridurre durata e frequenza quando l’ordine è stabile; non inventare
+lavoro.</p>
+<h4 class="mp-section" id="sessioni">6. Sessioni</h4>
+<p>Ordinaria: 2 min selezione, 3 definizione, 12 riordino, 2 verifica, 1
+residui. Ridotta: 1+3+1. | Data | Orario | Tema indicativo | |—|—|—| |
+28/11/2026 | 17:05–17:25 | Trascorsa | | 05/12/2026 | 17:05–17:25 |
+Inventario, Scrivania, Download | | 12/12/2026 | 17:15–17:35 | Cartelle
+| | 19/12/2026 | 17:05–17:25 | Posta e preferiti | | 26/12/2026 |
+17:05–17:25 | Applicazioni, cloud, duplicati | | 02/01/2027 |
+17:05–17:25 | My Day e manutenzione | 6 sessioni, 120 minuti; 5 future,
+100 minuti. Eccezione 12 dicembre. Prima sessione: 0–2 inventario, 2–5
+selezione, 5–10 distinzione, 10–17 classificazione, 17–19 verifica,
+19–20 prossimo intervento.</p>
+<h4 class="mp-section" id="applicazione-pratica">7. Applicazione pratica</h4>
+<p>Specifiche dei moduli temporanei, senza accesso ai dispositivi o
+salvataggio automatico.</p>
+<h5 id="inventario-ambienti">7.1 Inventario ambienti</h5><div class="mp-tool" data-b9="50-0" id="mp-b9-50-0"></div>
+<p>Registro ambiente, funzione, criticità, priorità (alta/media/bassa),
+stato (da esaminare/in corso/ordinato). Aggiungi, elimina, modifica
+stato, conta aperti, esporta.</p>
+<h5 id="generatore-struttura-cartelle">7.2 Generatore struttura
+cartelle</h5><div class="mp-tool" data-b9="50-1" id="mp-b9-50-1"></div>
+<p>Nome radice e percorsi relativi uno per riga; genera anteprima
+testuale e copia, non crea cartelle. Rifiuta percorsi assoluti e
+segmenti . o .. .</p>
+<h5 id="generatore-nomi">7.3 Generatore nomi</h5><div class="mp-tool" data-b9="50-2" id="mp-b9-50-2"></div>
+<p>Data facoltativa, oggetto, tipologia, versione, estensione.
+Normalizza spazi e caratteri non sicuri, anteprima e copia. Non rinomina
+file.</p>
+<h5 id="registro-duplicazioni">7.4 Registro duplicazioni</h5><div class="mp-tool" data-b9="50-3" id="mp-b9-50-3"></div>
+<p>Risorsa, collocazioni, tipo
+(identico/versione/backup/simile/sincronizzato), dimensione stimata MB,
+decisione (verificare/conservare/eliminare dopo verifica),
+aggiungi/elimina/esporta. Nessuna eliminazione effettiva.</p>
+<h5 id="analizzatore-strumenti">7.5 Analizzatore strumenti</h5><div class="mp-tool" data-b9="50-4" id="mp-b9-50-4"></div>
+<p>Nome, funzione, frequenza, alternativa, costo mensile non negativo,
+esportabilità, decisione. Registro, somma costi dichiarati, copia. Non
+disinstalla.</p>
+<h5 id="pianificatore-riordino">7.6 Pianificatore riordino</h5><div class="mp-tool" data-b9="50-5" id="mp-b9-50-5"></div>
+<p>Ambiente, intervento, minuti stimati, criterio di conclusione. Budget
+20 o 5 min, somma, residuo, avviso superamento, copia.</p>
+<h5 id="checklist-manutenzione">7.7 Checklist manutenzione</h5><div class="mp-tool" data-b9="50-6" id="mp-b9-50-6"></div>
+<p>Inbox, Download, Scrivania, posta, preferiti, versioni, cloud,
+applicazioni; stati da verificare/completato/non necessario; conteggio,
+copia.</p>
+<h5 id="verifica-recuperabilità">7.8 Verifica recuperabilità</h5><div class="mp-tool" data-b9="50-7" id="mp-b9-50-7"></div>
+<p>Risorsa, tempo prima e dopo in secondi, confronto differenza, copia;
+prove comparabili, nessuna estrapolazione automatica.</p>
+<h4 class="mp-section" id="materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Inventario, struttura, convenzioni, procedure, interventi residui e
+risultati delle verifiche. Non conservare registri inutili o dati
+riservati in repository pubblici.</p>
+<h4 class="mp-section" id="verifica">9. Verifica</h4>
+<p>Almeno un ambiente migliorato e una risorsa recuperata senza
+ambiguità. Valutare reperibilità, chiarezza delle versioni, residui,
+manutenzione. Modulo 7.8 come prova pratica, non valutazione
+standardizzata.</p>
+<h4 class="mp-section" id="difficoltà">10. Difficoltà</h4>
+<p>Disordine esteso: una cartella alla volta. Dubbio eliminazione:
+sospendere. Cloud: verificare propagazione. Struttura troppo complessa:
+semplificare. Strumenti ridondanti: verificare esportazione. Sessione
+saltata: nessun recupero automatico. Ordine già raggiunto:
+terminare.</p>
+<h4 class="mp-section" id="revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>2 gennaio: verificare ordine, reperibilità, interventi residui e
+frequenza futura. Fasi inventario, riorganizzazione, consolidamento,
+manutenzione. Collegamenti 01, 05, 17, 25, 32, 50, 51, 56, 58.</p>
+<p><strong>Un ambiente digitale ben organizzato richiede sempre meno
+organizzazione.</strong></p>
+<p>Nota: legenda HTML blocco 8 e backup 53 consultati; risorse non
+verificate online. Strutture, durate interne e moduli proposti. Versione
+statica sintetizzata; HTML non modificati.</p>
+</details><details class="mp-protocol" id="mp-protocol-51"><summary>51 · Metodi operativi</summary><div class="mp-summary"><strong>Sintesi operativa</strong><p>Migliorare le procedure reali. Una criticità per sessione; 30 minuti ordinari o 10 ridotti. Sperimentare e conservare soltanto le soluzioni utili. Costo: zero.</p></div><div class="mp-table"><table><thead><tr><th scope="col">Parametro</th><th scope="col">Definizione</th></tr></thead><tbody><tr><td>Numero</td><td>51</td></tr><tr><td>Attività</td><td>Metodi operativi</td></tr><tr><td>Categoria</td><td>Tempo libero</td></tr><tr><td>Tipologia</td><td>Esecutiva</td></tr><tr><td>Durata</td><td>30 minuti · settimanale</td></tr><tr><td>Livello</td><td>Completo</td></tr><tr><td>Versione</td><td>1.0 · Approvato, da sperimentare</td></tr></tbody></table></div><h4 class="mp-section">1. Risultato atteso</h4>
 <p>Costruire, migliorare e mantenere le procedure attraverso cui vengono svolte le attività di My Day, riducendo progressivamente il tempo necessario per organizzarle ed eseguirle.</p>
 <p>Al termine di ogni sessione dovrebbe esserci almeno un miglioramento operativo concreto: una procedura più efficace, uno strumento configurato, un modello riutilizzabile oppure una difficoltà risolta.</p>
 <p>L&#x27;attività non consiste nello studiare genericamente come diventare più produttivi, ma nell&#x27;intervenire sul funzionamento effettivo del proprio sistema.</p>
@@ -17450,7 +17599,1061 @@ statiche; HTML invariati.</p>
 <p>Durante il bilancio settimanale verificare quali soluzioni siano state sperimentate, quali abbiano prodotto benefici, quali richiedano ulteriori interventi e quali debbano essere integrate definitivamente nei protocolli.</p>
 <p>Distinzione delle responsabilità:</p>
 <ul><li>Bilancio settimanale: individua cosa necessita di miglioramento.</li><li>Metodi operativi: progetta e predispone il miglioramento.</li><li>Attività interessata: sperimenta la soluzione.</li><li>Protocollo operativo: conserva la soluzione validata.</li></ul>
-<div class="mp-tool" id="mp-check51" data-mp-checklist><h5>Prima sessione effettiva – Avvio del protocollo</h5><p class="mp-count" aria-live="polite">0/5</p><label class="mp-check"><input type="checkbox" data-mp-field="0"><span>Predisporre il registro delle criticità operative (5 min)</span></label><label class="mp-check"><input type="checkbox" data-mp-field="1"><span>Individuare tre difficoltà emerse nei primi giorni di My Day (5 min)</span></label><label class="mp-check"><input type="checkbox" data-mp-field="2"><span>Selezionare la difficoltà più rilevante (2 min)</span></label><label class="mp-check"><input type="checkbox" data-mp-field="3"><span>Elaborare una prima soluzione concreta (13 min)</span></label><label class="mp-check"><input type="checkbox" data-mp-field="4"><span>Registrare la soluzione e la prossima azione (5 min)</span></label><div class="mp-actions"><button type="button" data-mp-reset>Azzera checklist</button><button type="button" data-mp-copy>Copia procedura</button><span class="mp-status" role="status"></span></div></div></details></dialog><script id="mp-script">
+<div class="mp-tool" id="mp-check51" data-mp-checklist><h5>Prima sessione effettiva – Avvio del protocollo</h5><p class="mp-count" aria-live="polite">0/5</p><label class="mp-check"><input type="checkbox" data-mp-field="0"><span>Predisporre il registro delle criticità operative (5 min)</span></label><label class="mp-check"><input type="checkbox" data-mp-field="1"><span>Individuare tre difficoltà emerse nei primi giorni di My Day (5 min)</span></label><label class="mp-check"><input type="checkbox" data-mp-field="2"><span>Selezionare la difficoltà più rilevante (2 min)</span></label><label class="mp-check"><input type="checkbox" data-mp-field="3"><span>Elaborare una prima soluzione concreta (13 min)</span></label><label class="mp-check"><input type="checkbox" data-mp-field="4"><span>Registrare la soluzione e la prossima azione (5 min)</span></label><div class="mp-actions"><button type="button" data-mp-reset>Azzera checklist</button><button type="button" data-mp-copy>Copia procedura</button><span class="mp-status" role="status"></span></div></div></details><details class="mp-protocol" id="mp-protocol-52"><summary>52 · Idee fuori guscio</summary>
+<p>Versione 1.0 · Tempo libero · Esecutiva · 20 minuti · Settimanale ·
+Modalità ridotta 5 minuti</p>
+<h4 class="mp-section" id="sintesi-per-lapprovazione">Sintesi per l’approvazione</h4>
+<p>Individuare opportunità fuori casa compatibili con interessi
+autentici, risorse e preferenze. La ricerca non comporta obblighi di
+partecipazione o socializzazione. Il successo non dipende dal numero di
+uscite.</p>
+<h4 class="mp-section" id="risultato-atteso">1. Risultato atteso</h4>
+<p>Disporre di alternative concrete e conosciute alla permanenza
+abituale in casa. Raccogliere soltanto proposte che suscitano interesse,
+anche minimo. È legittimo non trovare nulla.</p>
+<h4 class="mp-section" id="condizione-di-partenza">2. Condizione di partenza</h4>
+<p>La legenda distingue ricerca delle opportunità (52), sperimentazione
+concreta (60), camminata appartata (39) e competenze relazionali (20).
+Non trasformare la ricerca in esposizione sociale forzata. Non presumere
+che una particolare attività sia piacevole.</p>
+<h4 class="mp-section" id="strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li>https://www.in-lombardia.it/ — territorio e itinerari.</li>
+<li>https://www.fondoambiente.it/ — beni e iniziative FAI.</li>
+<li>https://www.museiitaliani.it/ — patrimonio museale.</li>
+<li>https://www.eventbrite.it/ — eventi da verificare presso gli
+organizzatori.</li>
+<li>https://www.openstreetmap.org/ — esplorazione geografica.</li>
+<li>Siti ufficiali di comuni, biblioteche, musei, cinema, autodromi e
+associazioni.</li>
+<li>Calendario, mappe e repertorio privato. Verificare date, prezzi,
+accessibilità e trasporti prima di partire. Link non verificati online
+in questa elaborazione.</li>
+</ul>
+<h4 class="mp-section" id="preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Predisporre un unico repertorio con proposte, fonti, condizioni
+logistiche e stato. Separare le occasioni con scadenza dalle possibilità
+permanenti. Non creare dossier per ogni idea.</p>
+<h4 class="mp-section" id="percorso-operativo">5. Percorso operativo</h4>
+<h5 id="interesse-prima-della-novità">5.1 Interesse prima della
+novità</h5>
+<p>Distinguere curiosità autentica, indifferenza, interesse incerto e
+attività considerate soltanto per senso del dovere. Conservare le prime
+e, facoltativamente, le incerte.</p>
+<h5 id="esplorazione-per-famiglie">5.2 Esplorazione per famiglie</h5>
+<p>Luoghi: borghi, architetture, musei, archivi, siti industriali
+visitabili. Eventi: cinema, mostre, sport, incontri pubblici.
+Esperienze: fotografia, mercatini, visite guidate, laboratori, percorsi
+tematici. Contesti tranquilli o individuali sono pienamente validi.</p>
+<h5 id="ricerca-territoriale">5.3 Ricerca territoriale</h5>
+<p>Scegliere area, tempo di viaggio, budget e modalità di fruizione.
+Consultare calendari ufficiali e ampliare gradualmente il raggio
+soltanto se utile.</p>
+<h5 id="fattibilità">5.4 Fattibilità</h5>
+<p>Verificare apertura, data, prenotazione, costo complessivo, viaggio
+di andata e ritorno, accessibilità, condizioni meteorologiche quando
+pertinenti e possibilità di interrompere l’esperienza. Distinguere dato
+verificato e stima.</p>
+<h5 id="selezione">5.5 Selezione</h5>
+<p>Interesse: presente, incerto, assente. Fattibilità: verificata, da
+verificare, non compatibile. Nessun punteggio totale. Interesse assente
+non viene compensato da costo basso o vicinanza.</p>
+<h5 id="repertorio">5.6 Repertorio</h5>
+<p>Registrare nome, fonte, luogo, motivo di interesse, costo stimato,
+viaggio, scadenza, modalità individuale o condivisa, stato. Stati: da
+approfondire, disponibile, eventualmente pianificata, archiviata.</p>
+<h5 id="pianificazione-facoltativa">5.7 Pianificazione facoltativa</h5>
+<p>Soltanto quando si desidera realmente partecipare, definire data,
+viaggio, eventuale prenotazione e alternativa. Nessun inserimento
+automatico nel calendario. L’esecuzione appartiene al protocollo 60
+quando costituisce sperimentazione di un interesse.</p>
+<h5 id="revisione">5.8 Revisione</h5>
+<p>Eliminare proposte scadute o non più interessanti. Non recuperare
+uscite non effettuate. Non trasformare il repertorio in una lista di
+debiti.</p>
+<h4 class="mp-section" id="struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 2 minuti scelta del tema, 10 ricerca, 5 verifica e
+selezione, 3 aggiornamento. Ridotta: 1 scelta, 3 ricerca, 1 eventuale
+salvataggio.</p>
+<h5 id="programmazione-effettiva">Programmazione effettiva</h5>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>04/12/2026</td>
+<td>11:05–11:25</td>
+<td>20 min</td>
+</tr>
+<tr class="even">
+<td>11/12/2026</td>
+<td>11:05–11:25</td>
+<td>20 min</td>
+</tr>
+<tr class="odd">
+<td>18/12/2026</td>
+<td>16:05–16:25</td>
+<td>20 min</td>
+</tr>
+<tr class="even">
+<td>25/12/2026</td>
+<td>18:00–18:20</td>
+<td>20 min</td>
+</tr>
+<tr class="odd">
+<td>01/01/2027</td>
+<td>11:05–11:25</td>
+<td>20 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Totale 100 minuti; 80 futuri al pomeriggio del 4 dicembre. Prima
+sessione futura: 2 minuti scegliere una famiglia, 10 consultare fonti, 5
+verificare le proposte interessanti, 3 conservare soltanto ciò che
+merita. Distribuzione indicativa: 11 dicembre luoghi, 18 eventi, 25
+esperienze individuali, 1 gennaio revisione. Nessun obbligo di trovare
+proposte.</p>
+<h4 class="mp-section" id="applicazione-pratica-specifiche-dei-moduli">7. Applicazione
+pratica — specifiche dei moduli</h4>
+<h5 id="generatore-di-ricerca">7.1 Generatore di ricerca</h5><div class="mp-tool" data-b9="52-0" id="mp-b9-52-0"></div>
+<p>Campi area di partenza generica, raggio o tempo massimo, budget,
+categorie, modalità individuale/condivisa/indifferente, periodo,
+preferenze. Genera prompt copiabile per cercare opportunità reali, fonti
+ufficiali, costi e date, distinguendo stime e dati. Non usare indirizzi
+privati.</p>
+<h5 id="repertorio-delle-opportunità">7.2 Repertorio delle
+opportunità</h5><div class="mp-tool" data-b9="52-1" id="mp-b9-52-1"></div>
+<p>Registro aggiungi/elimina: nome, luogo, fonte URL, motivo di
+interesse, costo stimato, tempo viaggio, scadenza, stato. Interesse
+presente/incerto/assente. Esportazione testuale; nessun conteggio di
+uscite come obiettivo.</p>
+<h5 id="verifica-di-fattibilità">7.3 Verifica di fattibilità</h5><div class="mp-tool" data-b9="52-2" id="mp-b9-52-2"></div>
+<p>Checklist apertura, data, costo, viaggio, prenotazione,
+accessibilità, condizioni pertinenti, possibilità di rientro. Stati da
+verificare/verificato/non pertinente. Copia. Non equivale a verifica
+automatica.</p>
+<h5 id="calcolatore-logistico">7.4 Calcolatore logistico</h5><div class="mp-tool" data-b9="52-3" id="mp-b9-52-3"></div>
+<p>Campi minuti andata, ritorno, permanenza, margine, costi trasporto,
+ingresso, altri costi; valori finiti non negativi. Totali tempo e costo,
+confronto con limiti facoltativi. Copia. Nessuna stima automatica del
+traffico.</p>
+<h5 id="scheda-di-scelta">7.5 Scheda di scelta</h5><div class="mp-tool" data-b9="52-4" id="mp-b9-52-4"></div>
+<p>Campi proposta, interesse presente/incerto/assente, fattibilità
+verificata/da verificare/non compatibile, motivo, condizioni desiderate.
+Se interesse assente suggerisce archiviazione; se incerto consente
+conservazione facoltativa; se presente e fattibile consente
+pianificazione facoltativa. Nessuna decisione automatica.</p>
+<h5 id="piano-facoltativo">7.6 Piano facoltativo</h5><div class="mp-tool" data-b9="52-5" id="mp-b9-52-5"></div>
+<p>Campi esperienza, data, luogo, viaggio, prenotazione, costo,
+alternativa, condizioni di rinuncia. Copia. Nessun inserimento
+automatico nel calendario.</p>
+<p>Tutti i moduli sono temporanei, non salvano automaticamente e non
+accedono alla posizione o ai servizi esterni.</p>
+<h4 class="mp-section" id="materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Repertorio delle opportunità realmente interessanti, fonti
+territoriali riutilizzabili, informazioni logistiche e eventuali piani.
+Eliminare materiale scaduto e inutile.</p>
+<h4 class="mp-section" id="verifica-dellefficacia">9. Verifica dell’efficacia</h4>
+<p>Verificare qualitativamente se il repertorio offre alternative
+autenticamente interessanti e concretamente accessibili. Nessuna quota
+di proposte, uscite o interazioni. Una ricerca senza risultati può
+essere conclusa normalmente.</p>
+<h4 class="mp-section" id="gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<p>Nessun interesse: terminare senza forzature. Troppe proposte:
+restringere il tema. Costi eccessivi: cercare alternative gratuite.
+Informazioni incomplete: consultare l’organizzatore. Disagio logistico:
+valutare modalità individuali o rinunciare. Sessione saltata: nessun
+recupero automatico. Repertorio già sufficiente: concludere prima.</p>
+<h4 class="mp-section" id="revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Il 1 gennaio valutare utilità del repertorio, qualità delle fonti e
+necessità della frequenza settimanale. Collegamenti: 12 Cultura, 14
+Autonomia pratica, 20 Gestione delle relazioni, 30 Gestione dei rischi,
+38 Camminata, 39 Camminata in luoghi appartati, 57 Memoria
+autobiografica, 59 Film e serie, 60 Esplorazione interessi.</p>
+<p><strong>La possibilità di scegliere un’esperienza ha valore anche
+quando si decide di non viverla.</strong></p>
+<p>Nota: legenda originale e backup 53 consultati direttamente. Durate
+interne, temi e sei moduli proposti. Risorse non verificate online. HTML
+invariati. Versione statica sintetizzata.</p>
+</details><details class="mp-protocol" id="mp-protocol-53"><summary>53 · Routine estetiche</summary>
+<p>Versione 1.0 · Da approvare</p>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l’approvazione</h4>
+<p>Obiettivo: consolidare procedure di cura e valorizzazione estetica
+efficaci, sostenibili e compatibili con le caratteristiche individuali.
+Metodo: inventario, studio delle evidenze, confronto, definizione delle
+routine e verifica. Principio: investire sulle caratteristiche
+concretamente modificabili, distinguendo evidenze e promesse
+commerciali.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Categoria</td>
+<td>Tempo libero</td>
+</tr>
+<tr class="even">
+<td>Tipologia proposta</td>
+<td>Formativa e applicativa</td>
+</tr>
+<tr class="odd">
+<td>Durata</td>
+<td>45 minuti</td>
+</tr>
+<tr class="even">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Due appuntamenti individuali nel ciclo</td>
+</tr>
+<tr class="even">
+<td>Evoluzione</td>
+<td>Ricerca, consolidamento, manutenzione</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="risultato-atteso">1. Risultato atteso</h4>
+<p>Procedure personalizzate per pelle, capelli, cuoio capelluto, barba,
+igiene orale e abbigliamento. Ridurre acquisti superflui, pratiche
+inefficaci e complessità inutile.</p>
+<h4 class="mp-section" id="condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Distinguere cura ordinaria, valorizzazione visiva, caratteristiche
+parzialmente modificabili e interventi specialistici. Partire da
+problemi circoscritti. Confini: 37 Allenamento, 41 Mobilità articolare,
+42 Studio alimentazione, 07 Finanze personali, 51 Metodi operativi. Non
+sostituisce valutazioni mediche, dermatologiche, odontoiatriche o
+chirurgiche. Non modificare autonomamente terapie prescritte.</p>
+<h4 class="mp-section" id="strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li><a href="https://www.aad.org/public">AAD</a>, <a href="https://dermnetnz.org/">DermNet</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/">PubMed</a>, <a href="https://www.cochrane.org/">Cochrane</a>, <a href="https://www.mouthhealthy.org/">ADA</a>, <a href="https://www.aifa.gov.it/">AIFA</a>.</li>
+<li><a href="https://ec.europa.eu/growth/tools-databases/cosing/">CosIng</a>,
+<a href="https://incidecoder.com/">INCI Decoder</a>, foglio di calcolo,
+fotocamera, metro da sarta, ChatGPT.</li>
+<li>Gerarchia orientativa: linee guida e revisioni pertinenti, studi
+controllati, osservazionali, preliminari, testimonianze, pubblicità.
+Valutare qualità e pertinenza; ingrediente presente non significa
+efficacia della formulazione.</li>
+</ul>
+<h4 class="mp-section" id="preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 53: 01 Pelle; 02 Capelli e cuoio capelluto; 03 Barba; 04
+Igiene orale; 05 Abbigliamento e proporzioni; 06 Prodotti ed evidenze;
+07 Trattamenti specialistici; 08 Verifiche e sperimentazioni; Manuale
+delle routine estetiche.md. Separare ipotesi e procedure
+consolidate.</p>
+<h4 class="mp-section" id="percorso-operativo">5. Percorso operativo</h4>
+<h5 id="inventario">5.1 Inventario</h5>
+<p>Procedura, prodotto, finalità, frequenza, costo, tollerabilità,
+evidenze, risultato osservato.</p>
+<h5 id="pelle">5.2 Pelle</h5>
+<p>Mattina: detersione secondo necessità, idratazione, fotoprotezione ad
+ampio spettro SPF 30+. Sera: detersione delicata, eventuali trattamenti
+appropriati, idratazione. Adattare a tollerabilità e indicazioni
+cliniche.</p>
+<h5 id="ingredienti">5.3 Ingredienti</h5>
+<p>Glicerina e acido ialuronico: idratazione; ceramidi: barriera;
+niacinamide: barriera e altri effetti; retinoidi: indicazioni cutanee
+specifiche e fotoinvecchiamento; salicilico: esfoliazione e alcune forme
+di acne; vitamina C: antiossidante e pigmentazione; filtri UV:
+fotoprotezione. Verificare formulazione, indicazione, concentrazione,
+tollerabilità. Non introdurre molti attivi simultaneamente.</p>
+<h5 id="capelli">5.4 Capelli</h5>
+<p>Separare mantenimento, valorizzazione e interventi specialistici.
+Taglio corto e rasatura sono alternative estetiche; minoxidil e
+finasteride sono farmaci; tricopigmentazione modifica l’aspetto;
+trapianto redistribuisce chirurgicamente i capelli. Non cambiare terapie
+autonomamente; valutare fattibilità, rischi e costi con specialisti.</p>
+<h5 id="barba">5.5 Barba</h5>
+<p>Confrontare rasatura, lunghezza corta, media e maggiore. Valutare
+densità, contorni, collo e proporzioni, con condizioni fotografiche
+comparabili. Nessun punteggio assoluto di bellezza.</p>
+<h5 id="igiene-orale">5.6 Igiene orale</h5>
+<p>Spazzolamento due volte al giorno circa due minuti, dentifricio al
+fluoro, pulizia interdentale quotidiana, controlli e igiene
+professionale secondo necessità. Sbiancamento previa valutazione
+appropriata. Evitare abrasivi domestici e prodotti incerti.</p>
+<h5 id="abbigliamento">5.7 Abbigliamento</h5>
+<p>Valutare spalle, torace, lunghezze, pantaloni, colori, tessuti e
+calzature. Provare combinazioni già disponibili prima degli acquisti.
+Vestibilità regolare come riferimento, non regola universale.</p>
+<h5 id="evidenze-e-speculazioni">5.8 Evidenze e speculazioni</h5>
+<p>Fotoprotezione e fluoro: prevenzione documentata. Farmaci:
+indicazioni cliniche. Barba e abbigliamento: effetto visivo soggettivo.
+Mewing per rimodellamento significativo del volto adulto e dispositivi
+mandibolari: evidenze insufficienti. Integratori: valutazione specifica.
+Plausibilità non equivale a efficacia.</p>
+<h5 id="economia">5.9 Economia</h5>
+<p>Costo mensile = prezzo / durata in mesi; considerare consumi, sprechi
+e mantenimento.</p>
+<h5 id="sperimentazione">5.10 Sperimentazione</h5>
+<p>Definire risultato, documentare se utile, introdurre una sola
+modifica appropriata, attendere un intervallo pertinente, verificare
+efficacia e tollerabilità, mantenere/modificare/abbandonare. Escludere
+modifiche autonome a terapie e procedure rischiose.</p>
+<h5 id="fotografie">5.11 Fotografie</h5>
+<p>Stessa luce, distanza, focale, angolazione, espressione. Evitare
+controlli ravvicinati e punteggi estetici globali. Conservazione
+privata.</p>
+<h5 id="consolidamento">5.12 Consolidamento</h5>
+<p>Manuale con procedure quotidiane, settimanali, periodiche e secondo
+necessità o indicazione specialistica. Ridurre ricerca continua.</p>
+<h4 class="mp-section" id="struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 5 min problema, 15 evidenze, 10 confronto, 10 procedura, 5
+conservazione. Ridotta: 1+5+3+1.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>03/12/2026</td>
+<td>14:25–15:10</td>
+<td>45 min</td>
+</tr>
+<tr class="even">
+<td>07/12/2026</td>
+<td>15:05–15:50</td>
+<td>45 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Totale 90 min; futuri al 4 dicembre 45 min. Entrambi individuali.
+Primo appuntamento trascorso e done=false nel backup; nessun recupero
+automatico. Prima sessione futura: 0–5 inventario, 5–10 priorità, 10–25
+evidenze, 25–35 alternative, 35–42 procedura, 42–45 manuale.</p>
+<h4 class="mp-section" id="applicazione-pratica-specifiche-dei-moduli">7. Applicazione
+pratica — specifiche dei moduli</h4>
+<h5 id="inventario-delle-routine">7.1 Inventario delle routine</h5><div class="mp-tool" data-b9="53-0" id="mp-b9-53-0"></div>
+<p>Registro con ambito, procedura/prodotto, finalità, frequenza,
+tollerabilità, risultato, stato (mantenere, verificare, rivedere con
+specialista, sospendere ricerca). Aggiunta, rimozione, esportazione.
+Nessuna indicazione di sospendere farmaci.</p>
+<h5 id="analizzatore-delle-evidenze">7.2 Analizzatore delle
+evidenze</h5><div class="mp-tool" data-b9="53-1" id="mp-b9-53-1"></div>
+<p>Campi intervento, risultato promesso, fonte, tipo di studio,
+popolazione, risultato osservato, limiti, rischi, decisione. Copia e
+prompt IA per analisi critica senza inventare fonti o prescrivere.</p>
+<h5 id="comparatore-dei-prodotti">7.3 Comparatore dei prodotti</h5><div class="mp-tool" data-b9="53-2" id="mp-b9-53-2"></div>
+<p>Due alternative: nome, ingredienti rilevanti, finalità, quantità,
+prezzo, durata stimata in mesi, tollerabilità, evidenze. Costo mensile
+prezzo/durata, solo durata positiva e prezzo non negativo. Confronto
+descrittivo, nessun vincitore automatico.</p>
+<h5 id="calcolatore-dei-costi">7.4 Calcolatore dei costi</h5><div class="mp-tool" data-b9="53-3" id="mp-b9-53-3"></div>
+<p>Registro prodotto, prezzo, durata in mesi, aggiunta/rimozione. Somma
+dei costi mensili, annualizzazione x12, confronto con budget mensile
+facoltativo. Dati non negativi e durata positiva. Copia.</p>
+<h5 id="pianificatore-delle-procedure">7.5 Pianificatore delle
+procedure</h5><div class="mp-tool" data-b9="53-4" id="mp-b9-53-4"></div>
+<p>Registro procedura, frequenza, momento, minuti per esecuzione,
+indicazioni, stato. Per frequenze numeriche: minuti settimanali =
+frequenza x durata. Non stimare procedure al bisogno. Copia.</p>
+<h5 id="registro-delle-sperimentazioni">7.6 Registro delle
+sperimentazioni</h5><div class="mp-tool" data-b9="53-5" id="mp-b9-53-5"></div>
+<p>Intervento non farmacologico, obiettivo, condizione iniziale, data,
+data di verifica, osservazioni, tollerabilità, decisione.
+Aggiunta/rimozione/copia. Nessuna modifica autonoma a terapie.
+Interrompere esperimenti cosmetici in caso di reazioni significative e
+valutare assistenza appropriata.</p>
+<h5 id="preparazione-della-visita-specialistica">7.7 Preparazione della
+visita specialistica</h5><div class="mp-tool" data-b9="53-6" id="mp-b9-53-6"></div>
+<p>Ambito, problema, durata, interventi già adottati, effetti
+indesiderati, obiettivo, alternative, domande su
+benefici/rischi/costi/mantenimento. Copia locale; evitare dati
+identificativi in servizi esterni.</p>
+<h5 id="analizzatore-dellabbigliamento">7.8 Analizzatore
+dell’abbigliamento</h5><div class="mp-tool" data-b9="53-7" id="mp-b9-53-7"></div>
+<p>Capo, occasione, spalle, torace, lunghezza, libertà di movimento,
+colore, abbinamenti, eventuali modifiche, decisione. Valutazioni
+adeguato/da verificare/non adeguato/non pertinente. Nessun punteggio
+globale. Copia.</p>
+<p>Moduli temporanei: nessuna sincronizzazione, diagnosi, prescrizione o
+analisi automatica di fotografie.</p>
+<h4 class="mp-section" id="materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Manuale delle routine, fonti pertinenti, confronti utili, costi,
+verifiche e domande per specialisti. Fotografie solo se utili e in
+archivio privato.</p>
+<h4 class="mp-section" id="verifica-dellefficacia">9. Verifica dell’efficacia</h4>
+<p>Valutare risultati specifici, tollerabilità, costi, tempo,
+sostenibilità e qualità delle evidenze. Non misurare il valore personale
+né assegnare voti al corpo. Una sessione utile può concludersi con la
+conferma di una routine o l’esclusione di una pratica inefficace.</p>
+<h4 class="mp-section" id="gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<p>Promesse non documentate: cercare studi pertinenti. Troppe
+alternative: circoscrivere il problema. Irritazione: interrompere il
+nuovo cosmetico e valutare assistenza appropriata; per farmaci
+rivolgersi al prescrittore. Costi eccessivi: alternative essenziali.
+Risultati non immediati: rispettare tempi pertinenti. Fotografie
+discordanti: standardizzare. Controlli ripetuti: ridurre frequenza.
+Sessione saltata: nessun recupero automatico. Routine già adeguata:
+concludere anticipatamente.</p>
+<h4 class="mp-section" id="revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Il 7 dicembre verificare priorità e necessità di ulteriori
+appuntamenti nel prossimo ciclo. Evoluzione: inventario, selezione,
+consolidamento, manutenzione. Collegamenti: 07, 17, 21, 30, 37, 41, 42,
+51. Non aumentare complessità senza beneficio concreto.</p>
+<p><strong>Una routine estetica efficace si misura dai risultati
+specifici che produce, non dal numero di prodotti o interventi che
+comprende.</strong></p>
+<p>Nota: legenda originale e backup 53 consultati direttamente. Fonti
+esterne non verificate online; indicazioni generali non personalizzate.
+Modalità ridotta, tipologia e moduli proposti. Versione statica
+sintetizzata con specifiche, non codice interattivo. HTML invariati.</p>
+</details><details class="mp-protocol" id="mp-protocol-56"><summary>56 · Gestione degli spazi</summary>
+<p>Versione 1.0 · Da approvare</p>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l’approvazione</h4>
+<p><strong>Obiettivo:</strong> organizzare gli ambienti fisici
+migliorandone funzionalità, accessibilità e fruibilità.
+<strong>Metodo:</strong> analisi, selezione, riorganizzazione e
+manutenzione. <strong>Risultato:</strong> ridurre i tempi di ricerca,
+preparazione e ripristino. <strong>Principio:</strong> l’ordine è uno
+strumento, non un fine estetico autonomo.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Numero</td>
+<td>56</td>
+</tr>
+<tr class="even">
+<td>Categoria</td>
+<td>Tempo libero</td>
+</tr>
+<tr class="odd">
+<td>Tipologia</td>
+<td>Esecutiva</td>
+</tr>
+<tr class="even">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Due appuntamenti individuali nel ciclo</td>
+</tr>
+<tr class="even">
+<td>Modalità ridotta</td>
+<td>10 minuti</td>
+</tr>
+<tr class="odd">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+<tr class="even">
+<td>Revisione</td>
+<td>Fine ciclo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="risultato-atteso">1. Risultato atteso</h4>
+<p>Ambienti funzionali al lavoro, studio, allenamento e vita personale;
+strumenti accessibili, superfici utilizzabili, collocazioni
+riconoscibili e manutenzione semplice.</p>
+<h4 class="mp-section" id="condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Inventariare scrivania, postazione di studio, spazio di allenamento,
+armadi, cassetti, libreria e depositi senza presumere disordine.
+Intervenire esclusivamente sugli spazi di propria competenza; concordare
+le modifiche agli ambienti condivisi. Confini: 50 ambiente digitale, 58
+documenti, 14 autonomia domestica, 06 vendita, 51 procedure.</p>
+<h4 class="mp-section" id="strumenti-e-risorse">3. Strumenti e risorse</h4>
+<p>Metro, fotocamera, contenitori esistenti, etichette, carta, foglio di
+calcolo, cronometro. Risorse facoltative: <a href="https://www.sweethome3d.com/">Sweet Home 3D</a>, <a href="https://app.diagrams.net/">diagrams.net</a>, <a href="https://excalidraw.com/">Excalidraw</a>, <a href="https://www.lean.org/">Lean Enterprise Institute</a>, <a href="https://www.inail.it/">INAIL</a>. Collegamenti non verificati
+online. Privilegiare soluzioni già disponibili.</p>
+<h4 class="mp-section" id="preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 56 con inventario, configurazioni, interventi, oggetti
+inutilizzati, soluzioni e manutenzione; manuale di gestione degli spazi.
+Documentare solo informazioni utili.</p>
+<h4 class="mp-section" id="percorso-operativo">5. Percorso operativo</h4>
+<h5 id="analisi-funzionale">5.1. Analisi funzionale</h5>
+<p>Identificare attività, strumenti, frequenza, inefficienze, ostacoli e
+vincoli prima di spostare gli oggetti.</p>
+<h5 id="metodologia-5s">5.2. Metodologia 5S</h5>
+<p>Seiri: selezionare; Seiton: sistemare; Seiso: pulire e verificare;
+Seiketsu: standardizzare; Shitsuke: mantenere. Adattare al contesto
+domestico.</p>
+<h5 id="frequenza-di-utilizzo">5.3. Frequenza di utilizzo</h5>
+<p>Quotidiano: accesso immediato; settimanale: semplice; occasionale:
+secondario; stagionale: deposito; raro: archivio; inutilizzato:
+valutare. Considerare peso, fragilità, dimensioni e sicurezza.</p>
+<h5 id="destinazione">5.4. Destinazione</h5>
+<p>Conservare, ricollocare, vendere, donare, riciclare, smaltire o
+rinviare la decisione. Verificare proprietà, valore, necessità e
+significato affettivo o documentale. Nessuna eliminazione
+automatica.</p>
+<h5 id="postazione-di-lavoro-e-studio">5.5. Postazione di lavoro e
+studio</h5>
+<p>Organizzare schermo, tastiera, cavi, documenti correnti,
+illuminazione, strumenti di scrittura e superficie libera. Rispettare
+ergonomia e sicurezza.</p>
+<h5 id="allenamento">5.6. Allenamento</h5>
+<p>Raggruppare attrezzature, lasciare superficie libera, verificare
+stabilità e assenza di ostacoli, facilitare il ripristino. Oggetti
+pesanti in collocazioni stabili.</p>
+<h5 id="spazio-verticale-e-orizzontale">5.7. Spazio verticale e
+orizzontale</h5>
+<p>Sfruttare arredi esistenti, rispettare portata, stabilità e
+accessibilità. Non improvvisare fissaggi.</p>
+<h5 id="distrazioni">5.8. Distrazioni</h5>
+<p>Ricollocare smartphone, materiali estranei e accessori; separare
+attività; migliorare illuminazione e rumore compatibilmente con gli
+ambienti condivisi.</p>
+<h5 id="costo-nullo">5.9. Costo nullo</h5>
+<p>Riassegnare spazi, riutilizzare contenitori, raggruppare, etichettare
+e modificare disposizione prima di acquistare.</p>
+<h5 id="mercatino">5.10. Mercatino</h5>
+<p>Individuare oggetto, verificare disponibilità alla cessione e valore
+preliminare, collocare nell’area vendita, trasferire al protocollo 06.
+Non duplicare inserzioni e spedizioni.</p>
+<h5 id="ripristino">5.11. Ripristino</h5>
+<p>Ridurre le operazioni necessarie a riporre gli oggetti dopo
+l’utilizzo.</p>
+<h5 id="manutenzione">5.12. Manutenzione</h5>
+<p>Ridurre frequenza e durata dopo il consolidamento; intervenire in
+presenza di necessità.</p>
+<h4 class="mp-section" id="struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 3 min selezione, 5 analisi, 17 intervento, 3 verifica, 2
+annotazione. Ridotta: 1 selezione, 7 intervento, 2 verifica.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>05/12/2026</td>
+<td>15:55–16:25</td>
+<td>30 min</td>
+</tr>
+<tr class="even">
+<td>11/12/2026</td>
+<td>10:30–11:00</td>
+<td>30 min</td>
+</tr>
+</tbody>
+</table></div>
+<p>Totale 60 minuti, tutti futuri al 4 dicembre. Appuntamenti
+individuali. Prima sessione: 0–3 ambiente, 3–8 ostacoli, 8–15 selezione,
+15–25 ricollocazione, 25–28 prova, 28–30 verifica. Seconda: allenamento,
+oggetti inutilizzati e manutenzione, adattabili alle esigenze.</p>
+<h4 class="mp-section" id="applicazione-pratica">7. Applicazione pratica</h4>
+<h5 id="inventario-degli-ambienti">7.1. Inventario degli ambienti</h5><div class="mp-tool" data-b9="56-0" id="mp-b9-56-0"></div>
+<p>Registro con ambiente, funzione, criticità, intervento, priorità
+alta/media/bassa e stato da esaminare/in corso/organizzato. Aggiunta,
+eliminazione, aggiornamento stato, conteggio aperti, copia.</p>
+<h5 id="matrice-di-destinazione">7.2. Matrice di destinazione</h5><div class="mp-tool" data-b9="56-1" id="mp-b9-56-1"></div>
+<p>Oggetto, proprietà/autorizzazione, utilità, valore
+affettivo/documentale, condizione. Suggerimento testuale: se proprietà
+incerta nessuna cessione; se utile o significativo
+conservare/ricollocare; se incerto verificare; altrimenti valutare
+vendita/donazione/riciclo/smaltimento. Decisione manuale e copia.</p>
+<h5 id="pianificatore-degli-interventi">7.3. Pianificatore degli
+interventi</h5><div class="mp-tool" data-b9="56-2" id="mp-b9-56-2"></div>
+<p>Budget 30 o 10 minuti; ambiente, intervento, durata positiva,
+criterio di conclusione. Aggiunta/eliminazione, somma, residuo, avviso
+superamento, copia. Includere tempi di ripristino.</p>
+<h5 id="analizzatore-delle-collocazioni">7.4. Analizzatore delle
+collocazioni</h5><div class="mp-tool" data-b9="56-3" id="mp-b9-56-3"></div>
+<p>Oggetto, posizione attuale, frequenza, ostacolo, posizione proposta,
+verifica sicurezza/accessibilità, decisione. Registro
+aggiunta/eliminazione e copia.</p>
+<h5 id="calcolatore-del-tempo-recuperabile">7.5. Calcolatore del tempo
+recuperabile</h5><div class="mp-tool" data-b9="56-4" id="mp-b9-56-4"></div>
+<p>Tempo prima e dopo in secondi, utilizzi settimanali, investimento
+iniziale in minuti. Valori dimostrativi 120/30/5/20. Tutti finiti e non
+negativi. Risparmio settimanale (prima-dopo)<em>frequenza/60;
+annualizzato </em>52/60 in ore; recupero investimento in settimane solo
+se risparmio positivo. Grafico prima/dopo, copia. Stima non previsione;
+evitare doppio conteggio.</p>
+<h5 id="registro-oggetti-inutilizzati">7.6. Registro oggetti
+inutilizzati</h5><div class="mp-tool" data-b9="56-5" id="mp-b9-56-5"></div>
+<p>Nome, condizioni, proprietà verificata, destinazione, collocazione,
+valore indicativo facoltativo, stato. Aggiunta/eliminazione, copia
+elenco vendibili autorizzati e registro. Nessuna vendita automatica.</p>
+<h5 id="checklist-manutenzione">7.7. Checklist manutenzione</h5><div class="mp-tool" data-b9="56-6" id="mp-b9-56-6"></div>
+<p>Superficie operativa, strumenti accessibili, materiali ricollocati,
+cavi sicuri, attrezzature stabili, passaggi liberi, oggetti da
+destinare, nuove esigenze. Stati da verificare/completato/non
+pertinente; conteggio completati su pertinenti, azzeramento e copia.</p>
+<p>Moduli temporanei: nessuna sincronizzazione, misurazione automatica o
+modifica degli ambienti.</p>
+<h4 class="mp-section" id="materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Inventario circoscritto, configurazioni utili, criteri di
+collocazione, interventi residui, oggetti da destinare e procedure di
+manutenzione. Fotografie facoltative e private.</p>
+<h4 class="mp-section" id="verifica-dellefficacia">9. Verifica dell’efficacia</h4>
+<p>Valutare tempo di recupero, preparazione e ripristino, accessibilità,
+sicurezza, superfici utilizzabili e costi. Una sessione è utile se
+produce un miglioramento verificabile o conferma l’adeguatezza
+dell’ambiente. Nessun punteggio estetico.</p>
+<h4 class="mp-section" id="gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<p>Disordine esteso: singola zona; spazio limitato: riassegnare;
+proprietà incerta: non cedere; valore affettivo: conservare; acquisti:
+provare soluzioni esistenti; lavori rischiosi: professionista;
+intervento incompleto: ripristinare condizioni sicure; sessione saltata:
+nessun recupero automatico; ambiente funzionale: terminare
+anticipatamente.</p>
+<h4 class="mp-section" id="revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>L’11 dicembre verificare risultati, criticità residue e necessità di
+nuove sessioni. Passare da inventario a riorganizzazione,
+standardizzazione, manutenzione e adattamento. Collegamenti: 01, 06, 14,
+30, 37, 43, 50, 51, 58.</p>
+<p><strong>La migliore collocazione è quella che rende semplice
+utilizzare un oggetto e altrettanto semplice riporlo.</strong></p>
+<p>Nota: legenda originale e backup 53 consultati direttamente. Durate
+interne, priorità e moduli proposti. Versione statica sintetizzata con
+specifiche, senza codice interattivo. HTML invariati.</p>
+</details><details class="mp-protocol" id="mp-protocol-57"><summary>57 · Memoria autobiografica</summary>
+<p>Versione 1.0 · Da approvare</p>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l’approvazione</h4>
+<p>Recuperare e preservare il patrimonio autobiografico, con particolare
+attenzione alle persone e alle esperienze significative. Metodo:
+recupero libero, contestualizzazione facoltativa, conservazione privata.
+Nessuna quota di ricordi, obbligo emotivo o elaborazione traumatica.
+Principio: il valore di un’esperienza non viene annullato dagli sviluppi
+successivi.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Parametro</th>
+<th>Definizione</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Categoria</td>
+<td>Tempo libero</td>
+</tr>
+<tr class="even">
+<td>Tipologia proposta</td>
+<td>Esplorativa e conservativa</td>
+</tr>
+<tr class="odd">
+<td>Durata</td>
+<td>30 minuti</td>
+</tr>
+<tr class="even">
+<td>Modalità ridotta</td>
+<td>5 minuti</td>
+</tr>
+<tr class="odd">
+<td>Frequenza</td>
+<td>Tre appuntamenti individuali a distanza quindicinale</td>
+</tr>
+<tr class="even">
+<td>Livello</td>
+<td>Completo</td>
+</tr>
+</tbody>
+</table></div>
+<h4 class="mp-section" id="risultato-atteso">1. Risultato atteso</h4>
+<p>Preservare fotografie, video, musica, ricordi di persone, episodi,
+oggetti e testimonianze significative. Non costruire obbligatoriamente
+un’autobiografia completa. Anche un singolo ricordo può rappresentare il
+risultato della sessione.</p>
+<h4 class="mp-section" id="condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Distinguere memoria episodica, sensoriale, musicale, relazionale,
+materiale, contestuale e documentata. Il protocollo 57 recupera e
+conserva; 40 EMDR elabora terapeuticamente; 48 gestisce le emozioni; 50
+organizza tecnicamente gli archivi; 54 amplia il repertorio musicale; 35
+rielabora narrativamente; 58 conserva documenti. Non ricostruire
+sistematicamente traumi o ricercarne spiegazioni. Nessun obbligo di
+provare emozioni positive.</p>
+<h4 class="mp-section" id="strumenti-e-risorse">3. Strumenti e risorse</h4>
+<p>Fonti: album, fotografie digitali, negativi, registrazioni, playlist,
+CD, lettere, messaggi, oggetti e immagini dei luoghi. Risorse
+facoltative: <a href="https://photos.google.com/">Google Foto</a>, <a href="https://open.spotify.com/">Spotify</a>, <a href="https://musicbrainz.org/">MusicBrainz</a>, <a href="https://archive.org/">Internet Archive</a>, <a href="https://web.archive.org/">Wayback Machine</a>, <a href="https://obsidian.md/">Obsidian</a>. Non trasferire necessariamente
+materiali personali su servizi esterni. Collegamenti non verificati
+online.</p>
+<h4 class="mp-section" id="preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Cartella 57: 01 Ricordi ed esperienze; 02 Persone significative; 03
+Fotografie e video; 04 Musica autobiografica; 05 Luoghi; 06 Oggetti e
+testimonianze; 07 Raccolte tematiche; Indice autobiografico.md.
+Struttura facoltativa; riferimenti ai file originali anziché
+duplicazioni.</p>
+<h4 class="mp-section" id="percorso-operativo">5. Percorso operativo</h4>
+<h5 id="filosofia-delluno">5.1 Filosofia dell’uno</h5>
+<p>Il portamonete è una metafora: le esperienze positive conservano
+valore autonomo; le negative non lo sottraggono retroattivamente. Non
+negare le conseguenze del dolore e non contare i ricordi.</p>
+<h5 id="esperienza-e-sviluppi-successivi">5.2 Esperienza e sviluppi
+successivi</h5>
+<p>Distinguere ciò che è accaduto, il suo significato, gli sviluppi
+successivi e le possibilità desiderate ma non realizzate.</p>
+<h5 id="recupero-spontaneo">5.3 Recupero spontaneo</h5>
+<p>Partire liberamente da musica, fotografie, film, luoghi, oggetti,
+espressioni, sport o stagioni. Non forzare particolari dimenticati.</p>
+<h5 id="ricostruzione">5.4 Ricostruzione</h5>
+<p>Quando, dove, con chi, che cosa, significato facoltativo,
+testimonianze. Tutti i campi possono restare incompleti.</p>
+<h5 id="attendibilità">5.5 Attendibilità</h5>
+<p>Distinguere informazioni documentate, ricordate, approssimative,
+riferite da altri e sconosciute. Non inventare dialoghi, intenzioni o
+dettagli mediante IA.</p>
+<h5 id="persone">5.6 Persone</h5>
+<p>Preservare episodi, conversazioni, caratteristiche apprezzate,
+esperienze, musica, luoghi, oggetti e testimonianze. Nessun obbligo di
+ricostruire la relazione o il suo epilogo.</p>
+<h5 id="musica">5.7 Musica</h5>
+<p>Distinguere data di pubblicazione e periodo di ascolto personale.
+Raccolte per periodo, persona, luogo o atmosfera. Nessuna quantità
+minima.</p>
+<h5 id="originali">5.8 Originali</h5>
+<p>Preservare originali cartacei e digitali, eventuali scansioni,
+registrazioni e riferimenti. Digitalizzazione estesa e backup
+appartengono al 50.</p>
+<h5 id="temi">5.9 Temi</h5>
+<p>Periodi, persone, luoghi, atmosfere, esperienze e testimonianze;
+classificazioni non esclusive.</p>
+<h5 id="conservazione-e-confronto">5.10 Conservazione e confronto</h5>
+<p>Riconoscere il passato senza pretendere di riprodurlo o misurare ogni
+esperienza presente rispetto a esso.</p>
+<h5 id="libertà-emotiva">5.11 Libertà emotiva</h5>
+<p>Piacere, nostalgia, tristezza, emozioni contrastanti o assenti non
+sono indicatori di riuscita. Interrompere in caso di disagio intenso,
+dissociazione o ricordi traumatici; non svolgere elaborazione traumatica
+autonoma.</p>
+<h5 id="riservatezza">5.12 Riservatezza</h5>
+<p>Archivi privati, copie protette, minimizzazione dei dati di terzi.
+Conservazione privata non equivale a diritto di pubblicazione.</p>
+<h4 class="mp-section" id="struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria: 3 min scelta, 12 recupero, 10 eventuale approfondimento, 5
+eventuale conservazione. Ridotta: 1 scelta, 3 consultazione, 1 eventuale
+conservazione. Distribuzione flessibile; nessun output obbligatorio.</p>
+<div class="mp-table"><table>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Direzione indicativa</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>06/12/2026</td>
+<td>10:35–11:05</td>
+<td>Fotografie, video o ricordi</td>
+</tr>
+<tr class="even">
+<td>20/12/2026</td>
+<td>19:10–19:40</td>
+<td>Musica e persone</td>
+</tr>
+<tr class="odd">
+<td>03/01/2027</td>
+<td>10:20–10:50</td>
+<td>Raccolte tematiche</td>
+</tr>
+</tbody>
+</table></div>
+<p>Tre appuntamenti individuali non ricorrenti, 90 minuti complessivi e
+futuri al 4 dicembre. Prima sessione: 0–3 scelta; 3–15 consultazione;
+15–25 rievocazione; 25–30 eventuale conservazione.</p>
+<h4 class="mp-section" id="applicazione-pratica-specifiche-dei-moduli">7. Applicazione
+pratica: specifiche dei moduli</h4>
+<h5 id="generatore-di-spunti">7.1 Generatore di spunti</h5><div class="mp-tool" data-b9="57-0" id="mp-b9-57-0"></div>
+<p>Selezione tema (musica, luoghi, persone, oggetti, fotografie,
+periodi, esperienze); mostra uno spunto neutro per volta, pulsante altro
+spunto, copia. Nessuna ricerca forzata o domanda traumatica.</p>
+<h5 id="scheda-del-ricordo">7.2 Scheda del ricordo</h5><div class="mp-tool" data-b9="57-1" id="mp-b9-57-1"></div>
+<p>Titolo, periodo, luogo, persone, episodio, significato facoltativo,
+testimonianza, attendibilità
+(documentato/ricordato/approssimativo/riferito/non determinato). Copia
+scheda, nessun campo obbligatorio.</p>
+<h5 id="repertorio-musicale">7.3 Repertorio musicale</h5><div class="mp-tool" data-b9="57-2" id="mp-b9-57-2"></div>
+<p>Brano, artista, periodo personale, associazione, riferimento,
+eventuale data di pubblicazione. Aggiungi/elimina/esporta. Nessun
+punteggio o riproduzione automatica.</p>
+<h5 id="linea-temporale">7.4 Linea temporale</h5><div class="mp-tool" data-b9="57-3" id="mp-b9-57-3"></div>
+<p>Periodo testuale, titolo, descrizione facoltativa, attendibilità;
+aggiungi/elimina, ordinamento manuale, esportazione. Nessuna data
+inventata o obbligo di precisione.</p>
+<h5 id="persone-significative">7.5 Persone significative</h5><div class="mp-tool" data-b9="57-4" id="mp-b9-57-4"></div>
+<p>Nome o pseudonimo, episodio, caratteristica apprezzata, frase
+ricordata, materiale associato, significato facoltativo. Copia. Nessun
+giudizio sulla relazione o sulle intenzioni.</p>
+<h5 id="registro-testimonianze">7.6 Registro testimonianze</h5><div class="mp-tool" data-b9="57-5" id="mp-b9-57-5"></div>
+<p>Nome materiale, tipo, collocazione/riferimento, contesto, eventuale
+conservazione da effettuare. Aggiungi/elimina/esporta; non carica
+file.</p>
+<h5 id="raccolte-tematiche">7.7 Raccolte tematiche</h5><div class="mp-tool" data-b9="57-6" id="mp-b9-57-6"></div>
+<p>Titolo raccolta, tema, descrizione facoltativa, riferimenti ai
+ricordi/materiali. Genera indice testuale copiabile; nessuna
+duplicazione automatica. Tutti i moduli temporanei, senza salvataggio o
+sincronizzazione; nessun invio automatico a IA, nessuna analisi
+emotiva.</p>
+<h4 class="mp-section" id="materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Ricordi trascritti, originali e riferimenti, raccolte musicali,
+testimonianze, eventuali indici e schede personali. Conservare solo ciò
+che si desidera preservare.</p>
+<h4 class="mp-section" id="verifica-dellefficacia">9. Verifica dell’efficacia</h4>
+<p>Qualitativa: possibilità di ritrovare il materiale, fedeltà ai
+ricordi, rispetto della riservatezza e libertà di consultazione. Nessun
+numero minimo, punteggio emotivo, obiettivo di gratitudine o output
+obbligatorio. Anche una sessione senza nuovi materiali è legittima.</p>
+<h4 class="mp-section" id="gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<p>Ricordo incompleto: conservare il frammento. Data incerta: indicare
+periodo approssimativo. Materiale irreperibile: non ricostruirlo
+artificialmente. Nostalgia: interrompere o proseguire liberamente.
+Disagio intenso o dissociazione: interrompere e riportare eventuali
+elementi alla terapeuta, se opportuno. Dati di terzi: limitare accesso e
+condivisione. Nessun interesse: concludere. Sessione saltata: nessun
+recupero automatico.</p>
+<h4 class="mp-section" id="revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>Il 3 gennaio valutare se mantenere appuntamenti o passare alla
+consultazione spontanea. Evoluzione: recupero libero, eventuale
+contestualizzazione, conservazione, consultazione facoltativa.
+Collegamenti: 35 Scrittura creativa, 40 EMDR, 48 Gestione delle
+emozioni, 50 Organizzazione digitale, 52 Idee fuori guscio, 54 Scoperta
+musicale, 56 Gestione degli spazi, 58 Gestione documentale, 59 Film e
+serie.</p>
+<p><strong>Non occorre rivivere un’esperienza per riconoscere il valore
+che ha avuto.</strong></p>
+<p>Nota: legenda originale del blocco 8 e backup 53 consultati
+direttamente. Tipologia, modalità ridotta, distribuzione e sette moduli
+proposti. Versione statica sintetizzata, non codice interattivo. HTML
+invariati.</p>
+</details><details class="mp-protocol" id="mp-protocol-58"><summary>58 · Gestione documentale</summary>
+<p>Versione 1.0 · Da approvare</p>
+<h4 class="mp-section" id="sintesi-estrema-per-lapprovazione">Sintesi estrema per
+l’approvazione</h4>
+<p>Obiettivo: archivio personale e professionale completo, sicuro,
+aggiornato e reperibile. Metodo: ricognizione, classificazione,
+denominazione, digitalizzazione selettiva, verifica e manutenzione.
+Categoria Tempo libero; tipologia esecutiva; durata 45 minuti; ridotta
+15 minuti; due appuntamenti individuali; revisione 19 dicembre 2026.
+Principio: un documento è correttamente archiviato quando può essere
+ritrovato, consultato e utilizzato quando necessario.</p>
+<h4 class="mp-section" id="risultato-atteso">1. Risultato atteso</h4>
+<p>Organizzare, conservare e rendere facilmente reperibile la
+documentazione personale e professionale, riducendo smarrimenti,
+dimenticanze e difficoltà amministrative. Risultati: classificazione
+uniforme, reperibilità, completezza, validità, conservazione, sicurezza,
+aggiornamento.</p>
+<h4 class="mp-section" id="condizione-di-partenza">2. Condizione di partenza</h4>
+<p>Ricognizione di raccoglitori, computer, posta e PEC, smartphone,
+cloud, portali istituzionali. Non presumere lacune. Confini: 50 ambiente
+informatico; 07 risorse e scadenze finanziarie; 14 pratiche
+amministrative; 25 protezione e backup; 26 obblighi giuridici; 32
+informazioni; 57 testimonianze autobiografiche.</p>
+<h4 class="mp-section" id="strumenti-e-risorse">3. Strumenti e risorse</h4>
+<ul>
+<li><a href="https://www.agenziaentrate.gov.it/">Agenzia delle
+Entrate</a>, <a href="https://ivaservizi.agenziaentrate.gov.it/">Fatture
+e Corrispettivi</a>, <a href="https://www.inps.it/">INPS</a>, <a href="https://www.anagrafenazionale.interno.it/">ANPR</a>, <a href="https://www.fascicolosanitario.regione.lombardia.it/">FSE
+Lombardia</a>, <a href="https://io.italia.it/">IO</a>, <a href="https://www.normattiva.it/">Normattiva</a>, <a href="https://www.agid.gov.it/">AgID</a>.</li>
+<li>Finder, Anteprima, Note iOS se disponibile, <a href="https://www.naps2.com/">NAPS2</a>, <a href="https://ocrmypdf.readthedocs.io/">OCRmyPDF</a>, <a href="https://www.libreoffice.org/">LibreOffice</a>, <a href="https://cryptomator.org/">Cryptomator</a>, Time Machine.
+Privilegiare trattamento locale dei documenti riservati. Risorse non
+verificate online.</li>
+</ul>
+<h4 class="mp-section" id="preparazione-iniziale">4. Preparazione iniziale</h4>
+<p>Archivio: 00 Da classificare; 01 Identità e anagrafe; 02 Fisco e
+previdenza (dichiarazioni, versamenti, ricevute, contributi); 03
+Attività professionale (contratti, fatture emesse/ricevute,
+comunicazioni); 04 Salute (referti, visite, prescrizioni, documentazione
+clinica); 05 Banche e assicurazioni; 06 Abitazione e utenze; 07 Veicoli
+e mobilità; 08 Acquisti e garanzie; 09 Pratiche amministrative; 10
+Archivio storico. Indice documentale.md e registro.ods facoltativi.
+Adattare le categorie; non creare cartelle inutili. Archivio cartaceo
+complementare: raccoglitore corrente, divisori, buste protettive,
+storico, temporaneo.</p>
+<h4 class="mp-section" id="percorso-operativo">5. Percorso operativo</h4>
+<h5 id="ciclo-di-vita">5.1. Ciclo di vita</h5>
+<p>Acquisizione, verifica di completezza e leggibilità, classificazione,
+denominazione, archiviazione, protezione, aggiornamento.</p>
+<h5 id="classificazione">5.2. Classificazione</h5>
+<p>Identità: certificati e documenti; fisco: dichiarazioni, F24,
+ricevute; previdenza: contributi; professione: incarichi, contratti,
+fatture e comunicazioni; salute: referti e visite; banche: contratti ed
+estratti; assicurazioni: polizze; abitazione: TARI e utenze; veicoli:
+circolazione e manutenzione; acquisti: garanzie; amministrazione:
+istanze e protocolli.</p>
+<h5 id="denominazione">5.3. Denominazione</h5>
+<p>AAAA-MM-GG_Tipo_Emittente_Riferimento.estensione. Esempio
+2026-11-30_Fattura_ClienteA_023.pdf. Usare la data pertinente, anno o
+mese se parziale, nessuna data inventata. Evitare identificativi e
+informazioni sensibili non necessari. Non rinominare in modo da alterare
+il contenuto o perdere riferimenti necessari.</p>
+<h5 id="fisco-e-professione">5.4. Fisco e professione</h5>
+<p>Collegare incarico, prestazione, fattura, pagamento. Conservare
+contratti, condizioni economiche, comunicazioni, fatture originali e
+ricevute. PDF di cortesia non sostituisce necessariamente XML originale
+né conservazione a norma.</p>
+<h5 id="salute">5.5. Salute</h5>
+<p>Referti, visite, prescrizioni, interventi, certificazioni e indice
+cronologico facoltativo. Conservare originali, evitare trascrizioni
+ridondanti. Proteggere accesso.</p>
+<h5 id="amministrazione-e-casa">5.6. Amministrazione e casa</h5>
+<p>Collegare istanza, comunicazioni, pagamenti, esito. TARI: avvisi,
+ricevute, conguagli, comunicazioni.</p>
+<h5 id="scadenza-e-conservazione">5.7. Scadenza e conservazione</h5>
+<p>Scadenza: rinnovo o adempimento. Conservazione: periodo di
+disponibilità. Un documento scaduto può mantenere valore probatorio.
+Nessuna eliminazione automatica.</p>
+<h5 id="termini">5.8. Termini</h5>
+<p>Verificare obblighi fiscali e contabili, prescrizione, decorrenza,
+eccezioni, controversie, utilità sanitaria e previdenziale. Non
+applicare indiscriminatamente cinque o dieci anni. Consultare fonti
+ufficiali e professionisti quando necessario.</p>
+<h5 id="digitalizzazione">5.9. Digitalizzazione</h5>
+<p>Preparare tutte le pagine, scansionare (300 dpi indicativi), OCR
+quando utile, controllare leggibilità, completezza e orientamento,
+denominare e archiviare. Mantenere originali necessari. La scansione
+ordinaria non equivale automaticamente all’originale giuridico.</p>
+<h5 id="versioni">5.10. Versioni</h5>
+<p>Distinguere originali, bozze, definitivi, rettifiche, copie.
+Preservare file firmati e contenitori di firma. Non sovrascrivere
+originali.</p>
+<h5 id="backup">5.11. Backup</h5>
+<p>Principio 3-2-1: tre copie, due tipologie di supporto, una separata.
+Verificare recuperabilità. Sincronizzazione non necessariamente backup.
+Rinvio al protocollo 25.</p>
+<h5 id="reperibilità">5.12. Reperibilità</h5>
+<p>Ricerca per tipo, emittente, data, riferimento, contenuto. Indice
+selettivo per originali, pratiche aperte e documenti importanti; non
+inventariare tutto.</p>
+<h5 id="manutenzione">5.13. Manutenzione</h5>
+<p>Classificare nuovi documenti, controllare scadenze e aggiornare
+backup; integrare eventualmente nel protocollo 50.</p>
+<h4 class="mp-section" id="struttura-delle-sessioni">6. Struttura delle sessioni</h4>
+<p>Ordinaria 45 min: selezione 5, ricognizione 8, archiviazione 22,
+verifica 7, residui 3. Ridotta 15 min: selezione 2, archiviazione 10,
+verifica 3.</p>
+<div class="mp-table"><table>
+<colgroup>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+<col style="width: 25%"/>
+</colgroup>
+<thead>
+<tr class="header">
+<th>Data</th>
+<th>Orario</th>
+<th>Durata</th>
+<th>Tema indicativo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>05/12/2026</td>
+<td>11:05–11:50</td>
+<td>45 min</td>
+<td>Ricognizione, struttura, fisco e professione</td>
+</tr>
+<tr class="even">
+<td>19/12/2026</td>
+<td>14:30–15:15</td>
+<td>45 min</td>
+<td>Salute, amministrazione, scadenze e manutenzione</td>
+</tr>
+</tbody>
+</table></div>
+<p>Due appuntamenti individuali, non ricorrenti, 90 minuti totali e
+futuri al 4 dicembre. Prima sessione: 0–5 fonti; 5–13 categorie; 13–20
+denominazione; 20–35 primo gruppo; 35–42 verifica; 42–45 residui. Non
+pretendere di completare tutto in 90 minuti.</p>
+<h4 class="mp-section" id="applicazione-pratica">7. Applicazione pratica</h4>
+<p>Specifiche dei moduli temporanei, senza salvataggio automatico o
+accesso ai documenti.</p>
+<h5 id="inventario-documentale">7.1. Inventario documentale</h5><div class="mp-tool" data-b9="58-0" id="mp-b9-58-0"></div>
+<p>Registro: titolo generico, categoria, data/periodo, collocazione,
+formato, stato (presente, mancante, da verificare, da aggiornare).
+Aggiunta, eliminazione, cambio stato, conteggio mancanti/da aggiornare,
+esportazione testuale. Nessun allegato.</p>
+<h5 id="generatore-dei-nomi">7.2. Generatore dei nomi</h5><div class="mp-tool" data-b9="58-1" id="mp-b9-58-1"></div>
+<p>Campi data facoltativa (AAAA, AAAA-MM, AAAA-MM-GG), tipo, emittente,
+riferimento, estensione. Validare data reale e formato, sostituire
+caratteri non sicuri, mostrare anteprima e copia. Non rinominare file
+automaticamente. Non inventare date.</p>
+<h5 id="registro-scadenze">7.3. Registro scadenze</h5><div class="mp-tool" data-b9="58-2" id="mp-b9-58-2"></div>
+<p>Documento, adempimento, data verificata, fonte, stato
+aperto/completato/da verificare. Aggiunta, eliminazione, cambio stato,
+giorni residui rispetto alla data locale, esportazione. Nessuna notifica
+automatica, nessun calcolo di termini legali.</p>
+<h5 id="registro-termini-di-conservazione">7.4. Registro termini di
+conservazione</h5><div class="mp-tool" data-b9="58-3" id="mp-b9-58-3"></div>
+<p>Categoria, documento, fonte normativa, decorrenza, termine
+verificato, eccezioni, decisione (conservare, verificare, valutare
+eliminazione). Aggiunta, eliminazione, copia. Nessuna eliminazione
+automatica né conclusione giuridica.</p>
+<h5 id="pianificatore-digitalizzazione">7.5. Pianificatore
+digitalizzazione</h5><div class="mp-tool" data-b9="58-4" id="mp-b9-58-4"></div>
+<p>Gruppo, numero documenti intero non negativo, minuti medi per
+documento non negativi, tempo fisso di preparazione/verifica non
+negativo. Totale = numero × minuti + tempo fisso; confronto con budget
+45/15 min. Valori dimostrativi 8,3,5. Copia piano. Non esegue
+scansioni.</p>
+<h5 id="checklist-completezza">7.6. Checklist completezza</h5><div class="mp-tool" data-b9="58-5" id="mp-b9-58-5"></div>
+<p>Categorie identità, fisco, previdenza, professione, salute, banche,
+assicurazioni, abitazione, veicoli, acquisti, amministrazione. Stati da
+verificare, adeguato, incompleto, non pertinente. Conteggi, reset,
+copia. Non certifica completezza legale.</p>
+<h5 id="verificatore-reperibilità">7.7. Verificatore reperibilità</h5><div class="mp-tool" data-b9="58-6" id="mp-b9-58-6"></div>
+<p>Documento generico, secondi prima/dopo, verifica apertura e
+completezza. Valori dimostrativi 180/30; validare non negativi finiti.
+Differenza e percentuale solo se prima &gt; 0. Copia. Misurazioni
+facoltative.</p>
+<h5 id="checklist-manutenzione">7.8. Checklist manutenzione</h5><div class="mp-tool" data-b9="58-7" id="mp-b9-58-7"></div>
+<p>Nuovi documenti classificati, originali preservati, scadenze
+verificate, termini dubbi identificati, pratiche aggiornate, copie
+protette, recupero backup verificato, accessi appropriati. Stati da
+verificare/completato/non pertinente, reset, copia. Non certifica
+sicurezza.</p>
+<h4 class="mp-section" id="materiale-da-conservare">8. Materiale da conservare</h4>
+<p>Indice selettivo, originali e copie necessarie, convenzione nomi,
+registro scadenze e termini, elenco lacune, procedure manutenzione.
+Evitare duplicazioni e dati identificativi nei registri.</p>
+<h4 class="mp-section" id="verifica-dellefficacia">9. Verifica dell’efficacia</h4>
+<p>Reperibilità, completezza, leggibilità, protezione, aggiornamento,
+riduzione duplicati inutili e documenti non classificati. Sessione utile
+se un gruppo è organizzato, una lacuna identificata, una procedura
+migliorata o l’adeguatezza confermata. Nessuna quota di
+eliminazione.</p>
+<h4 class="mp-section" id="gestione-delle-difficoltà">10. Gestione delle difficoltà</h4>
+<p>Archivio esteso: un gruppo alla volta. Documento mancante: fonte
+originale. Data incerta: indicare precisione reale. Duplicati:
+verificare versioni e originali. Termine incerto: conservare e
+verificare. File illeggibile: recuperare originale. Documento firmato:
+preservare file. Dati riservati: trattamento locale e accessi limitati.
+Documenti altrui: autorizzazione. Sessione saltata: nessun recupero
+automatico.</p>
+<h4 class="mp-section" id="revisione-ed-evoluzione">11. Revisione ed evoluzione</h4>
+<p>19 dicembre: verificare struttura, gruppi organizzati, lacune e
+necessità di nuove sessioni. Ricognizione → costituzione →
+consolidamento → manutenzione. Collegamenti
+01,07,14,25,26,30,32,50,51,56,57. Integrare manutenzione nel 50 soltanto
+dopo approvazione.</p>
+<p><strong>Un archivio documentale è efficace quando permette di trovare
+ciò che serve prima che la ricerca diventi un problema.</strong></p>
+<p>Nota: legenda originale blocco 8 e backup 53 consultati direttamente.
+Durate e appuntamenti verificati. Fonti esterne non verificate online.
+Struttura, modalità ridotta e moduli proposti. Versione statica
+sintetizzata; HTML non modificati.</p>
+</details></dialog><script id="mp-script">
 (()=>{
 const root=document.getElementById('mydayProtocols');if(!root)return;
 const q=(s,p=root)=>p.querySelector(s),qa=(s,p=root)=>Array.from(p.querySelectorAll(s));
@@ -17627,4 +18830,5 @@ if(op==='combine'&&rows.length)s+='\nConservate:\n'+rows.join('\n');out.textCont
 function renderRows(){rowsbox.replaceChildren();rows.forEach((r,i)=>{const d=el('div');d.style.margin='8px 0';d.append(el('span',typeof r==='string'?r:r[0]||'Voce '+(i+1)));if(op==='brier'){const e=el('select');['In attesa','1','0'].forEach(x=>{const o=el('option',x);o.value=x;e.append(o)});e.value=r[3];e.onchange=()=>{r[3]=e.value;refresh()};d.append(e)}else if(isreg){const e=el('button','Modifica');e.type='button';e.onclick=()=>{r.forEach((x,j)=>inputs[j].value=x);rows.splice(i,1);renderRows();refresh()};d.append(e)}if(Array.isArray(r)){const u=r[labels.indexOf('URL')];if(u&&/^https?:\/\//i.test(u)){const a=el('a',' Apri fonte ');a.href=u;a.target='_blank';a.rel='noopener noreferrer';d.append(a)}}const del=el('button','Elimina');del.type='button';del.onclick=()=>{rows.splice(i,1);renderRows();refresh()};d.append(del);rowsbox.append(d)})}
 if(isreg)btn('Aggiungi',()=>{const v=values();if(!v[0].trim())return;if(op==='brier'&&(!(num(v[1])>=0&&num(v[1])<=100)||!v[2])){status.textContent='Probabilità o scadenza non valida.';return}if(op==='quizreg'){const [a,b,t]=v.slice(3,6).map(num);if(!(Number.isInteger(t)&&t>0&&[a,b].every(x=>Number.isInteger(x)&&x>=0&&x<=t))){status.textContent='Risultati non validi.';return}}rows.push(v);renderRows();refresh()});if(op==='combine'){btn('Successiva / salta',()=>{idx++;refresh()});btn('Conserva',()=>{const s=out.textContent.split('\n')[0];if(s.startsWith('Combinazione')&&!rows.includes(s)){rows.push(s);renderRows();refresh()}})}if(op==='association')btn('Elemento successivo',()=>{inputs[1].value=topics[++ti%topics.length];refresh()});if(op==='query')btn('Cerca su Google',()=>window.open('https://www.google.com/search?q='+encodeURIComponent(out.textContent),'_blank','noopener'));if(c.instruction)btn('Apri ChatGPT',()=>window.open('https://chatgpt.com/?q='+encodeURIComponent(out.textContent),'_blank','noopener'));btn('Copia',async()=>{try{await navigator.clipboard.writeText(out.textContent);status.textContent='Copiato.'}catch{const t=el('textarea');t.value=out.textContent;b.append(t);t.select();status.textContent='Copia manualmente il testo selezionato.'}});btn('Azzera',()=>{inputs.forEach(e=>{if(e.tagName==='SELECT')e.selectedIndex=0;else e.value=''});rows=[];idx=0;renderRows();refresh()});fields.addEventListener('input',refresh);fields.addEventListener('change',refresh);refresh();}
 })();
+</script><script>(()=>{const configs={"50-0": {"mode": "r", "fields": ["Ambiente", "Funzione", "Criticità", "Priorità:Alta,Media,Bassa", "Stato:Da esaminare,In corso,Ordinato"], "title": "7.1 Inventario ambienti", "n": 50, "i": 0}, "50-1": {"mode": "tree", "fields": ["Radice", "Percorsi relativi (uno per riga)"], "title": "7.2 Generatore struttura\ncartelle", "n": 50, "i": 1}, "50-2": {"mode": "name", "fields": ["Data", "Oggetto", "Tipologia", "Versione", "Estensione"], "title": "7.3 Generatore nomi", "n": 50, "i": 2}, "50-3": {"mode": "r", "fields": ["Risorsa", "Collocazioni", "Tipo:Identico,Versione,Backup,Simile,Sincronizzato", "MB stimati", "Decisione:Verificare,Conservare,Eliminare dopo verifica"], "title": "7.4 Registro duplicazioni", "n": 50, "i": 3}, "50-4": {"mode": "cost", "fields": ["Nome", "Funzione", "Frequenza", "Alternativa", "Costo mensile", "Esportabilità", "Decisione"], "title": "7.5 Analizzatore strumenti", "n": 50, "i": 4}, "50-5": {"mode": "plan", "fields": ["Ambiente", "Intervento", "Minuti", "Criterio di conclusione"], "title": "7.6 Pianificatore riordino", "n": 50, "i": 5}, "50-6": {"mode": "check", "fields": ["Inbox", "Download", "Scrivania", "Posta", "Preferiti", "Versioni", "Cloud", "Applicazioni"], "title": "7.7 Checklist manutenzione", "n": 50, "i": 6}, "50-7": {"mode": "time", "fields": ["Risorsa", "Secondi prima", "Secondi dopo"], "title": "7.8 Verifica recuperabilità", "n": 50, "i": 7}, "52-0": {"mode": "prompt", "fields": ["Area generica", "Raggio o tempo massimo", "Budget", "Categorie", "Modalità:Individuale,Condivisa,Indifferente", "Periodo", "Preferenze"], "title": "7.1 Generatore di ricerca", "n": 52, "i": 0}, "52-1": {"mode": "r", "fields": ["Nome", "Luogo", "Fonte URL", "Motivo di interesse", "Costo stimato", "Tempo viaggio", "Scadenza", "Stato", "Interesse:Presente,Incerto,Assente"], "title": "7.2 Repertorio delle\nopportunità", "n": 52, "i": 1}, "52-2": {"mode": "check", "fields": ["Apertura", "Data", "Costo", "Viaggio", "Prenotazione", "Accessibilità", "Condizioni pertinenti", "Possibilità di rientro"], "title": "7.3 Verifica di fattibilità", "n": 52, "i": 2}, "52-3": {"mode": "log", "fields": ["Minuti andata", "Minuti ritorno", "Minuti permanenza", "Minuti margine", "Costo trasporto", "Ingresso", "Altri costi", "Limite minuti facoltativo", "Limite costo facoltativo"], "title": "7.4 Calcolatore logistico", "n": 52, "i": 3}, "52-4": {"mode": "choice", "fields": ["Proposta", "Interesse:Presente,Incerto,Assente", "Fattibilità:Verificata,Da verificare,Non compatibile", "Motivo", "Condizioni desiderate"], "title": "7.5 Scheda di scelta", "n": 52, "i": 4}, "52-5": {"mode": "f", "fields": ["Esperienza", "Data", "Luogo", "Viaggio", "Prenotazione", "Costo", "Alternativa", "Condizioni di rinuncia"], "title": "7.6 Piano facoltativo", "n": 52, "i": 5}, "53-0": {"mode": "r", "fields": ["Ambito", "Procedura o prodotto", "Finalità", "Frequenza", "Tollerabilità", "Risultato", "Stato:Mantenere,Verificare,Rivedere con specialista,Sospendere ricerca"], "title": "7.1 Inventario delle routine", "n": 53, "i": 0}, "53-1": {"mode": "prompt", "fields": ["Intervento", "Risultato promesso", "Fonte", "Tipo di studio", "Popolazione", "Risultato osservato", "Limiti", "Rischi", "Decisione"], "title": "7.2 Analizzatore delle\nevidenze", "n": 53, "i": 1}, "53-2": {"mode": "compare", "fields": ["Nome A", "Ingredienti A", "Finalità A", "Quantità A", "Prezzo A", "Durata mesi A", "Tollerabilità A", "Evidenze A", "Nome B", "Ingredienti B", "Finalità B", "Quantità B", "Prezzo B", "Durata mesi B", "Tollerabilità B", "Evidenze B"], "title": "7.3 Comparatore dei prodotti", "n": 53, "i": 2}, "53-3": {"mode": "monthly", "fields": ["Prodotto", "Prezzo", "Durata mesi"], "title": "7.4 Calcolatore dei costi", "n": 53, "i": 3}, "53-4": {"mode": "routine", "fields": ["Procedura", "Frequenza settimanale (numero o al bisogno)", "Momento", "Minuti", "Indicazioni", "Stato"], "title": "7.5 Pianificatore delle\nprocedure", "n": 53, "i": 4}, "53-5": {"mode": "r", "fields": ["Intervento non farmacologico", "Obiettivo", "Condizione iniziale", "Data", "Data verifica", "Osservazioni", "Tollerabilità", "Decisione"], "title": "7.6 Registro delle\nsperimentazioni", "n": 53, "i": 5}, "53-6": {"mode": "f", "fields": ["Ambito", "Problema", "Durata", "Interventi adottati", "Effetti indesiderati", "Obiettivo", "Alternative", "Domande su benefici rischi costi mantenimento"], "title": "7.7 Preparazione della\nvisita specialistica", "n": 53, "i": 6}, "53-7": {"mode": "f", "fields": ["Capo", "Occasione", "Spalle", "Torace", "Lunghezza", "Libertà movimento", "Colore", "Abbinamenti", "Modifiche", "Decisione"], "title": "7.8 Analizzatore\ndell’abbigliamento", "n": 53, "i": 7}, "56-0": {"mode": "r", "fields": ["Ambiente", "Funzione", "Criticità", "Intervento", "Priorità:Alta,Media,Bassa", "Stato:Da esaminare,In corso,Organizzato"], "title": "7.1. Inventario degli ambienti", "n": 56, "i": 0}, "56-1": {"mode": "dest", "fields": ["Oggetto", "Proprietà verificata:Sì,No,Incerta", "Utilità:Sì,No,Incerta", "Valore affettivo o documentale:Sì,No,Incerto", "Condizione", "Decisione manuale"], "title": "7.2. Matrice di destinazione", "n": 56, "i": 1}, "56-2": {"mode": "plan", "fields": ["Ambiente", "Intervento", "Minuti", "Criterio di conclusione"], "title": "7.3. Pianificatore degli\ninterventi", "n": 56, "i": 2}, "56-3": {"mode": "r", "fields": ["Oggetto", "Posizione attuale", "Frequenza", "Ostacolo", "Posizione proposta", "Verifica sicurezza e accessibilità", "Decisione"], "title": "7.4. Analizzatore delle\ncollocazioni", "n": 56, "i": 3}, "56-4": {"mode": "saving", "fields": ["Secondi prima", "Secondi dopo", "Utilizzi settimanali", "Investimento iniziale minuti"], "title": "7.5. Calcolatore del tempo\nrecuperabile", "n": 56, "i": 4}, "56-5": {"mode": "r", "fields": ["Nome", "Condizioni", "Proprietà verificata:Sì,No", "Destinazione", "Collocazione", "Valore indicativo", "Stato"], "title": "7.6. Registro oggetti\ninutilizzati", "n": 56, "i": 5}, "56-6": {"mode": "check", "fields": ["Superficie operativa", "Strumenti accessibili", "Materiali ricollocati", "Cavi sicuri", "Attrezzature stabili", "Passaggi liberi", "Oggetti da destinare", "Nuove esigenze"], "title": "7.7. Checklist manutenzione", "n": 56, "i": 6}, "57-0": {"mode": "idea", "fields": ["Tema:Musica,Luoghi,Persone,Oggetti,Fotografie,Periodi,Esperienze"], "title": "7.1 Generatore di spunti", "n": 57, "i": 0}, "57-1": {"mode": "f", "fields": ["Titolo", "Periodo", "Luogo", "Persone", "Episodio", "Significato facoltativo", "Testimonianza", "Attendibilità:Documentato,Ricordato,Approssimativo,Riferito,Non determinato"], "title": "7.2 Scheda del ricordo", "n": 57, "i": 1}, "57-2": {"mode": "r", "fields": ["Brano", "Artista", "Periodo personale", "Associazione", "Riferimento", "Data pubblicazione"], "title": "7.3 Repertorio musicale", "n": 57, "i": 2}, "57-3": {"mode": "r", "fields": ["Periodo", "Titolo", "Descrizione", "Attendibilità:Esatto,Approssimativo,Sconosciuto"], "title": "7.4 Linea temporale", "n": 57, "i": 3}, "57-4": {"mode": "f", "fields": ["Nome o pseudonimo", "Episodio", "Caratteristica apprezzata", "Frase ricordata", "Materiale associato", "Significato facoltativo"], "title": "7.5 Persone significative", "n": 57, "i": 4}, "57-5": {"mode": "r", "fields": ["Nome materiale", "Tipo", "Collocazione o riferimento", "Contesto", "Conservazione"], "title": "7.6 Registro testimonianze", "n": 57, "i": 5}, "57-6": {"mode": "f", "fields": ["Titolo raccolta", "Tema", "Descrizione", "Riferimenti"], "title": "7.7 Raccolte tematiche", "n": 57, "i": 6}, "58-0": {"mode": "r", "fields": ["Titolo generico", "Categoria", "Data o periodo", "Collocazione", "Formato", "Stato:Presente,Mancante,Da verificare,Da aggiornare"], "title": "7.1. Inventario documentale", "n": 58, "i": 0}, "58-1": {"mode": "name", "fields": ["Data", "Tipo", "Emittente", "Riferimento", "Estensione"], "title": "7.2. Generatore dei nomi", "n": 58, "i": 1}, "58-2": {"mode": "deadline", "fields": ["Documento", "Adempimento", "Data verificata", "Fonte", "Stato:Aperto,Completato,Da verificare"], "title": "7.3. Registro scadenze", "n": 58, "i": 2}, "58-3": {"mode": "r", "fields": ["Categoria", "Documento", "Fonte normativa", "Decorrenza", "Termine verificato", "Eccezioni", "Decisione:Conservare,Verificare,Valutare eliminazione"], "title": "7.4. Registro termini di\nconservazione", "n": 58, "i": 3}, "58-4": {"mode": "scan", "fields": ["Gruppo", "Numero documenti", "Minuti medi", "Tempo fisso", "Budget:45,15"], "title": "7.5. Pianificatore\ndigitalizzazione", "n": 58, "i": 4}, "58-5": {"mode": "check", "fields": ["Identità", "Fisco", "Previdenza", "Professione", "Salute", "Banche", "Assicurazioni", "Abitazione", "Veicoli", "Acquisti", "Amministrazione"], "title": "7.6. Checklist completezza", "n": 58, "i": 5}, "58-6": {"mode": "time", "fields": ["Documento", "Secondi prima", "Secondi dopo", "Apertura verificata:Sì,No", "Completezza verificata:Sì,No"], "title": "7.7. Verificatore reperibilità", "n": 58, "i": 6}, "58-7": {"mode": "check", "fields": ["Nuovi documenti classificati", "Originali preservati", "Scadenze verificate", "Termini dubbi identificati", "Pratiche aggiornate", "Copie protette", "Recupero backup verificato", "Accessi appropriati"], "title": "7.8. Checklist manutenzione", "n": 58, "i": 7}};function init(){for(const el of document.querySelectorAll('[data-b9]')){if(el.dataset.ready)return;el.dataset.ready='1';const c=configs[el.dataset.b9],m=c.mode;let rows=[],idx=0;const mk=(tag,txt,parent=el)=>{const x=document.createElement(tag);if(txt)x.textContent=txt;parent.append(x);return x};mk('p','Strumento temporaneo: esportare i risultati prima di chiudere. Nessuna modifica automatica ai file.').className='mp-note';const fs=c.fields.map(f=>{let [label,opts]=f.split(':');const l=mk('label',label);l.style.display='block';let x=mk(opts||m==='check'?'select':'textarea','',l);if(m==='check')opts=c.n===58&&c.i===5?'Da verificare,Adeguato,Incompleto,Non pertinente':'Da verificare,Completato,Non pertinente';if(opts)for(const o of opts.split(',')){let op=mk('option',o,x);op.value=o;}else{x.rows=1;x.style.width='100%'}return x});let budget;if(m==='plan'||m==='monthly'){let l=mk('label',m==='plan'?'Budget minuti':'Budget mensile facoltativo');budget=mk('input','',l);budget.type='number';budget.value=m==='plan'?(c.n===50?20:30):''}const actions=mk('div');actions.className='mp-actions';const out=mk('pre');out.style.whiteSpace='pre-wrap';out.style.overflowWrap='anywhere';out.setAttribute('aria-live','polite');const list=mk('div');const vals=()=>fs.map(x=>x.value.trim());const fmt=v=>c.fields.map((f,i)=>f.split(':')[0]+': '+(v[i]||'')).join('\n');const num=(v,i)=>{if(v[i]===''||!Number.isFinite(+v[i])||+v[i]<0)throw Error('Inserire valori numerici non negativi.');return +v[i]};const btn=(t,fn,p=actions)=>{let b=mk('button',t,p);b.type='button';b.onclick=fn;return b};const reg=['r','cost','plan','monthly','routine','deadline'].includes(m);function render(){const v=vals();try{let result=fmt(v);if(reg){result=rows.map(fmt).join('\n\n');if(m==='plan'){let sum=rows.reduce((a,r)=>a+num(r,2),0);result+='\nTotale: '+sum+' min; residuo: '+(+budget.value-sum)+' min';}if(m==='cost')result+='\nCosto mensile: '+rows.reduce((a,r)=>a+num(r,4),0).toFixed(2)+' €';if(m==='monthly'){let sum=rows.reduce((a,r)=>a+num(r,1)/num(r,2),0);result+='\nMensile: '+sum.toFixed(2)+' €; annuale: '+(sum*12).toFixed(2)+' €';if(budget.value!=='')result+='; margine mensile: '+(+budget.value-sum).toFixed(2)+' €'}if(m==='routine')result+='\nMinuti settimanali stimabili: '+rows.reduce((a,r)=>a+(r[1]!==''&&Number.isFinite(+r[1])?+r[1]*num(r,3):0),0);if(m==='deadline')result=rows.slice().sort((a,b)=>a[2].localeCompare(b[2])).map(r=>fmt(r)+'\nGiorni residui: '+Math.round((Date.parse(r[2]+'T00:00:00Z')-Date.UTC(new Date().getFullYear(),new Date().getMonth(),new Date().getDate()))/86400000)).join('\n\n');}else if(m==='check'){result+='\n'+v.filter(x=>['Completato','Adeguato'].includes(x)).length+' controlli completati/adeguati';}else if(m==='name'){if(v[0]&&!/^\d{4}(-\d{2})?(-\d{2})?$/.test(v[0]))throw Error('Data non valida');if(v[0].length>=7&&(+v[0].slice(5,7)<1||+v[0].slice(5,7)>12))throw Error('Mese non valido');if(v[0].length===10&&(!Number.isFinite(Date.parse(v[0]))||new Date(v[0]).toISOString().slice(0,10)!==v[0]))throw Error('Data non valida');result=v.slice(0,4).filter(Boolean).map(s=>s.replace(/[\\/:*?"<>|\s]+/g,'-')).join('_')+(v[4]?'.'+v[4].replace(/^\.+/,''):'');}else if(m==='tree'){let paths=v[1].split('\n').filter(Boolean);if(paths.some(p=>/^[/\\]|^[A-Za-z]:|(^|[/\\])\.{1,2}($|[/\\])/.test(p)))throw Error('Usare percorsi relativi sicuri');result=v[0]+'\n'+paths.map(p=>'  '+p).join('\n')}else if(m==='time'||m==='saving'){let off=m==='time'?1:0,a=num(v,off),b=num(v,off+1);result+='\nDifferenza: '+(a-b)+' s; riduzione: '+(a?((a-b)/a*100).toFixed(1)+'%':'N/D');if(m==='saving'){let w=(a-b)*num(v,2)/60;result+='\nMinuti settimanali: '+w.toFixed(2)+'; ore annue: '+(w*52/60).toFixed(2)+'; recupero settimane: '+(w>0?(num(v,3)/w).toFixed(2):'N/D')}}else if(m==='scan'){let q=num(v,1);if(!Number.isInteger(q))throw Error('Quantità intera richiesta');let t=q*num(v,2)+num(v,3);result+='\nTotale: '+t+' min; sessioni equivalenti: '+Math.ceil(t/+v[4]);}else if(m==='log'){let t=[0,1,2,3].reduce((a,i)=>a+num(v,i),0),cost=[4,5,6].reduce((a,i)=>a+num(v,i),0);result+='\nTotale: '+t+' min; '+cost.toFixed(2)+' €';if(v[7])result+='; margine minuti '+(num(v,7)-t);if(v[8])result+='; margine euro '+(num(v,8)-cost)}else if(m==='compare'){let a=num(v,5),b=num(v,13);if(!a||!b)throw Error('Durata positiva richiesta');result+='\nCosto mensile A: '+(num(v,4)/a).toFixed(2)+' €; B: '+(num(v,12)/b).toFixed(2)+' €'}else if(m==='choice'){result+='\n'+(v[1]==='Assente'?'Archiviazione facoltativa':v[1]==='Incerto'?'Conservazione facoltativa':v[2]==='Verificata'?'Pianificazione facoltativa':'Verificare fattibilità')}else if(m==='dest'){result+='\n'+(v[1]!=='Sì'?'Non cedere senza autorizzazione':v[2]==='Sì'||v[3]==='Sì'?'Conservare o ricollocare':v[2]==='Incerta'||v[3]==='Incerto'?'Verificare':'Valutare destinazione manualmente')}else if(m==='idea'){const p={Musica:['Un brano associato a un periodo','Una canzone associata a un luogo'],Luoghi:['Un percorso conosciuto','Un ambiente significativo'],Persone:['Una conversazione ricordata','Un momento ordinario condiviso'],Oggetti:['Un regalo conservato','Un oggetto significativo'],Fotografie:['Una fotografia non consultata da tempo','Una fotografia di cui ricordi il contesto'],Periodi:['Una consuetudine passata','Un pomeriggio ricordato'],Esperienze:['Una giornata significativa','Un episodio divertente']};result=p[v[0]][idx%2]}else if(m==='prompt'){result=(c.n===52?'Cerca opportunità reali, verifica fonti ufficiali, costi e date; distingui stime e dati.':'Analizza criticamente le evidenze senza inventare fonti o prescrivere trattamenti.')+'\n'+result}out.textContent=result;}catch(e){out.textContent=e.message} }function draw(){list.replaceChildren();rows.forEach((r,i)=>{let d=mk('div','',list);d.className='mp-note';mk('p',fmt(r),d).style.whiteSpace='pre-wrap';btn('Modifica',()=>{r.forEach((v,j)=>fs[j].value=v);rows.splice(i,1);draw();render()},d);btn('Elimina',()=>{rows.splice(i,1);draw();render()},d);if(c.n===57&&c.i===3){btn('Su',()=>{if(i>0)[rows[i-1],rows[i]]=[rows[i],rows[i-1]];draw();render()},d);btn('Giù',()=>{if(i<rows.length-1)[rows[i+1],rows[i]]=[rows[i],rows[i+1]];draw();render()},d)}})}if(reg)btn('Aggiungi',()=>{let v=vals();try{if(!v[0])throw Error('Inserire il primo campo');if(m==='plan')num(v,2);if(m==='cost')num(v,4);if(m==='monthly'){num(v,1);if(!num(v,2))throw Error('Durata positiva richiesta')}if(m==='deadline'&&!/^\d{4}-\d{2}-\d{2}$/.test(v[2]))throw Error('Data AAAA-MM-GG richiesta');rows.push(v);fs.forEach(x=>{if(x.tagName!=='SELECT')x.value=''});draw();render()}catch(e){out.textContent=e.message}});if(m==='idea')btn('Altro spunto',()=>{idx++;render()});if(m==='check')btn('Azzera',()=>{fs.forEach(x=>x.selectedIndex=0);render()});btn('Copia',async()=>{try{await navigator.clipboard.writeText(out.textContent)}catch{const t=mk('textarea',out.textContent);t.select();document.execCommand('copy');t.remove()}});fs.forEach(x=>x.addEventListener('input',render));if(budget)budget.addEventListener('input',render);render()}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();
 </script></html>
